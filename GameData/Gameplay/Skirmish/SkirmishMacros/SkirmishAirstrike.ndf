@@ -1,0 +1,394 @@
+MinimumResourceForLaunch_Aircraft is MAP [($/GFX/Resources/Resource_CommandPoints, 300), ($/GFX/Resources/Resource_Tickets, 60)]
+
+//-------------------------------------------------------------------------
+//----------------------------- AIRSTRIKE ---------------------------------
+//-------------------------------------------------------------------------
+
+// Maintains
+//-------------------------------------------------------------------------
+export Maintain_AirStrike is TMacroActionDescriptor_AirStrike_Common
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_Maintain),
+    ]
+)
+//-------------------------------------------------------------------------
+// Template
+//-------------------------------------------------------------------------
+private template Template_Airstrike
+[
+    MinimumResourceForLaunch = MAP[],
+    TypesDeRequetesAcceptees = ~/EAirStrikeRequestType/All,
+    PoolModel = ~/Pool_Airstrike_AA,
+    AnnulerSupportSiAttaqueEchoue = false,
+    AdditionnalParameter = []
+]
+is TMacroActionDescriptor_AirStrike_Common
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible] PoolModelList = [<PoolModel>]),
+        TMacroActionLifetimeSettingHolder(MinimumResourceForLaunch = <MinimumResourceForLaunch>),
+        TAirStrikeSettingHolder(AnnulerSupportSiAttaqueEchoue = <AnnulerSupportSiAttaqueEchoue> TypesDeRequetesAcceptees = <TypesDeRequetesAcceptees>),
+    ]
+    +
+    <AdditionnalParameter>
+)
+//-------------------------------------------------------------------------
+private template Template_AirReco
+[
+    MinimumResourceForLaunch = MAP[],
+    PoolModel = ~/Pool_Airstrike_AA,
+]
+is TMacroActionDescriptor_AirReco_Specific
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible] PoolModelList = [<PoolModel>]),
+        TMacroActionLifetimeSettingHolder(MinimumResourceForLaunch = <MinimumResourceForLaunch>),
+        TAirRecoMissionLaunchSettingHolder(MaxAirplaneCountOnBattlefield = 1 TicksBetweenTwoLaunch = 60 TicksBetweenTwoMissions = 60),
+        TAirStrikeAcceptableThreatSettingHolder(PercentAcceptableDangerousIndicesForAirplaneValidTarget = 0.3),
+    ]
+)
+//-------------------------------------------------------------------------
+private template Template_AirReco_SEAD
+[
+    MinimumResourceForLaunch = MAP[],
+    PoolModel = ~/Pool_Airstrike_AA,
+]
+is TMacroActionDescriptor_AirReco_Specific
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible] PoolModelList = [<PoolModel>]),
+        TMacroActionLifetimeSettingHolder(MinimumResourceForLaunch = <MinimumResourceForLaunch>),
+        TAirRecoMissionLaunchSettingHolder(MaxAirplaneCountOnBattlefield = 1 TicksBetweenTwoLaunch = 60 TicksBetweenTwoMissions = 60),
+        TAirStrikeAcceptableThreatSettingHolder(PercentAcceptableDangerousIndicesForAirplaneValidTarget = 1.0),
+    ]
+)
+//-------------------------------------------------------------------------
+// Missions
+//-------------------------------------------------------------------------
+export Airstrike_AA is Template_Airstrike
+(
+    TypesDeRequetesAcceptees = ~/EAirStrikeRequestType/Defense | ~/EAirStrikeRequestType/OpportunisticSingleTarget
+    PoolModel = ~/Pool_Airstrike_AA
+    AdditionnalParameter =
+    [
+        TAirStrikeAcceptableThreatSettingHolder(PercentAcceptableDangerousIndicesForAirplaneValidTarget = 0.15),
+        TAirStrikeAcceptableThreatSettingHolder(DifficultyList = [EIADifficulty/TresDifficile, EIADifficulty/PlusDifficile] PercentAcceptableDangerousIndicesForAirplaneValidTarget = 0.3),
+    ]
+)
+
+//-------------------------------------------------------------------------
+export Airstrike_Offense is Template_Airstrike
+(
+    TypesDeRequetesAcceptees = ~/EAirStrikeRequestType/Attack | ~/EAirStrikeRequestType/OpportunisticTargetInGroup
+    PoolModel = ~/Pool_Airstrike_Offense
+    AnnulerSupportSiAttaqueEchoue = false
+    AdditionnalParameter =
+    [
+        TAirStrikeAcceptableThreatSettingHolder(PercentAcceptableDangerousIndicesForAirplaneValidTarget = 0.35),
+        TAirStrikeAcceptableThreatSettingHolder(DifficultyList = [EIADifficulty/TresDifficile, EIADifficulty/PlusDifficile] PercentAcceptableDangerousIndicesForAirplaneValidTarget = 0.4),
+    ]
+)
+//-------------------------------------------------------------------------
+export Airstrike_Assault is Template_Airstrike
+(
+    TypesDeRequetesAcceptees = ~/EAirStrikeRequestType/Attack | ~/EAirStrikeRequestType/OpportunisticSingleTarget
+    PoolModel = ~/Pool_Airstrike_Assault
+	AnnulerSupportSiAttaqueEchoue = false
+    AdditionnalParameter =
+    [
+        TAirStrikeAcceptableThreatSettingHolder(PercentAcceptableDangerousIndicesForAirplaneValidTarget = 0.35),
+        TAirStrikeAcceptableThreatSettingHolder(DifficultyList = [EIADifficulty/TresDifficile, EIADifficulty/PlusDifficile] PercentAcceptableDangerousIndicesForAirplaneValidTarget = 0.3),
+    ]
+)
+//-------------------------------------------------------------------------
+export Airstrike_LGB is Template_Airstrike
+(
+    TypesDeRequetesAcceptees = ~/EAirStrikeRequestType/Attack | ~/EAirStrikeRequestType/OpportunisticSingleTarget
+    PoolModel = ~/Pool_Airstrike_LGB
+	AnnulerSupportSiAttaqueEchoue = false
+    AdditionnalParameter =
+    [
+        TAirStrikeAcceptableThreatSettingHolder(PercentAcceptableDangerousIndicesForAirplaneValidTarget = 0.5),
+    ]
+)
+//-------------------------------------------------------------------------
+export Airstrike_SEAD is Template_Airstrike
+(
+    TypesDeRequetesAcceptees = ~/EAirStrikeRequestType/Attack | ~/EAirStrikeRequestType/OpportunisticSingleTarget
+    PoolModel = ~/Pool_Airstrike_SEAD
+	AnnulerSupportSiAttaqueEchoue = false
+)
+//-------------------------------------------------------------------------
+export Airstrike_AirReco is Template_AirReco
+(
+    PoolModel = ~/Pool_AirReco
+)
+//-------------------------------------------------------------------------
+export Airstrike_AirReco_SEAD is Template_AirReco
+(
+    PoolModel = ~/Pool_AirReco_SEAD
+)
+//-------------------------------------------------------------------------
+// Autogens
+//-------------------------------------------------------------------------
+export Airstrike_AA_Autogen is Template_Airstrike
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_Aircraft
+    TypesDeRequetesAcceptees = ~/EAirStrikeRequestType/Defense | ~/EAirStrikeRequestType/OpportunisticSingleTarget
+    PoolModel = ~/Pool_Airstrike_AA
+    AdditionnalParameter =
+    [
+        TAirStrikeAcceptableThreatSettingHolder(PercentAcceptableDangerousIndicesForAirplaneValidTarget = 0.1),
+        TAirStrikeAcceptableThreatSettingHolder(DifficultyList = [EIADifficulty/TresDifficile, EIADifficulty/PlusDifficile] PercentAcceptableDangerousIndicesForAirplaneValidTarget = 0.3),
+    ]
+)
+
+//-------------------------------------------------------------------------
+export Airstrike_Offense_Autogen is Template_Airstrike
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_Aircraft
+    TypesDeRequetesAcceptees = ~/EAirStrikeRequestType/Attack | ~/EAirStrikeRequestType/OpportunisticTargetInGroup
+    PoolModel = ~/Pool_Airstrike_Offense
+    AnnulerSupportSiAttaqueEchoue = false
+    AdditionnalParameter =
+    [
+        TAirStrikeAcceptableThreatSettingHolder(PercentAcceptableDangerousIndicesForAirplaneValidTarget = 0.35),
+        TAirStrikeAcceptableThreatSettingHolder(DifficultyList = [EIADifficulty/TresDifficile, EIADifficulty/PlusDifficile] PercentAcceptableDangerousIndicesForAirplaneValidTarget = 0.4),
+    ]
+)
+//-------------------------------------------------------------------------
+export Airstrike_Assault_Autogen is Template_Airstrike
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_Aircraft
+    TypesDeRequetesAcceptees = ~/EAirStrikeRequestType/OpportunisticSingleTarget
+    PoolModel = ~/Pool_Airstrike_Assault
+	AnnulerSupportSiAttaqueEchoue = false
+    AdditionnalParameter =
+    [
+        TAirStrikeAcceptableThreatSettingHolder(PercentAcceptableDangerousIndicesForAirplaneValidTarget = 0.35),
+        TAirStrikeAcceptableThreatSettingHolder(DifficultyList = [EIADifficulty/TresDifficile, EIADifficulty/PlusDifficile] PercentAcceptableDangerousIndicesForAirplaneValidTarget = 0.3),
+    ]
+)
+//-------------------------------------------------------------------------
+export Airstrike_LGB_Autogen is Template_Airstrike
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_Aircraft
+    TypesDeRequetesAcceptees = ~/EAirStrikeRequestType/OpportunisticSingleTarget
+    PoolModel = ~/Pool_Airstrike_LGB
+	AnnulerSupportSiAttaqueEchoue = false
+    AdditionnalParameter =
+    [
+        TAirStrikeAcceptableThreatSettingHolder(PercentAcceptableDangerousIndicesForAirplaneValidTarget = 0.5),
+    ]
+)
+//-------------------------------------------------------------------------
+export Airstrike_SEAD_Autogen is Template_Airstrike
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_Aircraft
+	TypesDeRequetesAcceptees = ~/EAirStrikeRequestType/OpportunisticSingleTarget
+    PoolModel = ~/Pool_Airstrike_SEAD
+	AnnulerSupportSiAttaqueEchoue = false
+	AdditionnalParameter =
+    [
+        TAirStrikeAcceptableThreatSettingHolder(PercentAcceptableDangerousIndicesForAirplaneValidTarget = 0.75),
+    ]
+)
+//-------------------------------------------------------------------------
+export Airstrike_AirReco_Autogen is Template_AirReco
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_Aircraft
+    PoolModel = ~/Pool_AirReco
+)
+//-------------------------------------------------------------------------
+export Airstrike_AirReco_SEAD_Autogen is Template_AirReco
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_Aircraft
+    PoolModel = ~/Pool_AirReco_SEAD
+)
+
+// Pool Models
+//-------------------------------------------------------------------------
+export Pool_Airstrike_AA is TPoolModel
+(
+    ModelList = [
+    TPoolElement(
+        DescriptorId = GUID:{80a63040-d931-11e8-bf7b-2c56dcdc450d}
+        Required = true
+        Nb = 1
+        IndexPriorityOverPrice = false
+        PriceComparisonMethod = EPriceComparatorType/Random
+        TagsPriority = [
+            "Avion_Chasseur",
+        ]
+    ),
+	TPoolElement(
+        DescriptorId = GUID:{80a63040-d931-11e8-bf7b-2c56dcdc4x52}
+        Required = false
+        Nb = 1
+        IndexPriorityOverPrice = false
+        PriceComparisonMethod = EPriceComparatorType/Cheapest
+        TagsPriority = [
+            "Avion_Chasseur",
+        ]
+    ),
+    ]
+)
+//-------------------------------------------------------------------------
+export Pool_Airstrike_Offense is TPoolModel
+(
+    ModelList = [
+    TPoolElement(
+        DescriptorId = GUID:{80aa9d0f-d931-11e8-89ef-2c56dc4chn0d}
+        Required = true
+        Nb = 1
+        IndexPriorityOverPrice = false
+        PriceComparisonMethod = EPriceComparatorType/Random
+        TagsPriority = [
+			"Avion_Offense",
+        ]
+    ),
+	TPoolElement(
+        DescriptorId = GUID:{29329736-6350-5fb4-28e1-647b67d43436}
+        Required = false
+        Nb = 1
+        IndexPriorityOverPrice = false
+        PriceComparisonMethod = EPriceComparatorType/Random
+        TagsPriority = [
+            "Avion_SEAD",
+        ]
+    ),
+    ]
+)
+//-------------------------------------------------------------------------
+export Pool_Airstrike_Assault is TPoolModel
+(
+    ModelList = [
+    TPoolElement(
+        DescriptorId = GUID:{80aa9d10-d931-11e8-9a73-2c56dc4v15vd}
+        Required = true
+        Nb = 1
+        IndexPriorityOverPrice = false
+        PriceComparisonMethod = EPriceComparatorType/Random
+        TagsPriority = [
+			"Avion_Assault",
+        ]
+    ),
+	TPoolElement(
+        DescriptorId = GUID:{21329626-d350-43b4-87e1-647b67d83967}
+        Required = false
+        Nb = 1
+        IndexPriorityOverPrice = false
+        PriceComparisonMethod = EPriceComparatorType/Random
+        TagsPriority = [
+            "Avion_SEAD",
+        ]
+    ),
+    ]
+)
+//-------------------------------------------------------------------------
+export Pool_Airstrike_LGB is TPoolModel
+(
+    ModelList = [
+    TPoolElement(
+        DescriptorId = GUID:{l2ah9d70-d371-11e8-2a73-2c56dc1v15v5}
+        Required = true
+        Nb = 1
+        IndexPriorityOverPrice = true
+        PriceComparisonMethod = EPriceComparatorType/Random
+        TagsPriority = [
+			"Avion_Stealth",
+			"Avion_LGB",
+        ]
+    ),
+	TPoolElement(
+        DescriptorId = GUID:{1d329836-d350-4fb4-88e1-647b67d43486}
+        Required = false
+        Nb = 1
+        IndexPriorityOverPrice = false
+        PriceComparisonMethod = EPriceComparatorType/Random
+        TagsPriority = [
+            "Avion_SEAD",
+        ]
+    ),
+    ]
+)
+
+//-------------------------------------------------------------------------
+export Pool_Airstrike_SEAD is TPoolModel
+(
+    ModelList = [
+    TPoolElement(
+        DescriptorId = GUID:{8d3598d6-de00-4fbe-88e1-617b67d4748e}
+        Required = true
+        Nb = 1
+        IndexPriorityOverPrice = false
+        PriceComparisonMethod = EPriceComparatorType/Random
+        TagsPriority = [
+            "Avion_SEAD",
+        ]
+    ),
+	TPoolElement(
+        DescriptorId = GUID:{8d3598d6-de00-4fbe-88e1-617b67d47ect}
+        Required = false
+        Nb = 1
+        IndexPriorityOverPrice = false
+        PriceComparisonMethod = EPriceComparatorType/Random
+        TagsPriority = [
+            "EW",
+        ]
+    ),
+	TPoolElement(
+        DescriptorId = GUID:{8d3598d6-de00-4fbe-88e1-617b67d47zx5}
+        Required = false
+        Nb = 1
+        IndexPriorityOverPrice = false
+        PriceComparisonMethod = EPriceComparatorType/Cheapest
+        TagsPriority = [
+            "Avion_SEAD",
+        ]
+    ),
+    ]
+)
+
+//-------------------------------------------------------------------------
+export Pool_AirReco is TPoolModel
+(
+    ModelList = [
+    TPoolElement(
+        DescriptorId = GUID:{d54cbc33-2b98-47e2-a2b6-8d71ac6ce3ce}
+        Required = true
+        Nb = 1
+        IndexPriorityOverPrice = true
+        PriceComparisonMethod = EPriceComparatorType/Random
+        TagsPriority = [
+            "Avion_Reco",
+        ]
+    ),
+    ]
+)
+//-------------------------------------------------------------------------
+export Pool_AirReco_SEAD is TPoolModel
+(
+    ModelList = [
+    TPoolElement(
+        DescriptorId = GUID:{652c5133-2b28-47e2-a2b6-8d71acfc33ce}
+        Required = true
+        Nb = 1
+        IndexPriorityOverPrice = true
+        PriceComparisonMethod = EPriceComparatorType/Random
+        TagsPriority = [
+			"EW",
+			"Avion_SEAD",
+        ]
+    ),
+    ]
+)
+

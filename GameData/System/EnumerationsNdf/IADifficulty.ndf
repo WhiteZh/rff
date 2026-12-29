@@ -1,0 +1,80 @@
+// Sync with Enumerations/IADifficulty.ndf
+
+IADifficultyNdfEnum is EIADifficulty
+(
+    Values = [
+        "HumanDifficulty",
+        "VeryEasy",
+        "Easy",
+        "Medium",
+        "Hard",
+        "VeryHard",
+        "Hardest",
+        "Scripted",
+    ]
+)
+
+IAListConfig is TIADifficultyListConfiguration
+(
+    HumanIADifficulty = EIADifficulty/HumanDifficulty
+    IAAnyDifficulty = EIADifficulty/AnyDifficulty
+    DefaultIADifficulty = EIADifficulty/Normal
+    ScriptedDifficulty = EIADifficulty/Scripted
+    IADifficultyList = MAP
+    [
+        (
+            EIADifficulty/TresFacile,
+            TIADifficultyConfiguration
+            (
+                IAName = "AI_VEASY"
+                IADifficultyName = "AB_AI_0"
+                IADifficultyHint = "SNJNKFSFLS"
+            )
+        ),
+        (
+            EIADifficulty/Facile,
+            TIADifficultyConfiguration
+            (
+                IAName = "AI_EASY"
+                IADifficultyName = "AB_AI_1"
+                IADifficultyHint = "NJKNSFNKFJ"
+            )
+        ),
+        (
+            EIADifficulty/Normal,
+            TIADifficultyConfiguration
+            (
+                IAName = "AI_MEDIUM"
+                IADifficultyName = "AB_AI_2"
+                IADifficultyHint = "BJHLSBFHFS"
+            )
+        ),
+        (
+            EIADifficulty/Difficile,
+            TIADifficultyConfiguration
+            (
+                IAName = "AI_HARD"
+                IADifficultyName = "AB_AI_3"
+                IADifficultyHint = "JNKSNFNFSM"
+            )
+        ),
+        (
+            EIADifficulty/TresDifficile,
+            TIADifficultyConfiguration
+            (
+                IAName = "AI_VHARD"
+                IADifficultyName = "AB_AI_4"
+                IADifficultyHint = "HJSBNFJNFM"
+            )
+        ),
+        (
+            EIADifficulty/PlusDifficile,
+            TIADifficultyConfiguration
+            (
+                IAName = "AI_HARDEST"
+                IADifficultyName = "AB_AI_5"
+                IADifficultyHint = "HJSBNFJNFB"
+            )
+        ),
+    ]
+)

@@ -1,0 +1,61 @@
+
+export InfantryTerrainSpeedFactors is TRTTIGameplayTerrainSpeedFactors
+(
+    SpeedFactorPerTerrainType = MAP [
+        (~/ETerrainType/ForetDense, 0.8),
+        (~/ETerrainType/ForetLegere, 0.8),
+        (~/ETerrainType/PetitBatiment, 0.9),
+        (~/ETerrainType/Batiment, 0.8),
+        (~/ETerrainType/Ruin, 0.9),
+        (~/ETerrainType/Rocher, 0.8),
+        (~/ETerrainType/EauPeuProfonde, 0.2),
+        (~/ETerrainType/EauProfonde, 0.1),
+    ]
+)
+
+export MountaineerTerrainSpeedFactors is TRTTIGameplayTerrainSpeedFactors
+(
+    SpeedFactorPerTerrainType = MAP [] // "mountainer" annule tous les coefficients de vitesse de terrain (on garde la valeur par défaut 1)
+)
+
+export WheelVehicleTerrainSpeedFactors is TRTTIGameplayTerrainSpeedFactors
+(
+    SpeedFactorPerTerrainType = MAP [
+        (~/ETerrainType/ForetDense, 0.12),
+        (~/ETerrainType/ForetLegere, 0.12),
+        (~/ETerrainType/PetitBatiment, 0),
+        (~/ETerrainType/Batiment, 0),
+        (~/ETerrainType/Ruin, 0.18),
+        (~/ETerrainType/Rocher, 0),
+        (~/ETerrainType/EauPeuProfonde, 0.36),
+        (~/ETerrainType/EauProfonde, 0.36),
+    ]
+)
+
+export TrackVehicleTerrainSpeedFactors is TRTTIGameplayTerrainSpeedFactors
+(
+    SpeedFactorPerTerrainType = MAP [
+        (~/ETerrainType/ForetDense, 0.18),
+        (~/ETerrainType/ForetLegere, 0.18),
+        (~/ETerrainType/PetitBatiment, 0),
+        (~/ETerrainType/Batiment, 0),
+        (~/ETerrainType/Ruin, 0.27),
+        (~/ETerrainType/Rocher, 0),
+        (~/ETerrainType/EauPeuProfonde, 0.54),
+        (~/ETerrainType/EauProfonde, 0.54),
+    ]
+)
+
+export HovercraftTerrainSpeedFactors is TRTTIGameplayTerrainSpeedFactors
+(
+    SpeedFactorPerTerrainType = MAP [
+        (~/ETerrainType/ForetDense, 0),
+        (~/ETerrainType/ForetLegere, 0.5),
+        (~/ETerrainType/PetitBatiment, 0),
+        (~/ETerrainType/Batiment, 0),
+        (~/ETerrainType/Ruin, 0),
+        (~/ETerrainType/Rocher, 0),
+        (~/ETerrainType/EauPeuProfonde, 1),
+        (~/ETerrainType/EauProfonde, 1),
+    ]
+)

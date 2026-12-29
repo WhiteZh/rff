@@ -1,0 +1,543 @@
+LoadingPanelResource is TUISpecificOutGameLoadingPanelResource
+(
+    LoadingText = TBUCKTypingTextDescriptor
+    (
+        ElementName = "SpecificOutGameLoadingPanelTypingText"
+
+        ComponentFrame = TUIFramePropertyRTTI
+        (
+            MagnifiableWidthHeight = [0.0, 40.0]
+            AlignementToFather = [1.0, 1.0]
+            AlignementToAnchor = [1.0, 1.0]
+        )
+
+        ParagraphStyle = TParagraphStyle
+        (
+            Alignment         = UIText_Right
+            VerticalAlignment = UIText_VerticalCenter
+        )
+
+        TextStyle = "DefaultSubtitle"
+        IsClippable = true
+
+        ColorMode = ~/ColorMode/Override
+        BigLineAction = ~/BigLineAction/MultiLine
+        HorizontalFitStyle = ~/FitStyle/FitToContent
+        VerticalFitStyle = ~/FitStyle/UserDefined
+
+        TypefaceToken = "Subtitles"
+
+        UniformDrawer = $/UserInterface/UIUniformDrawer
+
+        TextColor = "SD2_BleuVariable"
+        TextSize = "16"
+        TextToken = "M_LOADING"
+        TextDico = ~/LocalisationConstantes/dico_interface_outgame
+
+        AnimDuration = 6.0
+        AnimTextInSec = 0.7
+    )
+
+    UserInputLayer =  $/M3D/Input/UserInputLayerHandler/InputLayer_Loading
+
+    EditorHints = [
+        "HintEd_01",
+        "HintEd_02",
+        "HintEd_03",
+        "HintEd_04",
+    ]
+
+    DevHints = [
+        "HNT_DT001",
+        "HNT_DT002",
+        "HNT_DT003",
+        "HNT_DT004",
+        "HNT_DT005",
+        "HNT_DT006",
+        "HNT_DT007",
+        "HNT_DT008",
+        "HNT_DT009",
+        "HNT_DT010",
+        "HNT_DT011",
+        "HNT_DT012",
+        "HNT_DT013",
+        "HNT_DT014",
+        "HNT_DT015",
+    ]
+
+    CommonHints = [
+        "REBHINT001",
+		"REBHINT002",
+		"REBHINT003",
+		"REBHINT004",
+		"REBHINT005",
+		"REBHINT006",
+		"REBHINT007",
+		"REBHINT008",
+		"REBHINT009",
+		"REBHINT010",
+		"REBHINT011",
+		"REBHINT012",
+		"REBHINT013",
+		"REBHINT014",
+		"REBHINT015",
+		"REBHINT016",
+		"REBHINT017",
+		"REBHINT018",
+		"REBHINT019",
+		"REBHINT020",
+		"REBHINT021",
+		"REBHINT022",
+		"REBHINT023",
+		"REBHINT024",
+		"REBHINT025",
+		"REBHINT026",
+		"REBHINT027",
+		"REBHINT028",
+		"REBHINT029",
+		"REBHINT030",
+		"REBHINT031",
+		"REBHINT032",
+		"REBHINT033",
+		"REBHINT034",
+		"REBHINT035",
+		"REBHINT036",
+		"REBHINT037",
+		"REBHINT038",
+		"REBHINT039",
+		"REBHINT040",
+		"REBHINT041",
+		"REBHINT042",
+		"REBHINT043",
+		"REBHINT044",
+		"REBHINT045",
+		"REBHINT046",
+		"REBHINT047",
+		"REBHINT048",
+		"REBHINT049",
+		"REBHINT050",
+		"REBHINT051",
+		"REBHINT052",
+		"REBHINT053",
+		"REBHINT054",
+		"REBHINT055",
+		"REBHINT056",
+		"REBHINT057",
+		"REBHINT058",
+		"REBHINT059",
+		"REBHINT060",
+		"REBHINT061",
+		"REBHINT062",
+		"REBHINT063",
+		"REBHINT064",
+		"REBHINT065",
+		"REBHINT066",
+		"REBHINT067",
+		"REBHINT068",
+		"REBHINT069",
+		"REBHINT070",
+		"REBHINT071",
+		"REBHINT072",
+		"REBHINT073",
+		"REBHINT074",
+		"REBHINT075",
+		"REBHINT076",
+		"REBHINT077",
+		"REBHINT078",
+		"REBHINT079",
+		"REBHINT080",
+		"REBHINT081",
+		"REBHINT082",
+		"REBHINT083",
+		"REBHINT084",
+		"REBHINT085",
+		"REBHINT086",
+		"REBHINT087",
+		"REBHINT088",
+		"REBHINT089",
+		"REBHINT090",
+		"REBHINT091",
+		"REBHINT092",
+		"REBHINT093",
+		"REBHINT094",
+		"REBHINT095",
+		"REBHINT096",
+		"REBHINT097",
+		"REBHINT098",
+		"REBHINT099",
+		"REBHINT100",
+		"REBHINT101",
+		"REBHINT102",
+		"REBHINT103",
+		"REBHINT104",
+		"REBHINT105",
+		"REBHINT106",
+		"REBHINT107",
+		"REBHINT108",
+		"REBHINT109",
+		"REBHINT110",
+		"REBHINT111",
+		"REBHINT112",
+		"REBHINT113",
+		"REBHINT114",
+		"REBHINT115",
+		"REBHINT116",
+		"REBHINT117",
+		"REBHINT118",
+		"REBHINT119",
+		"REBHINT120",
+		"REBHINT121",
+		"REBHINT122",
+		"REBHINT123",
+		"REBHINT124",
+		"REBHINT125",
+		"REBHINT126",
+		"REBHINT127",
+		"REBHINT128",
+		"REBHINT129",
+		"REBHINT130",
+		"REBHINT131",
+		"REBHINT132",
+		"REBHINT133",
+		"REBHINT134",
+		"REBHINT135",
+		"REBHINT136",
+		"REBHINT137",
+		"REBHINT138",
+		"REBHINT139",
+		"REBHINT140",
+		"REBHINT141",
+		"REBHINT142",
+		"REBHINT143",
+		"REBHINT144",
+		"REBHINT145",
+		"REBHINT146",
+		"REBHINT147",
+		"REBHINT148",
+		"REBHINT149",
+		"REBHINT150",
+		"REBHINT151",
+		"REBHINT152",
+		"REBHINT153",
+		"REBHINT154",
+		"REBHINT155",
+		"REBHINT156",
+		"REBHINT157",
+		"REBHINT158",
+		"REBHINT159",
+		"REBHINT160",
+		"REBHINT161",
+		"REBHINT162",
+		"REBHINT163",
+		"REBHINT164",
+		"REBHINT165",
+		"REBHINT166",
+		"REBHINT167",
+		"REBHINT168",
+		"REBHINT169",
+		"REBHINT170",
+		"REBHINT171",
+		"REBHINT172",
+		"REBHINT173",
+		"REBHINT174",
+		"REBHINT175",
+		"REBHINT176",
+		"REBHINT177",
+		"REBHINT178",
+		"REBHINT179",
+		"REBHINT180",
+		"REBHINT181",
+		"REBHINT182",
+		"REBHINT183",
+		"REBHINT184",
+		"REBHINT185",
+		"REBHINT186",
+		"REBHINT187",
+		"REBHINT188",
+		"REBHINT189",
+		"REBHINT190",
+		"REBHINT191",
+    ]
+
+    LoadingComponents = TBUCKContainerDescriptor
+    (
+        Components =
+        [
+            TBUCKRandomVideoContainerDescriptor
+            (
+                ElementName = "OutGameLoadingRandomContainer"
+
+                ComponentFrame = TUIFramePropertyRTTI( RelativeWidthHeight = [1.0, 1.0] )
+
+                IsClippable = true
+
+                UniformDrawer = $/UserInterface/UIUniformDrawer
+
+                VideoDescriptor = TBUCKVideoDescriptor
+                (
+                    ComponentFrame = TUIFramePropertyRTTI
+                    (
+                       MagnifiableWidthHeight = [1920.0, 1080.0]
+                    )
+
+                    VideoDrawer  = $/UserInterface/UIVideoDrawer
+                    VideoFrame   = TUIFramePropertyRTTI( RelativeWidthHeight = [1.0,1.0])
+                    Loop         = false
+                )
+
+                PossibleVideos =
+                [
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen1.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen2.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen3.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen4.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen5.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen6.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen7.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen8.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen9.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen10.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen11.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen12.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen13.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen14.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen15.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen16.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen17.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen18.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen19.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen20.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen21.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen22.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen23.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen24.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen25.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen26.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen27.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen28.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen29.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen30.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen31.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen32.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen33.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen34.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen35.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen36.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen37.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen38.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen39.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen40.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen41.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen42.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen43.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen44.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen45.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen46.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen47.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen48.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen49.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen50.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen51.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen52.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen53.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen54.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen55.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen56.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen57.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen58.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen59.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen60.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen61.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen62.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen63.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen64.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen65.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen66.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen67.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen68.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen69.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen70.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen71.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen72.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen73.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen74.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen75.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen76.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen77.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen78.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen79.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen80.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen81.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen82.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen83.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen84.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen85.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen86.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen87.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen88.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen89.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen90.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen91.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen92.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen93.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen94.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen95.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen96.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen97.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen98.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen99.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen100.webm" ),
+					TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen101.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen102.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen103.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen104.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen105.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen106.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen107.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen108.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen109.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen110.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen111.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen112.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen113.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen114.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen115.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen116.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen117.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen118.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen119.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen120.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen121.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen122.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen123.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen124.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen125.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen126.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen127.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen128.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen129.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen130.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen131.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen132.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen133.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen134.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen135.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen136.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen137.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen138.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen139.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen140.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen141.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen142.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen143.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen144.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen145.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen146.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen147.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen148.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen149.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen150.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen151.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen152.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen153.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen154.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen155.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen156.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen157.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen158.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen159.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen160.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen161.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen162.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen163.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen164.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen165.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen166.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen167.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen168.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen169.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen170.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen171.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen172.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen173.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen174.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen175.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen176.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen177.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen178.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen179.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen180.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen181.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen182.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen183.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen184.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen185.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen186.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen187.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen188.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen189.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen190.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen191.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen192.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen193.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen194.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen195.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen196.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen197.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen198.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen199.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen200.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen201.webm" ),
+					//TResourceVideo ( VideoFile =  "GameData:/Assets/Videos/LoadingScreen/loadscreen202.webm" ),
+                ]
+            ),
+
+            TBUCKTextDescriptor
+            (
+                ElementName = "OutGameLoadingHint"
+                ComponentFrame = TUIFramePropertyRTTI
+                (
+                    MagnifiableWidthHeight = [1080.0, 65.0]
+                    AlignementToFather = [0.5, 1.0]
+                    AlignementToAnchor = [0.5, 1.0]
+                )
+
+                ParagraphStyle = TParagraphStyle
+                (
+                    Alignment = UIText_Center
+                    VerticalAlignment = UIText_VerticalCenter
+                    InterLine = 0.1
+                )
+
+                IsClippable = true
+
+                TextStyle = "DefaultSubtitle"
+
+                ColorMode = ~/ColorMode/Override
+                BigLineAction = ~/BigLineAction/MultiLine
+                HorizontalFitStyle = ~/FitStyle/UserDefined
+                VerticalFitStyle = ~/FitStyle/MaxBetweenUserDefinedAndContent
+
+                TextColor = "Subtitle/Text"
+                TextSize = "32"
+
+
+                TextDico = ~/LocalisationConstantes/dico_interface_outgame
+
+                TypefaceToken = "Subtitles"
+            ),
+        ]
+        ComponentFrame = TUIFramePropertyRTTI( RelativeWidthHeight = [1,1] )
+
+        IsClippable = true
+        UniformDrawer = $/UserInterface/UIUniformDrawer
+    )
+
+    UniformDrawer = $/UserInterface/UIUniformDrawer
+)
+
+export LoadingPanelHandler is TUISpecificOutGameLoadingPanelHandler
+(
+    HUBContainerHandler = $/UI/HUBContainer/OutGameHUBContainerHandler
+    LoadingResource = ~/LoadingPanelResource
+)

@@ -1,0 +1,394 @@
+//-------------------------------------------------------------------------
+//----------------------------- ARTILLERY ---------------------------------
+//-------------------------------------------------------------------------
+
+//-------------------------------------------------------------------------
+// Missions
+//-------------------------------------------------------------------------
+private template Template_Artillery_TriggerHappy
+[
+    MinimumResourceForLaunch = MAP[],
+    ParametresDeMission = [],
+    GenerationSettingHolder = TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+    PoolModelList = [~/Pool_Artillery_TriggerHappy],
+    SupportZoneMaxRangeGRU = 25000,
+]
+is TMacroActionDescriptor_Artillery_Specific
+(
+    ParametresDeMission =
+    [
+        <GenerationSettingHolder>,
+        TArtilleryPositionningSettingHolder(SupportPointSafetyMargin = 1 SupportZoneMaxRangeGRU = <SupportZoneMaxRangeGRU>),
+        TArtilleryStrikeThreatSettingHolder(MinimumThreatPerSplashForKill = 25 MinimumThreatForSupport = 25 ),
+		
+		TMacroActionProductionSettingHolder(PoolModelList = <PoolModelList> ProdProperties = [TProdProperty_LaunchAsSoonAsPossible]),
+        TMacroActionLifetimeSettingHolder(MinimumResourceForLaunch = <MinimumResourceForLaunch>),
+		
+        TArtilleryStrikeSettingHolder(
+            ArtilleryStrikeThreatBonusPerTags =
+            [
+                (["Canon_AA"], 4.0),
+				(["ChasseurDeChar"], 4.0),
+                (["Infanterie_Spec_Defense"], 3.0),
+				(["Infanterie_AT"], 4.0),
+				(["Infanterie_AA"], 4.0),
+                (["Infanterie"], 3.0),
+				(["Commandant",], 3.0),
+				(["isGSR",], 3.0),
+				(["Sigint",], 3.0),
+				(["COC",], 3.0),
+				(["Air_Radar",], 3.0),
+                (["Artillerie"], 5.0),
+                (["Vehicule_Logistique"], 4.0),
+                (["Vehicule"], 1.0),
+				(["Vehicule_Transport_Arme"], 1.5),
+                (["Char"], 2.0),
+                (["Helo"], 0.5),
+            ]),
+        TMacroActionLifetimeSettingHolder(MinimumResourceForLaunch = <MinimumResourceForLaunch>),
+    ]
+    +
+    <ParametresDeMission>
+)
+//-------------------------------------------------------------------------
+export Artillery_TriggerHappy is Template_Artillery_TriggerHappy
+(
+)
+//-------------------------------------------------------------------------
+export Artillery_TriggerHappy_Autogen is Template_Artillery_TriggerHappy
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_Stage_1
+)
+//-------------------------------------------------------------------------
+export Artillery_TriggerHappy_1for4Corridors is Template_Artillery_TriggerHappy
+(
+    GenerationSettingHolder = TGenerationSettingHolder(GenerationType = TGenerationType_BasedOnNumberOfCorridors NumberLaunchBasedOnGenerationType = 4 AlsoConsiderTheseDescriptorsForMaintain = [])
+)
+//-------------------------------------------------------------------------
+export Artillery_TriggerHappy_1for2Corridors is Template_Artillery_TriggerHappy
+(
+    GenerationSettingHolder = TGenerationSettingHolder(GenerationType = TGenerationType_BasedOnNumberOfCorridors NumberLaunchBasedOnGenerationType = 2 AlsoConsiderTheseDescriptorsForMaintain = [])
+)
+//-------------------------------------------------------------------------
+export Artillery_Deployment_LongRange is Template_Artillery_TriggerHappy
+(
+    GenerationSettingHolder = TGenerationSettingHolder(GenerationType = TGenerationType_BasedOnNumberOfCorridors NumberLaunchBasedOnGenerationType = 4 AlsoConsiderTheseDescriptorsForMaintain = [])
+    PoolModelList = [~/Pool_Artillery_Support]
+    SupportZoneMaxRangeGRU = 25000
+)
+
+//-------------------------------------------------------------------------
+private template Template_Artillery_Sniper
+[
+    MinimumResourceForLaunch = MAP[],
+    ParametresDeMission = [],
+    GenerationSettingHolder = TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+    PoolModelList = [~/Pool_Artillery_Sniper]
+]
+is TMacroActionDescriptor_Artillery_Specific
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+        TArtilleryPositionningSettingHolder(SupportPointSafetyMargin = 1 SupportZoneMaxRangeGRU = 25000),
+        TArtilleryStrikeThreatSettingHolder(MinimumThreatPerSplashForKill = 40 MinimumThreatForSupport = 40),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible] PoolModelList = [~/Pool_Artillery_Sniper]),
+        TMacroActionLifetimeSettingHolder(MinimumResourceForLaunch = <MinimumResourceForLaunch>),
+        TArtilleryStrikeSettingHolder(
+            ArtilleryStrikeThreatBonusPerTags =
+            [
+                (["Canon_AA"], 6.0),
+				(["ChasseurDeChar"], 4.0),
+                (["Infanterie_Spec_Defense"], 3.0),
+				(["Infanterie_AT"], 4.0),
+				(["Infanterie_AA"], 4.0),
+                (["Infanterie"], 3.0),
+				(["Commandant",], 3.0),
+				(["isGSR",], 3.0),
+				(["Sigint",], 6.0),
+				(["COC",], 6.0),
+				(["Air_Radar",], 6.0),
+                (["Artillerie"], 10.0),
+                (["Vehicule_Logistique"], 8.0),
+                (["Vehicule"], 1.0),
+				(["Vehicule_Transport_Arme"], 1.5),
+                (["Char"], 2.0),
+                (["Helo"], 0.5),
+            ]
+        ),
+    ]
+)
+//-------------------------------------------------------------------------
+export Artillery_Sniper is Template_Artillery_Sniper
+(
+)
+//-------------------------------------------------------------------------
+export Artillery_Sniper_Autogen is Template_Artillery_Sniper
+(
+    MinimumResourceForLaunch = MAP [($/GFX/Resources/Resource_CommandPoints, 200), ($/GFX/Resources/Resource_Tickets, 40)]
+)
+//-------------------------------------------------------------------------
+private template Template_Artillery_Support
+[
+    MinimumResourceForLaunch = MAP[],
+    ParametresDeMission = [],
+    GenerationSettingHolder = TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+    PoolModelList = [~/Pool_Artillery_Support]
+]
+is TMacroActionDescriptor_Artillery_Specific
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+        TArtilleryPositionningSettingHolder(SupportPointSafetyMargin = 1 SupportZoneMaxRangeGRU = 25000),
+        TArtilleryStrikeThreatSettingHolder(MinimumThreatPerSplashForKill = 20  MinimumThreatForSupport = 20 ),
+		TArtilleryStrikeSettingHolder(
+            ArtilleryStrikeThreatBonusPerTags =
+            [
+                (["Canon_AA"], 4.0),
+				(["ChasseurDeChar"], 4.0),
+                (["Infanterie_Spec_Defense"], 3.0),
+				(["Infanterie_AT"], 4.0),
+				(["Infanterie_AA"], 4.0),
+                (["Infanterie"], 3.0),
+				(["Commandant",], 3.0),
+				(["isGSR",], 3.0),
+				(["Sigint",], 4.5),
+				(["COC",], 4.5),
+				(["Air_Radar",], 4.5),
+                (["Artillerie"], 5.0),
+                (["Vehicule_Logistique"], 4.0),
+                (["Vehicule"], 1.0),
+				(["Vehicule_Transport_Arme"], 1.5),
+                (["Char"], 2.0),
+                (["Helo"], 0.5),
+            ]
+        ),
+
+        TMacroActionProductionSettingHolder(PoolModelList = [~/Pool_Artillery_Support]),
+    ]
+)
+//-------------------------------------------------------------------------
+export Artillery_Support is Template_Artillery_Support
+(
+)
+//-------------------------------------------------------------------------
+export Artillery_Support_Autogen is Template_Artillery_Support
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_Stage_1
+)
+//-------------------------------------------------------------------------
+private template Template_Artillery_Expensive
+[
+    MinimumResourceForLaunch = MAP[],
+    ParametresDeMission = [],
+    GenerationSettingHolder = TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+    PoolModelList = [~/Pool_Artillery_Expensive]
+]
+is TMacroActionDescriptor_Artillery_Specific
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+        TArtilleryPositionningSettingHolder(SupportPointSafetyMargin = 1 SupportZoneMaxRangeGRU = 25000),
+        TArtilleryStrikeThreatSettingHolder(MinimumThreatPerSplashForKill = 50 MinimumThreatForSupport = 50),
+
+        TMacroActionProductionSettingHolder(PoolModelList = [~/Pool_Artillery_Expensive] ProdProperties = [TProdProperty_LaunchAsSoonAsPossible]),
+        TMacroActionLifetimeSettingHolder(MinimumResourceForLaunch = <MinimumResourceForLaunch>),
+
+        TArtilleryStrikeSettingHolder(
+            ArtilleryStrikeThreatBonusPerTags =
+            [
+                (["Canon_AA"], 4.0),
+				(["ChasseurDeChar"], 4.0),
+                (["Infanterie_Spec_Defense"], 3.0),
+				(["Infanterie_AT"], 4.0),
+				(["Infanterie_AA"], 4.0),
+                (["Infanterie"], 3.0),
+				(["Commandant",], 3.0),
+				(["isGSR",], 3.0),
+				(["Sigint",], 6.0),
+				(["COC",], 6.0),
+				(["Air_Radar",], 6.0),
+                (["Artillerie"], 5.0),
+                (["Vehicule_Logistique"], 8.0),
+                (["Vehicule"], 1.0),
+				(["Vehicule_Transport_Arme"], 1.5),
+                (["Char"], 2.0),
+                (["Helo"], 0.5),
+            ]
+        ),
+
+        TArtilleryMoveAfterShootSettingHolder(),
+    ]
+)
+//-------------------------------------------------------------------------
+export Artillery_Expensive is Template_Artillery_Expensive
+(
+)
+//-------------------------------------------------------------------------
+export Artillery_Expensive_Autogen is Template_Artillery_Expensive
+(
+    MinimumResourceForLaunch = MAP [($/GFX/Resources/Resource_CommandPoints, 300), ($/GFX/Resources/Resource_Tickets, 60)]
+)
+//-------------------------------------------------------------------------
+private template Template_Artillery_Cluster
+[
+    MinimumResourceForLaunch = MAP[],
+    ParametresDeMission = [],
+    GenerationSettingHolder = TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+    PoolModelList = [~/Pool_Artillery_Cluster]
+]
+is TMacroActionDescriptor_Artillery_Specific
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+        TArtilleryPositionningSettingHolder(SupportPointSafetyMargin = 1 SupportZoneMaxRangeGRU = 25000),
+        TArtilleryStrikeThreatSettingHolder(MinimumThreatPerSplashForKill = 50 MinimumThreatForSupport = 50),
+
+        TMacroActionProductionSettingHolder(PoolModelList = [~/Pool_Artillery_Cluster] ProdProperties = [TProdProperty_LaunchAsSoonAsPossible]),
+        TMacroActionLifetimeSettingHolder(MinimumResourceForLaunch = <MinimumResourceForLaunch>),
+
+        TArtilleryStrikeSettingHolder(
+            ArtilleryStrikeThreatBonusPerTags =
+            [
+                (["Canon_AA"], 2.0),
+				(["ChasseurDeChar"], 2.0),
+                (["Infanterie_Spec_Defense"], 1.5),
+				(["Infanterie_AT"], 2.0),
+				(["Infanterie_AA"], 2.0),
+                (["Infanterie"], 1.5),
+				(["Commandant",], 1.5),
+				(["isGSR",], 1.5),
+				(["Sigint",], 6.0),
+				(["COC",], 6.0),
+				(["Air_Radar",], 6.0),
+                (["Artillerie"], 2.5),
+				(["Artillerie_SP"], 5.0),
+                (["Vehicule_Logistique"], 4.0),
+                (["Vehicule"], 2.0),
+				(["Vehicule_Transport_Arme"], 3.0),
+                (["Char"], 4.0),
+                (["Helo"], 1.0),
+            ]
+        ),
+    ]
+)
+//-------------------------------------------------------------------------
+export Artillery_Cluster is Template_Artillery_Cluster
+(
+)
+//-------------------------------------------------------------------------
+export Artillery_Cluster_Autogen is Template_Artillery_Cluster
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_Stage_1
+)
+
+// Pool Models
+//-------------------------------------------------------------------------
+export Pool_Artillery_TriggerHappy is TPoolModel
+(
+    ModelList = [
+    TPoolElement(
+        DescriptorId = GUID:{80abfc9e-d931-11e8-975b-2c56dc4c150d}
+        Required = true
+        Nb = 1
+        IndexPriorityOverPrice = false
+        PriceComparisonMethod = EPriceComparatorType/Random
+        TagsPriority = [
+            "Artillerie_Courte_Portee",
+        ]
+    ),
+    ]
+)
+//-------------------------------------------------------------------------
+export Pool_Artillery_Support is TPoolModel
+(
+    ModelList = [
+    TPoolElement(
+        DescriptorId = GUID:{80abfc9f-d931-11e8-a532-2c56dc4c150d}
+        Required = true
+        Nb = 1
+        IndexPriorityOverPrice = false
+        PriceComparisonMethod = EPriceComparatorType/Random
+        TagsPriority = [
+            "Artillerie_Longue_Portee",
+        ]
+    ),
+    ]
+)
+//-------------------------------------------------------------------------
+export Pool_Artillery_Expensive is TPoolModel
+(
+    ModelList = [
+    TPoolElement(
+        DescriptorId = GUID:{80abfca0-d931-11e8-a4d2-2c56dc4c150d}
+        Required = true
+        Nb = 1
+        IndexPriorityOverPrice = false
+        PriceComparisonMethod = EPriceComparatorType/Random
+        TagsPriority = [
+            "Artillerie_MLRS",
+        ]
+    ),
+    TPoolElement(
+        DescriptorId = GUID:{c4f4938f-f1ff-4873-9f0a-54f9dfd4e34a}
+        Required = false
+        Nb = 1
+        IndexPriorityOverPrice = true
+        PriceComparisonMethod = EPriceComparatorType/Random
+        TagsPriority = ["Vehicule_Logistique"]
+    ),
+    ]
+)
+//-------------------------------------------------------------------------
+export Pool_Artillery_Sniper is TPoolModel
+(
+    ModelList = [
+    TPoolElement(
+        DescriptorId = GUID:{9b64f06e-d796-11e8-a573-704d7b2c87d4}
+        Required = true
+        Nb = 1
+        IndexPriorityOverPrice = true
+		PriceComparisonMethod = EPriceComparatorType/Random
+        TagsPriority = [
+			"Artillerie_Sniper",
+            "Artillerie_Longue_Portee",
+        ]
+    ),
+        TPoolElement(
+        DescriptorId = GUID:{c4f4938f-f1ff-4873-9f0a-54f9dfd4e34b}
+        Required = false
+        Nb = 1
+        IndexPriorityOverPrice = true
+        PriceComparisonMethod = EPriceComparatorType/Random
+        TagsPriority = ["Vehicule_Logistique"]
+    ),
+    ]
+)
+//-------------------------------------------------------------------------
+export Pool_Artillery_Cluster is TPoolModel
+(
+    ModelList = [
+    TPoolElement(
+        DescriptorId = GUID:{9b74f06e-7796-17e8-a773-704d7b2c77d4}
+        Required = true
+        Nb = 1
+        IndexPriorityOverPrice = true
+		PriceComparisonMethod = EPriceComparatorType/MostExpensive
+        TagsPriority = [
+			"Artillerie_Cluster",
+        ]
+    ),
+        TPoolElement(
+        DescriptorId = GUID:{c4f4938f-f1ff-4873-9f0a-54f9dfd4e34c}
+        Required = false
+        Nb = 1
+        IndexPriorityOverPrice = true
+        PriceComparisonMethod = EPriceComparatorType/Random
+        TagsPriority = ["Vehicule_Logistique"]
+    ),
+    ]
+)
+

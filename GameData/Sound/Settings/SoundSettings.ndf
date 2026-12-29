@@ -1,0 +1,1729 @@
+// Toutes les distances dans ce fichier sont en mètres.
+//
+//
+//  Spatialized                 Active la spatialisation du son.
+//  UseMicroCanon         Active l'atténuation des sons hors-champ.
+//  ChannelRange          Requis: Reserve un intervalle de canaux pour ce TSoundSettings.
+//                        Plusieurs TSoundSettings peuvent partager des canaux, mais ils pourront alors interférer les un avec les autres
+//                        Cette reservation n'existe que pour les sons 2D et est ignorées pour les sons 3D.
+//
+//  FadeDistanceNear      Distance à la source à partir de laquelle l'attenuation du volume commence.
+//  FadeDistanceFar       Distance à la source au dela de laquelle l'atténuation du volume est maximale (=son inaudible).
+//
+//  UseLowPass            Active l'étouffement progressif du son selon l'éloignement.
+//  LowPassDistanceNear   Distance à la source en dessous de laquelle aucun étouffement n'est appliqué.
+//  LowPassDistanceFar    Distance à la source au dessus de laquelle l'étouffement est maximal.
+//
+//  DopplerSettings       Spécifie le TDopplerSettings à utiliser (optionel).
+
+export GlobalDopplerSettings is TDopplerSettings
+(
+    SoundCelerity = 343 // m/s
+    PitchVelocity = 25.0
+    PitchRange = [ 0.5, 5.0 ]
+)
+
+export HelicoDopplerSettings is TDopplerSettings
+(
+    SoundCelerity = 343 // m/s
+    PitchVelocity = 25.0
+    PitchRange = [ 0.5, 5.0 ]
+)
+
+export AcknowUnit_SoundSettings is TSoundSettings
+(
+    IgnoreDynamicCompression = True
+    Pitch = 1.0
+
+    Fader = ~/AcknowUnitFader
+    ChannelRange = [0, 0]
+)
+
+export Dialog_SoundSettings is TSoundSettings
+(
+    ChannelRange = [1, 2]
+    IgnoreDynamicCompression = True
+    Pitch = 1.0
+
+    Fader = ~/DialogGfxFader
+)
+
+export HUD_SoundSettings is TSoundSettings
+(
+    IgnoreDynamicCompression = True
+    Pitch = 1.0
+    ChannelRange = [3, 7]
+
+    Fader = ~/HudVolumeControlFader
+)
+
+export Ambiance_2D_SoundSettings is TSoundSettings
+(
+    Pitch = 1.0
+    ChannelRange = [3, 7]
+
+    Fader = ~/Ambience2DFader
+)
+
+export SoundSettings_Strategic_Move is TSoundSettings
+(
+    ChannelRange = [3, 7]
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Fader = ~/FXVolumeControlFader
+)
+
+export SoundSettings_Steelman_Combat is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceNear = 1
+    FadeDistanceFar  = 20000
+
+    UseLowPass = True
+    LowPassDistanceNear = 1
+    LowPassDistanceFar  = 10000
+
+    Fader = ~/Volume10Fader
+)
+
+export SoundSettings_Ambiance_City_Evenements is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 1500
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 750
+    LowPassDistanceNear = 1
+
+    Fader = ~/GlobalAmbienceFader
+)
+
+export SoundSettings_Ambiance_HLM_Evenements is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 1500
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 750
+    LowPassDistanceNear = 1
+
+    Fader = ~/GlobalAmbienceFader
+)
+
+export SoundSettings_Ambiance_Ferme_Evenements is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 1500
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 750
+    LowPassDistanceNear = 1
+
+    Fader = ~/GlobalAmbienceFader
+)
+
+export SoundSettings_Ambiance_Indus_Evenements is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 1500
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 750
+    LowPassDistanceNear = 1
+
+    Fader = ~/GlobalAmbienceFader
+)
+
+export SoundSettings_Ambiance_City is TSoundSettings
+(
+    Pitch = 1.0
+	RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 1500
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 750
+    LowPassDistanceNear = 1
+
+    Fader = ~/GlobalAmbienceFader
+)
+
+export SoundSettings_Ambiance_Dam is TSoundSettings
+(
+    Pitch = 1.0
+	RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 1500
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 750
+    LowPassDistanceNear = 1
+
+    Fader = ~/GlobalAmbienceFader
+)
+
+export SoundSettings_Ambiance_Eau is TSoundSettings
+(
+    Pitch = 1.0
+	RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 1500
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 750
+    LowPassDistanceNear = 1
+
+    Fader = ~/GlobalAmbienceFader
+)
+
+export SoundSettings_Ambiance_Ferme is TSoundSettings
+(
+    Pitch = 1.0
+	RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 1500
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 750
+    LowPassDistanceNear = 1
+
+    Fader = ~/GlobalAmbienceFader
+)
+
+export SoundSettings_Ambiance_Indus is TSoundSettings
+(
+    Pitch = 1.0
+	RandomPitch = 0.2
+	
+    Spatialized = True
+    FadeDistanceFar  = 1500
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 750
+    LowPassDistanceNear = 1
+
+    Fader = ~/GlobalAmbienceFader
+)
+
+export SoundSettings_Moteur is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    UseFogOfWar = True
+    FadeDistanceNear = 1
+    FadeDistanceFar  = 1000
+
+    UseLowPass = True
+    LowPassDistanceNear =   1
+    LowPassDistanceFar  = 500
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume8Fader
+)
+
+export SoundSettings_Moteur_Helico is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    UseFogOfWar = True
+    FadeDistanceFar  = 1500
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 750
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume5Fader
+)
+
+export SoundSettings_Moteur_Helico_Low_Pitch is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2 
+
+    Spatialized = True
+    UseFogOfWar = True
+    FadeDistanceFar  = 3000
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 1500
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume10Fader
+)
+
+export SoundSettings_Moteur_Avion is TSoundSettings
+(
+    Pitch = 1.0 //2
+    RandomPitch = 0.2
+
+    Spatialized = True
+    UseFogOfWar = True
+    FadeDistanceFar  = 6000
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 3000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume5Fader
+)
+
+export SoundSettings_Default is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 2000
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 1000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume20Fader
+)
+
+export SoundSettings_Flamethrower is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 2000
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 1000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume20Fader
+)
+
+export SoundSettings_Fire_Burn is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 1000
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 500
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume10Fader
+)
+
+export SoundSettings_Fire_Burn_mid is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 1250
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 625
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume10Fader
+)
+
+export SoundSettings_Fire_Burn_distant is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 1500
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 750
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume10Fader
+)
+
+export SoundSettings_Death is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 1500
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 1000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume20Fader
+)
+
+export SoundSettings_Deplacement_Infanterie is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    UseFogOfWar = True
+    FadeDistanceFar  = 1500
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 1000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume20Fader
+)
+
+export SoundSettings_Impact_Balles is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 1500
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 1000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume12Fader
+)
+
+export SoundSettings_Tir_Fusil_Mitrailleur is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 1875
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 1250
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume12Fader
+)
+
+export SoundSettings_Tir_Fusil_Mitrailleur_mid is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 3750
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 2500
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume16Fader
+)
+
+export SoundSettings_Tir_Fusil_Mitrailleur_distant is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 5625
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 3750
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume20Fader
+)
+
+export SoundSettings_Tir_Mitrailleuse_legere is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 1875
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 1250
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume8Fader
+)
+
+export SoundSettings_Tir_Mitrailleuse_legere_mid is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 3750
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 2500
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume12Fader
+)
+
+export SoundSettings_Tir_Mitrailleuse_legere_distant is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 5625
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 3750
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume16Fader
+)
+
+export SoundSettings_Tir_Mitrailleuse_Inf is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.1
+
+    Spatialized = True
+    FadeDistanceFar  = 1875
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 1250
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume8Fader
+)
+
+export SoundSettings_Tourelles is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 500
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    UseFogOfWar = True
+    LowPassDistanceFar  = 250
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume20Fader
+)
+
+export SoundSettings_Tir_Mitrailleuse_lourde is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 2250
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 1500
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume6Fader
+)
+
+export SoundSettings_Tir_Mitrailleuse_lourde_mid is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 4500
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 3000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume9Fader
+)
+
+export SoundSettings_Tir_Mitrailleuse_lourde_distant is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 6750
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 4500
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume12Fader
+)
+
+export SoundSettings_Tir_Autocanon is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 3000
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 2000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume20Fader
+)
+
+export SoundSettings_Tir_Autocanon_mid is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 6000
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 4000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume30Fader
+)
+
+export SoundSettings_Tir_Autocanon_distant is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 9000
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 6000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume40Fader
+)
+
+export SoundSettings_Tir_Autocanon_Vanilla is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 3000
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 2000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume12Fader
+)
+
+export SoundSettings_Tir_Canon_Moyen is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 3750
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 2500
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume18Fader
+)
+
+export SoundSettings_Tir_Canon_Moyen_mid is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 7500
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 7500
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume27Fader
+)
+
+export SoundSettings_Tir_Canon_Moyen_distant is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 11250
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 7500
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume36Fader
+)
+
+export SoundSettings_Tir_Canon_Gros is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 5250
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 3500
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume16Fader
+)
+
+export SoundSettings_Tir_Canon_Gros_mid is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 10500
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 7000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume24Fader
+)
+
+export SoundSettings_Tir_Canon_Gros_distant is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 15750
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 10500
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume32Fader
+)
+
+export SoundSettings_Tir_Canon_Tres_Gros is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 6000
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 4000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume14Fader
+)
+
+export SoundSettings_Tir_Canon_Tres_Gros_mid is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 12000
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 8000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume21Fader
+)
+
+export SoundSettings_Tir_Canon_Tres_Gros_distant is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 18000
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 12000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume28Fader
+)
+
+export SoundSettings_Incoming_Shell is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 15750
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 10500
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume32Fader
+)
+
+export SoundSettings_Propulsion_Missile_Petit is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 2250
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 1500
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume8Fader
+)
+
+export SoundSettings_Propulsion_Missile_Moyen is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 3000
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 2000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume12Fader
+)
+
+export SoundSettings_Propulsion_Missile_Gros is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 3750
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 2500
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume16Fader
+)
+
+export SoundSettings_Tir_Missile_Petit is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 2250
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 1500
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume10Fader
+)
+
+export SoundSettings_Tir_Missile_Petit_mid is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 4500
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 3000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume15Fader
+)
+
+export SoundSettings_Tir_Missile_Petit_distant is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 6750
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 4500
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume20Fader
+)
+
+export SoundSettings_Tir_Missile_Moyen is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 3000
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 2000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume6Fader
+)
+
+export SoundSettings_Tir_Missile_Moyen_mid is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 6000
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 4000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume9Fader
+)
+
+export SoundSettings_Tir_Missile_Moyen_distant is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 9000
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 6000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume12Fader
+)
+
+export SoundSettings_Tir_Missile_Gros is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 3750
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 2500
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume4Fader
+)
+
+export SoundSettings_Tir_Missile_Gros_mid is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 5625
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 3750
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume6Fader
+)
+
+export SoundSettings_Tir_Missile_Gross_distant is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.2
+
+    Spatialized = True
+    FadeDistanceFar  = 11250
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 7500
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume8Fader
+)
+
+export SoundSettings_MLRS_Moyen is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 4500
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 3000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume16Fader
+)
+
+export SoundSettings_MLRS_Moyen_mid is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 9000
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 6000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume24Fader
+)
+
+export SoundSettings_MLRS_Moyen_distant is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 13500
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 9000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume32Fader
+)
+
+export SoundSettings_MLRS is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 6000
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 4000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume12Fader
+)
+
+export SoundSettings_MLRS_mid is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 12000
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 8000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume18Fader
+)
+
+export SoundSettings_MLRS_distant is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceFar  = 18000
+    FadeDistanceNear = 1
+
+    UseLowPass = True
+    LowPassDistanceFar  = 12000
+    LowPassDistanceNear = 1
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume24Fader
+)
+
+export SoundSettings_Mort_Unite_Petite is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear = 1
+    FadeDistanceFar  = 2000
+
+    UseLowPass = True
+    LowPassDistanceNear =   1
+    LowPassDistanceFar  = 1000
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume20Fader
+)
+
+export SoundSettings_Mort_Unite_Petite_mid is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear = 1
+    FadeDistanceFar  = 4000
+
+    UseLowPass = True
+    LowPassDistanceNear =   1
+    LowPassDistanceFar  = 2000
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume30Fader
+)
+
+export SoundSettings_Mort_Unite_Petite_distant is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear = 1
+    FadeDistanceFar  = 6000
+
+    UseLowPass = True
+    LowPassDistanceNear =   1
+    LowPassDistanceFar  = 3000
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume40Fader
+)
+
+export SoundSettings_Mort_Unite_Moyen is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear =     1
+    FadeDistanceFar  = 2500
+
+    UseLowPass = True
+    LowPassDistanceNear =  1
+    LowPassDistanceFar  = 1250
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume18Fader
+)
+
+export SoundSettings_Mort_Unite_Moyen_mid is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear =     1
+    FadeDistanceFar  = 5000
+
+    UseLowPass = True
+    LowPassDistanceNear =  1
+    LowPassDistanceFar  = 2500
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume27Fader
+)
+
+export SoundSettings_Mort_Unite_Moyen_distant is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear =     1
+    FadeDistanceFar  = 7500
+
+    UseLowPass = True
+    LowPassDistanceNear =  1
+    LowPassDistanceFar  = 3750
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume36Fader
+)
+
+export SoundSettings_Mort_Unite_Grosse is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear =     1
+    FadeDistanceFar  = 3000
+
+    UseLowPass = True
+    LowPassDistanceNear =  1
+    LowPassDistanceFar  = 1500
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume8Fader
+)
+
+export SoundSettings_Mort_Unite_Grosse_mid is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear =     1
+    FadeDistanceFar  = 6000
+
+    UseLowPass = True
+    LowPassDistanceNear =  1
+    LowPassDistanceFar  = 3000
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume12Fader
+)
+
+export SoundSettings_Mort_Unite_Grosse_distant is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear =     1
+    FadeDistanceFar  = 9000
+
+    UseLowPass = True
+    LowPassDistanceNear =  1
+    LowPassDistanceFar  = 4500
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume16Fader
+)
+
+export SoundSettings_Tres_Petits_Impact_HE is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear = 1
+    FadeDistanceFar  = 3000
+
+    UseLowPass = True
+    LowPassDistanceNear = 1
+    LowPassDistanceFar  = 1500
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume20Fader
+)
+
+export SoundSettings_Tres_Petits_Impact_HE_mid is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear = 1
+    FadeDistanceFar  = 6000
+
+    UseLowPass = True
+    LowPassDistanceNear = 1
+    LowPassDistanceFar  = 3000
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume30Fader
+)
+
+export SoundSettings_Tres_Petits_Impact_HE_distant is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear = 1
+    FadeDistanceFar  = 9000
+
+    UseLowPass = True
+    LowPassDistanceNear = 1
+    LowPassDistanceFar  = 4500
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume40Fader
+)
+
+export SoundSettings_Petits_Impact_HE is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear = 1
+    FadeDistanceFar  = 3750
+
+    UseLowPass = True
+    LowPassDistanceNear = 1
+    LowPassDistanceFar  = 1875
+	
+    Fader = ~/Volume18Fader
+)
+
+export SoundSettings_Petits_Impact_HE_mid is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear = 1
+    FadeDistanceFar  = 7500
+
+    UseLowPass = True
+    LowPassDistanceNear = 1
+    LowPassDistanceFar  = 3750
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume27Fader
+)
+
+export SoundSettings_Petits_Impact_HE_distant is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear = 1
+    FadeDistanceFar  = 11250
+
+    UseLowPass = True
+    LowPassDistanceNear = 1
+    LowPassDistanceFar  = 5625
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume36Fader
+)
+
+export SoundSettings_Moyen_Impact_HE is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear = 1
+    FadeDistanceFar  = 4500
+
+    UseLowPass = True
+    LowPassDistanceNear = 1
+    LowPassDistanceFar  = 2250
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume16Fader
+)
+
+export SoundSettings_Moyen_Impact_HE_mid is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear = 1
+    FadeDistanceFar  = 9000
+
+    UseLowPass = True
+    LowPassDistanceNear = 1
+    LowPassDistanceFar  = 4500
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume24Fader
+)
+
+export SoundSettings_Moyen_Impact_HE_cluster is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear = 1
+    FadeDistanceFar  = 4500
+
+    UseLowPass = True
+    LowPassDistanceNear = 1
+    LowPassDistanceFar  = 1500
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume16Fader
+)
+
+export SoundSettings_Moyen_Impact_HE_distant is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear = 1
+    FadeDistanceFar  = 13500
+
+    UseLowPass = True
+    LowPassDistanceNear = 1
+    LowPassDistanceFar  = 6750
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume32Fader
+)
+
+export SoundSettings_Gros_Impact_HE is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear = 1
+    FadeDistanceFar  = 5250
+
+    UseLowPass = True
+    LowPassDistanceNear = 1
+    LowPassDistanceFar  = 2650
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume14Fader
+)
+
+export SoundSettings_Gros_Impact_HE_mid is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear = 1
+    FadeDistanceFar  = 10500
+
+    UseLowPass = True
+    LowPassDistanceNear = 1
+    LowPassDistanceFar  = 5250
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume21Fader
+)
+
+export SoundSettings_Gros_Impact_HE_distant is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear = 1
+    FadeDistanceFar  = 15750
+
+    UseLowPass = True
+    LowPassDistanceNear = 1
+    LowPassDistanceFar  = 7875
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume28Fader
+)
+
+export SoundSettings_Tres_Gros_Impact_HE is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear = 1
+    FadeDistanceFar  = 6000
+
+    UseLowPass = True
+    LowPassDistanceNear = 1
+    LowPassDistanceFar  = 3000
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume12Fader
+)
+
+export SoundSettings_Tres_Gros_Impact_HE_mid is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear = 1
+    FadeDistanceFar  = 12000
+
+    UseLowPass = True
+    LowPassDistanceNear = 1
+    LowPassDistanceFar  = 6000
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume18Fader
+)
+
+export SoundSettings_Tres_Gros_Impact_HE_distant is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear = 1
+    FadeDistanceFar  = 18000
+
+    UseLowPass = True
+    LowPassDistanceNear = 1
+    LowPassDistanceFar  = 9000
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume24Fader
+)
+
+export SoundSettings_Nuke is TSoundSettings
+(
+    Pitch = 1.0
+    RandomPitch = 0.4
+
+    Spatialized = True
+    FadeDistanceNear = 1
+    FadeDistanceFar  = 22500
+
+    UseLowPass = True
+    LowPassDistanceNear = 1
+    LowPassDistanceFar  = 11250
+	
+	DopplerSettings = GlobalDopplerSettings
+
+    Fader = ~/Volume10Fader
+)
+
+//new
+export SoundSettings_Impact_Balles_legeres is TSoundSettings
+(
+    Pitch = 1
+    RandomPitch = 0.5 //0.2
+
+    Spatialized = true
+    FadeDistanceFar  = 800 //465
+    FadeDistanceNear = 100 //0
+
+    UseLowPass = true
+    LowPassDistanceFar  = 200 //375
+    LowPassDistanceNear = 50 //18
+
+    Fader = ~/FXVolumeControlFader
+)
+export SoundSettings_Impact_SAM is TSoundSettings
+(
+    Pitch = 1
+    RandomPitch = 0.15
+
+    Spatialized = true
+    FadeDistanceNear =     0
+    FadeDistanceFar  = 28000
+
+    UseLowPass = true
+    LowPassDistanceNear =   23
+    LowPassDistanceFar  = 4600
+
+    Fader = ~/FXVolumeControlFader
+)

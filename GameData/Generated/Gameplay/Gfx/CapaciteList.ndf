@@ -1,0 +1,2413 @@
+// Ne pas éditer, ce fichier est généré par CapacityNDFFileWriter
+
+export Capacite_Instructor_INF is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{372beef8-db90-445d-99fa-434e5fa14b85}
+    Name                    = "Instructor_INF"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger                 = ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 500
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_Instructor
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = False
+    TargetInSelf            = False
+    TargetMySelf            = False
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_soloselected | ~/CapaciteFeedbackActivationMask_allied
+    DisplayRangeColor       = RGBA[248,248,248,200]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags       = [
+        "Infanterie",
+		"Inf_instructed",
+    ]
+    ForbiddenTargetTags     = [
+    ]
+
+)
+export Capacite_Counter_Battery_Radar is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{75ff4088-1878-4d1e-a84d-b3f2eccaddc8}
+    Name                    = "Counter_Battery_Radar"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger                 = ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_ennemi
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 8500
+    CastTime                = 0.00
+    CheckVisibility         = False
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_revealUnit
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_soloselected | ~/CapaciteFeedbackActivationMask_anyalliance
+    DisplayRangeColor       = RGBA[220,40,40,255]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags       = [
+        "CBR_cible",
+    ]
+    ForbiddenTargetTags     = [
+    ]
+    Conditions              = [
+        ~/ConditionTagNotRaisedInUnit_RadioJammed,
+		~/ConditionTagNotRaisedInUnit_jammed,
+		~/ConditionTagNotRaisedInUnit_jammed_high,
+		~/ConditionTagNotRaisedInUnit_jammed_low,
+		~/ConditionNotInMovement,
+		~/ConditionTagNotRaisedInUnit_Panique,
+    ]
+)
+export Capacite_Counter_Battery_Radar_Upgraded is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{75ff7083-1898-439e-a89d-b3f9ecca9dc8}
+    Name                    = "Counter_Battery_Radar_Upgraded"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger                 = ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_ennemi
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 10000
+    CastTime                = 0.00
+    CheckVisibility         = False
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_revealUnit
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_soloselected | ~/CapaciteFeedbackActivationMask_anyalliance
+    DisplayRangeColor       = RGBA[220,40,40,255]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags       = [
+        "CBR_cible",
+    ]
+    ForbiddenTargetTags     = [
+    ]
+    Conditions              = [
+        ~/ConditionTagNotRaisedInUnit_RadioJammed,
+		~/ConditionTagNotRaisedInUnit_jammed,
+		~/ConditionTagNotRaisedInUnit_jammed_high,
+		~/ConditionTagNotRaisedInUnit_jammed_low,
+		~/ConditionNotInMovement,
+		~/ConditionTagNotRaisedInUnit_Panique,
+    ]
+)
+export Capacite_jammer_arty is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{4bcbd225-2ea6-4389-9f9a-17a5025d3055}
+    Name                    = "jammer_arty"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger                 = ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_ennemi
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 3887
+    CastTime                = 0.00
+    CheckVisibility         = False
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_electronic_warfare_arty
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_selected | ~/CapaciteFeedbackActivationMask_anyalliance
+    DisplayRangeColor       = RGBA[0,255,255,255]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags       = [
+        "Artillerie",
+        "Reco",
+    ]
+    ForbiddenTargetTags     = [
+    ]
+
+)
+export Capacite_Instructor_TNK is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{2d12901e-ed56-4519-8fda-6632f2444e9c}
+    Name                    = "Instructor_TNK"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger                 = ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 500
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_Instructor
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = False
+    TargetInSelf            = False
+    TargetMySelf            = False
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_soloselected | ~/CapaciteFeedbackActivationMask_allied
+    DisplayRangeColor       = RGBA[248,248,248,200]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags       = [
+        "Char_Standard",
+    ]
+    ForbiddenTargetTags     = [
+    ]
+
+)
+export Capacite_Artillerie_tag_on_shoot is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{2400c519-1681-42a7-ade0-c6db41be8516}
+    Name                    = "Artillerie_tag_on_shoot"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger                 = ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 0
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_Ajoute_Tag_CBR_cible
+    CapacityDuration        = -1.00
+    TargetInBuilding        = False
+    TargetInTransport       = False
+    TargetInSelf            = False
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags       = [
+    ]
+    ForbiddenTargetTags     = [
+    ]
+    Conditions              = [
+        ~/ConditionTimeAfterShot_15000,
+    ]
+)
+export Capacite_militia is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{070fde78-1545-4fa8-9010-278172d62e5c}
+    Name                    = "militia"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 0
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_militia
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = False
+    TargetInSelf            = False
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags       = [
+    ]
+    ForbiddenTargetTags     = [
+    ]
+    Conditions              = [
+        ~/ConditionTagNotRaisedInUnit_reserviste_immune,
+    ]
+)
+export Capacite_laser_warning is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{20675330-337e-4f34-9034-0v14b727079f}
+    Name                    = "laser_warning"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_laser_warning
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+    ]
+)
+export Capacite_nonmove_entrench_1 is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{8d317125-e213-4514-53d8-6921a855feb8}
+    Name                    = "nonmove_entrench_1"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 180.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_nonmove_entrench_1
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = False
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionNotInMovement,
+		~/ConditionTagNotRaisedInUnit_nonmove_entrench_2,
+		~/ConditionTagNotRaisedInUnit_nonmove_entrench_3,
+    ]
+)
+export Capacite_nonmove_entrench_2 is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{8d317155-e213-4564-53d8-6921a856feb8}
+    Name                    = "nonmove_entrench_2"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 360.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_nonmove_entrench_2
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = False
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+		~/ConditionNotInMovement,
+		~/ConditionTagNotRaisedInUnit_nonmove_entrench_3,
+    ]
+)
+export Capacite_nonmove_entrench_3 is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{8d517165-e213-6514-55d8-6921a855fe68}
+    Name                    = "nonmove_entrench_3"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 540.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_nonmove_entrench_3
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = False
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+		~/ConditionNotInMovement,
+    ]
+)
+export Capacite_nonmove_entrench_crew_1 is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{8d717125-e713-4714-5378-6921a875feb8}
+    Name                    = "nonmove_entrench_crew_1"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 180.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_nonmove_entrench_crew_1
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = False
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionNotInMovement,
+		~/ConditionTagNotRaisedInUnit_nonmove_entrench_crew_2,
+		~/ConditionTagNotRaisedInUnit_nonmove_entrench_crew_3,
+    ]
+)
+export Capacite_nonmove_entrench_crew_2 is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{8d377155-e217-4764-5377-6927a856feb8}
+    Name                    = "nonmove_entrench_crew_2"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 360.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_nonmove_entrench_crew_2
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = False
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+		~/ConditionNotInMovement,
+		~/ConditionTagNotRaisedInUnit_nonmove_entrench_crew_3,
+    ]
+)
+export Capacite_nonmove_entrench_crew_3 is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{8d717165-e713-6574-75d8-6971a855fe68}
+    Name                    = "nonmove_entrench_crew_3"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 540.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_nonmove_entrench_crew_3
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = False
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+		~/ConditionNotInMovement,
+    ]
+)
+export Capacite_nonmove_cover is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{8d382125-e713-4874-88d8-6981a557f8b5}
+    Name                    = "nonmove_cover"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 1.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_nonmove_cover
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = False
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionNotInMovement,
+    ]
+)
+export Capacite_nonmove_concealment is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{8d312125-e213-4514-83d8-6921a557feb5}
+    Name                    = "nonmove_concealment"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 10.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_nonmove_concealment
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionNotInMovement,
+    ]
+)
+export Capacite_COC is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{c5266c39-d304-4d30-8c15-7ff72e65cf5a}
+    Name                    = "COC"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 3000
+    CastTime                = 0.00
+    CheckVisibility         = False
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_COC
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = False
+    TargetInSelf            = False
+    TargetMySelf            = False
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_soloselected | ~/CapaciteFeedbackActivationMask_allied
+    DisplayRangeColor       = RGBA[50,220,80,200]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags      = [
+        "Char",
+        "Infanterie",
+		"ChasseurDeChar",
+		"ChasseurDeChar_Standard",
+		"Vehicule_Reco",
+        "Vehicule_Transport_Arme",
+		"Vehicule_Appui",
+		"Vehicule_CMD",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+	Conditions              = [
+		~/ConditionTagNotRaisedInUnit_RadioJammed_gsr,
+        ~/ConditionNotInMovement,
+		~/ConditionTagNotRaisedInUnit_Panique,
+    ]
+)
+export Capacite_COC_Helo is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{c5266c39-d304-4d30-8c15-7ff72e65cfvc}
+    Name                    = "COC_Helo"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 3000
+    CastTime                = 0.00
+    CheckVisibility         = False
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_COC_Helo
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = False
+    TargetInSelf            = False
+    TargetMySelf            = False
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_soloselected | ~/CapaciteFeedbackActivationMask_allied
+    DisplayRangeColor       = RGBA[50,220,80,200]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags      = [
+        "Helo_AT",
+		"Helo_Reco",
+		"Helo_Gunship",
+		"Helo_Transport_Arme",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+	Conditions              = [
+		~/ConditionTagNotRaisedInUnit_RadioJammed_gsr,
+        ~/ConditionNotInMovement,
+		~/ConditionTagNotRaisedInUnit_Panique,
+    ]
+)
+export Capacite_Aura_Commandement_1 is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{c5266c39-d304-4d30-8c15-7ff72e65cf4e}
+    Name                    = "Aura_Commandement_1"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_allie
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 250
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_Gain_un_niveau_XP
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = False
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_selected | ~/CapaciteFeedbackActivationMask_anyalliance
+    DisplayRangeColor       = RGBA[255,255,255,255]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags      = [
+        "GagneXP",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionTagNotRaisedInUnit_Panique,
+        ~/ConditionTagRaisedInUnit_Hors_Transport,
+    ]
+)
+export Capacite_Aura_Commandement_2 is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{3b515032-11c0-4948-9360-7e389019da94}
+    Name                    = "Aura_Commandement_2"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_allie
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 375
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_Gain_un_niveau_XP
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = False
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_selected | ~/CapaciteFeedbackActivationMask_anyalliance
+    DisplayRangeColor       = RGBA[255,255,255,255]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags      = [
+        "GagneXP",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionTagNotRaisedInUnit_Panique,
+        ~/ConditionTagRaisedInUnit_Hors_Transport,
+    ]
+)
+export Capacite_Aura_Commandement_3 is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{a946282c-af30-490b-b121-9184d813dc55}
+    Name                    = "Aura_Commandement_3"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_allie
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 500
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_Gain_un_niveau_XP
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = False
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_selected | ~/CapaciteFeedbackActivationMask_anyalliance
+    DisplayRangeColor       = RGBA[255,255,255,255]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags      = [
+        "GagneXP",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionTagNotRaisedInUnit_Panique,
+        ~/ConditionTagRaisedInUnit_Hors_Transport,
+    ]
+)
+export Capacite_Aura_capture_allie_solo is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{212e3fe5-13da-47ad-a015-f418b57f8f71}
+    Name                    = "Aura_capture_allie_solo"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_allie
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 100
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_capture_allie_solo
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[255,255,255,255]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags      = [
+        "GroundUnits",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+
+)
+export Capacite_Bouclier_Anti_Suppression_50 is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{0f882623-2007-4cd6-8643-4b72b8582393}
+    Name                    = "Bouclier_Anti_Suppression_50"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_allie
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 353
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_Bouclier_Suppression_50
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_selected | ~/CapaciteFeedbackActivationMask_anyalliance
+    DisplayRangeColor       = RGBA[255,255,255,255]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+
+)
+export Capacite_Bouclier_Anti_Suppression_99 is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{5bbc7ba8-708c-4418-bc5f-7f6148dc5aaa}
+    Name                    = "Bouclier_Anti_Suppression_99"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_allie
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 250
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_Bouclier_Suppression_99
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_selected | ~/CapaciteFeedbackActivationMask_anyalliance
+    DisplayRangeColor       = RGBA[255,0,0,255]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+
+)
+export Capacite_Choc is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{206928d2-f3f0-49a8-800d-484b2822b0c6}
+    Name                    = "Choc"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_ennemi
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 100
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
+    TargetEffect            = nil
+    SelfEffect              = ~/UnitEffect_Choc
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = False
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+        "Inf_quartier_ok",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+
+)
+export Capacite_Choc_feedback is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{c1c26b50-425f-4f23-b329-fc342f6eab10}
+    Name                    = "Choc_feedback"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 1.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_Choc_feedback
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionTagNotRaisedInUnit_choc_ok,
+    ]
+)
+export Capacite_Cowering_Rampe_Capacite is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{2f7b9b74-2d8c-4883-babf-2fe3607e1b15}
+    Name                    = "Cowering_Rampe_Capacite"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 0
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_Infanterie_Cowering_Rampe
+    CapacityDuration        = -1.00
+    TargetInBuilding        = False
+    TargetInTransport       = False
+    TargetInSelf            = False
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionTagNotRaisedInUnit_Retraite,
+        ~/ConditionTagRaisedInUnit_Infanterie_Cowering,
+    ]
+)
+export Capacite_Cowering_Stop_Capacite is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{10fd9b1b-7702-4c6a-9df7-b2afc8595400}
+    Name                    = "Cowering_Stop_Capacite"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 0
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_Infanterie_Cowering_Stop
+    CapacityDuration        = -1.00
+    TargetInBuilding        = False
+    TargetInTransport       = False
+    TargetInSelf            = False
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionTagNotRaisedInUnit_Retraite,
+        ~/ConditionTagRaisedInUnit_Infanterie_Cowering,
+    ]
+)
+export Capacite_Debarque_camion is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{c5233e7f-e71a-4884-8df7-80e1b4cd14a8}
+    Name                    = "Debarque_camion"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 0
+    CastTime                = 2.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_Baisse_Dangerosite_et_Transport_0_Effet
+    CapacityDuration        = -1.00
+    TargetInBuilding        = False
+    TargetInTransport       = False
+    TargetInSelf            = False
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionTagRaisedInUnit_GroundUnit_Engaged,
+    ]
+)
+export Capacite_Declare_hors_transport is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{13f8a78f-6d73-48e7-9fb1-4c3b2a535d4b}
+    Name                    = "Declare_hors_transport"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 0
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_Ajoute_Tag_Hors_Transport
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = False
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+
+)
+export Capacite_GSR is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{8a9ab073-0ff1-4cd8-be49-e66a0cba4d60}
+    Name                    = "GSR"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 1.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_GSR
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionTagNotRaisedInUnit_RadioJammed_gsr,
+        ~/ConditionTagRaisedInUnit_GSR_ok,
+        ~/ConditionNotInMovement,
+		~/ConditionTagNotRaisedInUnit_Panique,
+    ]
+)
+export Capacite_GSR_no_GSR is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{73e98a18-b95e-436a-a9c7-b581f1e26e97}
+    Name                    = "GSR_no_GSR"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 15.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_Ajoute_Tag_GSR_ok
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+    ]
+)
+export Capacite_Infanterie_Dissimulee is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{da97526b-947b-4690-9066-254e4b06106c}
+    Name                    = "Infanterie_Dissimulee"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 0
+    CastTime                = 1.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_Infanterie_bonus_discretion
+    CapacityDuration        = -1.00
+    TargetInBuilding        = False
+    TargetInTransport       = False
+    TargetInSelf            = False
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+        "Infanterie",
+        "Unite_transportable",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionNotInMovement,
+    ]
+)
+export Capacite_Infanterie_Retranchee is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{43c036c8-70ef-48de-b223-e9ce406db313}
+    Name                    = "Infanterie_Retranchee"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 0
+    CastTime                = 1.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_Infanterie_bonus_defense
+    CapacityDuration        = -1.00
+    TargetInBuilding        = False
+    TargetInTransport       = False
+    TargetInSelf            = False
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+        "Infanterie",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionNotInMovement,
+    ]
+)
+export Capacite_Malus_Suppress_AllTime is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{9449549b-03f5-4bf7-bc64-eef556033256}
+    Name                    = "Malus_Suppress_AllTime"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 0
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_Effet_Suppress_Recu_125pourcent
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+
+)
+export Capacite_Malus_Suppress_Zone_Influence_Ennemie is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{ad4f4562-2bb2-4b42-9dbd-cfd8b30c1cd2}
+    Name                    = "Malus_Suppress_Zone_Influence_Ennemie"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/ennemi
+    RangeGRU                = 0
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_Effet_Suppress_Recu_125pourcent
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+
+)
+export Capacite_MilitaryPolice is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{ff813fc2-fb20-4376-9d76-842fbc3f71df}
+    Name                    = "MilitaryPolice"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 500
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_military_police
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = False
+    TargetMySelf            = False
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_soloselected | ~/CapaciteFeedbackActivationMask_anyalliance
+    DisplayRangeColor       = RGBA[180,80,255,200]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags      = [
+        "GroundUnits",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+
+)
+export Capacite_MilitaryPolice_feedback is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{29dff076-b61d-47f4-bb62-884b4feaa105}
+    Name                    = "MilitaryPolice_feedback"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 1.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_military_police_feedback
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+
+)
+export Capacite_Regen_suppress_xp_1 is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{64d0cd8c-d3b0-4b04-90db-013399e53746}
+    Name                    = "Regen_suppress_xp_1"
+    StackPolicy             = ~/CapacityStackPolicy_always
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 0
+    CastTime                = 1.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_Regen_suppress_regular
+    CapacityDuration        = -1.00
+    TargetInBuilding        = False
+    TargetInTransport       = False
+    TargetInSelf            = False
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionTagRaisedInUnit_xp_regular,
+        ~/ConditionNotInMovement,
+    ]
+)
+export Capacite_Regen_suppress_xp_2 is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{7180e5fe-d260-436d-a83e-1a880d4da946}
+    Name                    = "Regen_suppress_xp_2"
+    StackPolicy             = ~/CapacityStackPolicy_always
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 0
+    CastTime                = 1.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_Regen_suppress_veteran
+    CapacityDuration        = -1.00
+    TargetInBuilding        = False
+    TargetInTransport       = False
+    TargetInSelf            = False
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionTagRaisedInUnit_xp_veteran,
+        ~/ConditionNotInMovement,
+    ]
+)
+export Capacite_Regen_suppress_xp_3 is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{94d01f8c-32e2-4a4b-824c-23e9e2ee0e58}
+    Name                    = "Regen_suppress_xp_3"
+    StackPolicy             = ~/CapacityStackPolicy_always
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 0
+    CastTime                = 1.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_Regen_suppress_elite
+    CapacityDuration        = -1.00
+    TargetInBuilding        = False
+    TargetInTransport       = False
+    TargetInSelf            = False
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionTagRaisedInUnit_xp_elite,
+        ~/ConditionNotInMovement,
+    ]
+)
+export Capacite_SF_feedback is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{df3bc3d9-bc30-407d-817c-1d10d1d7c235}
+    Name                    = "SF_feedback"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 0
+    CastTime                = 1.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_SF_feedback
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+
+)
+export Capacite_Stop_On_Shot is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{87d2fd05-83f8-43d5-80b2-355c6558314f}
+    Name                    = "Stop_On_Shot"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 0
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
+    TargetEffect            = nil
+    SelfEffect              = ~/UnitEffect_Stop_Mouvement
+    CapacityDuration        = -1.00
+    TargetInBuilding        = False
+    TargetInTransport       = False
+    TargetInSelf            = False
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionTimeAfterShot_30000,
+    ]
+)
+export Capacite_StressOnMiss_high is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{d94dc338-6d42-4a2c-8e97-accd98d09167}
+    Name                    = "StressOnMiss_high"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_ennemi
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 100
+    CastTime                = 0.00
+    CheckVisibility         = False
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_stressOnMiss_high
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+        "Avion",
+        "Helo",
+		"Char",
+		"Vehicule",
+    ]
+    ForbiddenTargetTags      = [
+        "UAV",
+    ]
+
+)
+export Capacite_StressOnMiss_low is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{ebd79ee3-f1be-443e-a8e2-86b8837bef13}
+    Name                    = "StressOnMiss_low"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_ennemi
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 300
+    CastTime                = 0.00
+    CheckVisibility         = False
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_stressOnMiss_low
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+        "Avion",
+        "Helo",
+		"Char",
+		"Vehicule",
+    ]
+    ForbiddenTargetTags      = [
+        "UAV",
+    ]
+
+)
+export Capacite_StressOnMiss_mid is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{9c4f4136-a292-4620-b94a-7cca717482dc}
+    Name                    = "StressOnMiss_mid"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_ennemi
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 200
+    CastTime                = 0.00
+    CheckVisibility         = False
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_stressOnMiss_mid
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+        "Avion",
+        "Helo",
+		"Char",
+		"Vehicule",
+    ]
+    ForbiddenTargetTags      = [
+        "UAV",
+    ]
+
+)
+export Capacite_Tank_Dissimule is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{db9adea3-7f78-4360-b9cd-62e078ee81ce}
+    Name                    = "Tank_Dissimule"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 0
+    CastTime                = 1.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_Tank_bonus_discretion
+    CapacityDuration        = -1.00
+    TargetInBuilding        = False
+    TargetInTransport       = False
+    TargetInSelf            = False
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionNotInMovement,
+    ]
+)
+export Capacite_Trepied is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{dc4f6df4-271c-4cf6-b2cc-cfc4cb6704f9}
+    Name                    = "Trepied"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 0
+    CastTime                = 1.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_Trepied
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionTagRaisedInUnit_Trepied_ok,
+        ~/ConditionNotInMovement,
+    ]
+)
+export Capacite_Trepied_no_Trepied is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{80fcb3ad-eb26-4d3e-b01d-523d53602d2b}
+    Name                    = "Trepied_no_Trepied"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 0
+    CastTime                = 15.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_Ajoute_Tag_Trepied_ok
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionNotInMovement,
+    ]
+)
+export Capacite_UAV is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{5df09981-76d9-4e63-b27b-6a4605eab9eb}
+    Name                    = "UAV"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 0
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_Malus_ciblage_UAV
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+
+)
+export Capacite_IFV is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{9945a737-8bd6-4461-9d6f-d630e01fdfe1}
+    Name                    = "IFV"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 500
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_Bouclier_Suppression_IFV
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = False
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_soloselected | ~/CapaciteFeedbackActivationMask_anyalliance
+    DisplayRangeColor       = RGBA[30,200,255,200]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags      = [
+        "Infanterie_IFV",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+
+)
+export Capacite_IFV_feedback is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{cba5c0b1-0d5e-445b-abe1-f7f734bfc0c5}
+    Name                    = "IFV_feedback"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 1.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_IFV_feedback
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionTagNotRaisedInUnit_IFV_ok,
+    ]
+)
+export Capacite_electronic_warfare_high is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{831c591b-a9f2-43d7-9bff-52e05bb68759}
+    Name                    = "electronic_warfare_high"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_ennemi
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 3000
+    CastTime                = 0.00
+    CheckVisibility         = False
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_jammed_high
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_selected | ~/CapaciteFeedbackActivationMask_anyalliance
+    DisplayRangeColor       = RGBA[255,0,0,200]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags      = [
+		"Air_Radar",
+		"AA_radar",
+		"UAV",
+		"Avion",
+		"Avion_SEAD",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+	Conditions              = [
+    ]
+
+)
+export Capacite_electronic_warfare is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{831c591b-a9f2-43d7-9bff-52e05bb68760}
+    Name                    = "electronic_warfare"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_ennemi
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 6000
+    CastTime                = 0.00
+    CheckVisibility         = False
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_jammed
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_selected | ~/CapaciteFeedbackActivationMask_anyalliance
+    DisplayRangeColor       = RGBA[255,100,0,200]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags      = [
+		"Air_Radar",
+		"AA_radar",
+		"UAV",
+		"Avion",
+		"Avion_SEAD",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+	Conditions              = [
+    ]
+
+)
+export Capacite_electronic_warfare_low is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{831c591b-a9f2-43d7-9bff-52e05bb68761}
+    Name                    = "electronic_warfare_low"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_ennemi
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 9000
+    CastTime                = 0.00
+    CheckVisibility         = False
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_jammed_high
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_selected | ~/CapaciteFeedbackActivationMask_anyalliance
+    DisplayRangeColor       = RGBA[255,216,0,200]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags      = [
+		"Air_Radar",
+		"AA_radar",
+		"UAV",
+		"Avion",
+		"Avion_SEAD",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+	Conditions              = [
+    ]
+
+)
+export Capacite_eo_dazzler is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{54695330-337e-4fb3-9034-0014b72c079f}
+    Name                    = "eo_dazzler"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_eo_dazzler
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+    ]
+)
+export Capacite_fireDirection is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{d5e050b2-5ce4-46fe-9642-6ba1b55f56ef}
+    Name                    = "fireDirection"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 300
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_fireDirection
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = False
+    TargetInSelf            = False
+    TargetMySelf            = False
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_soloselected | ~/CapaciteFeedbackActivationMask_allied
+    DisplayRangeColor       = RGBA[255,105,180,200]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags      = [
+        "Artillerie",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+	Conditions              = [
+        ~/ConditionNotInMovement,
+		~/ConditionTagNotRaisedInUnit_RadioJammed,
+		~/ConditionTagNotRaisedInUnit_jammed,
+		~/ConditionTagNotRaisedInUnit_jammed_high,
+		~/ConditionTagNotRaisedInUnit_jammed_low,
+    ]
+)
+export Capacite_jammer_high is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{e8d88ab7-f594-4802-bc2a-b28d3c8e9f80}
+    Name                    = "jammer_high"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_ennemi
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1500
+    CastTime                = 0.00
+    CheckVisibility         = False
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_jammed_high
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_selected | ~/CapaciteFeedbackActivationMask_anyalliance
+    DisplayRangeColor       = RGBA[255,0,0,200]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags      = [
+		"AA_radar",
+		"Air_Radar",
+		"UAV",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+	Conditions              = [
+    ]
+)
+export Capacite_jammer is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{e8d88ab7-f594-4802-bc2a-b28d3c8e9f79}
+    Name                    = "jammer"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_ennemi
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 3000
+    CastTime                = 0.00
+    CheckVisibility         = False
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_jammed
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_selected | ~/CapaciteFeedbackActivationMask_anyalliance
+    DisplayRangeColor       = RGBA[255,100,0,200]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags      = [
+		"AA_radar",
+		"Air_Radar",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+	Conditions              = [
+    ]
+)
+export Capacite_jammer_gsr is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{e8d78ab7-f574-4702-b72a-b27d3c8e9f79}
+    Name                    = "jammer_gsr"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_ennemi
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 3000
+    CastTime                = 0.00
+    CheckVisibility         = False
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_jammed_gsr
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_selected | ~/CapaciteFeedbackActivationMask_anyalliance
+    DisplayRangeColor       = RGBA[255,100,0,200]
+    DisplayRangeThickness   = 0.0
+    AllowedTargetTags      = [
+		"isGSR",
+		"COC",
+		"Sigint",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+	Conditions              = [
+    ]
+)
+export Capacite_jammer_low is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{e8d88ab7-f594-4802-bc2a-b28d3c8e9f81}
+    Name                    = "jammer_low"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_ennemi
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 4500
+    CastTime                = 0.00
+    CheckVisibility         = False
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_jammed_low
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_selected | ~/CapaciteFeedbackActivationMask_anyalliance
+    DisplayRangeColor       = RGBA[255,216,0,200]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags      = [
+		"AA_radar",
+		"Air_Radar",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+	Conditions              = [
+    ]
+)
+export Capacite_ugv_jammer_high is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{e8d87ab7-f794-4702-b72a-b28d378e9f80}
+    Name                    = "ugv_jammer_high"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_ennemi
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1500
+    CastTime                = 0.00
+    CheckVisibility         = False
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_ugv_jammed_high
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_selected | ~/CapaciteFeedbackActivationMask_anyalliance
+    DisplayRangeColor       = RGBA[255,0,0,200]
+    DisplayRangeThickness   = 0
+    AllowedTargetTags      = [
+		"UGV",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+	Conditions              = [
+    ]
+)
+export Capacite_ugv_jammer is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{e8d78ab7-f574-4702-b72a-b2873c8e9f79}
+    Name                    = "ugv_jammer"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_ennemi
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 3000
+    CastTime                = 0.00
+    CheckVisibility         = False
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_ugv_jammed
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_selected | ~/CapaciteFeedbackActivationMask_anyalliance
+    DisplayRangeColor       = RGBA[255,100,0,200]
+    DisplayRangeThickness   = 0
+    AllowedTargetTags      = [
+		"UGV",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+	Conditions              = [
+    ]
+)
+export Capacite_ugv_jammer_low is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{e8d87ab7-f794-4702-bc7a-b27d3c8e9f81}
+    Name                    = "ugv_jammer_low"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_ennemi
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 4500
+    CastTime                = 0.00
+    CheckVisibility         = False
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_ugv_jammed_low
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_selected | ~/CapaciteFeedbackActivationMask_anyalliance
+    DisplayRangeColor       = RGBA[255,216,0,200]
+    DisplayRangeThickness   = 0
+    AllowedTargetTags      = [
+		"UGV",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+	Conditions              = [
+    ]
+)
+export Capacite_mountaineer is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{dd57118b-9c5f-4ac1-8fbd-084883cbbf77}
+    Name                    = "mountaineer"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 0
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_mountaineer
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionTagNotRaisedInUnit_reserviste_immune,
+    ]
+)
+export Capacite_poorly_trained is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{d1d22ef2-f237-4549-a51d-ccdad940f7aa}
+    Name                    = "poorly_trained"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_reserviste
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionTagNotRaisedInUnit_reserviste_immune,
+        ~/ConditionNotInMovement,
+    ]
+)
+export Capacite_reserviste is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{7ede2a6d-5414-4cfd-b6a0-dd9ce3a6b0f4}
+    Name                    = "reserviste"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_reserviste
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionTagNotRaisedInUnit_reserviste_immune,
+    ]
+)
+export Capacite_resolute is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{7409762f-9ed4-43a7-9852-d614b1229500}
+    Name                    = "resolute"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 0.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_resolute
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+)
+export Capacite_heli_recon is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{81e34572-5258-4532-aa47-6337bec34a48}
+    Name                    = "heli_recon"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 1.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_heli_recon
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+        "AllUnits",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionNotInMovement,
+    ]
+)
+export Capacite_security is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{3ae34252-5259-4533-aa47-6737becd9a48}
+    Name                    = "security"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 1.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_security
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+        "GroundUnits",
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionNotInMovement,
+    ]
+)
+export Capacite_security_feedback is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{2bdba237-87c2-495c-812c-23df856856f7}
+    Name                    = "security_feedback"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 1.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_Choc_feedback
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+
+)
+export Capacite_sigint_close is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{d0116721-a8a9-4943-a9c8-929671d551fd}
+    Name                    = "sigint_close"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_ennemi
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 500
+    CastTime                = 0.00
+    CheckVisibility         = False
+    CanBeCastFromTransport  = False
+    TargetEffect            = nil
+    SelfEffect              = ~/UnitEffect_sigint_close
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_selected | ~/CapaciteFeedbackActivationMask_allied
+    DisplayRangeColor       = RGBA[8,210,175,200]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags      = [
+        "GroundUnits",
+        "Helo",
+    ]
+    ForbiddenTargetTags      = [
+        "noSIGINT",
+    ]
+    Conditions              = [
+        ~/ConditionTagNotRaisedInUnit_RadioJammed,
+		~/ConditionTagNotRaisedInUnit_jammed,
+		~/ConditionTagNotRaisedInUnit_jammed_high,
+		~/ConditionTagNotRaisedInUnit_jammed_low,
+		~/ConditionTagNotRaisedInUnit_Panique,
+    ]
+)
+export Capacite_sigint_far is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{4da4c11e-18aa-4ba7-8d78-2fdf564a9022}
+    Name                    = "sigint_far"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_ennemi
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1000
+    CastTime                = 0.00
+    CheckVisibility         = False
+    CanBeCastFromTransport  = False
+    TargetEffect            = nil
+    SelfEffect              = ~/UnitEffect_sigint_far
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_selected | ~/CapaciteFeedbackActivationMask_allied
+    DisplayRangeColor       = RGBA[150,180,175,200]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags      = [
+        "GroundUnits",
+        "Helo",
+    ]
+    ForbiddenTargetTags      = [
+        "noSIGINT",
+    ]
+    Conditions              = [
+        ~/ConditionTagNotRaisedInUnit_RadioJammed,
+		~/ConditionTagNotRaisedInUnit_jammed,
+		~/ConditionTagNotRaisedInUnit_jammed_high,
+		~/ConditionTagNotRaisedInUnit_jammed_low,
+        ~/ConditionTagNotRaisedInUnit_sigint_close,
+		~/ConditionTagNotRaisedInUnit_Panique,
+    ]
+)
+export Capacite_sigint_counter_radar is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{75f57085-1778-475e-a75d-b3f75ccaddc8}
+    Name                    = "Capacite_sigint_counter_radar"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger                 = ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_ennemi
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 2000
+    CastTime                = 0.00
+    CheckVisibility         = False
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_revealUnit
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_selected | ~/CapaciteFeedbackActivationMask_allied
+    DisplayRangeColor       = RGBA[170,170,170,200]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags       = [
+		"is_GSR",
+		"Air_Radar",
+		"AA_radar",
+    ]
+    ForbiddenTargetTags     = [
+    ]
+    Conditions              = [
+        ~/ConditionTagNotRaisedInUnit_RadioJammed,
+		~/ConditionTagNotRaisedInUnit_jammed,
+		~/ConditionTagNotRaisedInUnit_jammed_high,
+		~/ConditionTagNotRaisedInUnit_jammed_low,
+		~/ConditionTagNotRaisedInUnit_Panique,
+    ]
+)
+export Capacite_sigint_counter_EW is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{75f54085-1578-4d5e-a85d-b3f25ccaddc8}
+    Name                    = "Capacite_sigint_counter_EW"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger                 = ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_ennemi
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 4000
+    CastTime                = 0.00
+    CheckVisibility         = False
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_revealUnit
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_selected | ~/CapaciteFeedbackActivationMask_allied
+    DisplayRangeColor       = RGBA[220,220,220,200]
+    DisplayRangeThickness   = 0.2
+    AllowedTargetTags       = [
+        "EW",
+		"Jammer",
+    ]
+    ForbiddenTargetTags     = [
+    ]
+    Conditions              = [
+		~/ConditionTagNotRaisedInUnit_Panique,
+    ]
+)
+export Capacite_sigint_feedback is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{655f1d47-cca6-4ce9-bb43-f62b8c0d7033}
+    Name                    = "sigint_feedback"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 1.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_sigint_feedback
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionTagNotRaisedInUnit_sigint_ok,
+    ]
+)
+export Capacite_sniper is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{8d3a0125-e213-4514-84d8-6921a5d1feb5}
+    Name                    = "sniper"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 1.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_sniper
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionTagRaisedInUnit_snipe_ok,
+        ~/ConditionNotInMovement,
+    ]
+)
+export Capacite_sniper_feedback is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{7a2fd586-e50d-4ea4-97e7-3b5843938a77}
+    Name                    = "sniper_feedback"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 1.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_sniper_feedback
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionTagNotRaisedInUnit_snipe_ok,
+    ]
+)
+export Capacite_sniper_no_snipe is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{d789677b-b842-44d8-990e-82b1a32f91c7}
+    Name                    = "sniper_no_snipe"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger           		= ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 1
+    CastTime                = 15.00
+    CheckVisibility         = True
+    CanBeCastFromTransport  = True
+    TargetEffect            = ~/UnitEffect_Ajoute_Tag_snipe_ok
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags      = [
+    ]
+    ForbiddenTargetTags      = [
+    ]
+    Conditions              = [
+        ~/ConditionNotInMovement,
+    ]
+)
+
+//new
+export Capacite_gunship_plane is TCapaciteDescriptor
+(
+    DescriptorId            = GUID:{f5b43190-c28e-4ba1-8aef-62360760ae9a}
+    Name                    = "gunship_plane"
+    StackPolicy             = ~/CapacityStackPolicy_never
+    Trigger                 = ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    InfluenceMapAlliance    = ~/AllianceRelation/vide
+    RangeGRU                = 0
+    CastTime                = 0.00
+    CheckVisibility         = False
+    CanBeCastFromTransport  = False
+    TargetEffect            = ~/UnitEffect_Gunship_SuppressResist
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = True
+    TargetMySelf            = True
+    FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_never
+    DisplayRangeColor       = RGBA[0,0,0,0]
+    DisplayRangeThickness   = 0.00
+    AllowedTargetTags       = [
+        "Gunship",
+    ]
+    ForbiddenTargetTags     = [
+    ]
+
+)

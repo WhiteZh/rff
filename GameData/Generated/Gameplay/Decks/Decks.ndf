@@ -1,0 +1,98 @@
+// Ne pas éditer, ce fichier est généré par DecksFileWriter
+
+
+export Descriptor_Deck_US_8th_Inf_multi is TDeckDescriptor
+(
+    DeckDivision = $/GFX/Division/Descriptor_Deck_Division_US_8th_Inf_multi
+    DeckName = "HSJKBJHSBF"
+    DeckPackList =
+    [
+        ~/Descriptor_Deck_Pack_REB_FOB_US_0_1,
+        ~/Descriptor_Deck_Pack_REB_M577_US_0_1,
+        ~/Descriptor_Deck_Pack_REB_M35_supply_US_0_1,
+        ~/Descriptor_Deck_Pack_REB_M548A2_supply_US_0_1,
+
+        ~/Descriptor_Deck_Pack_REB_HMGteam_Mk19_US_M151_MUTT_trans_US_0_1,
+        ~/Descriptor_Deck_Pack_REB_ATteam_ITOW_US_M151_MUTT_trans_US_0_1,
+        ~/Descriptor_Deck_Pack_REB_Armored_Rifles_US_M35_trans_US_0_1,
+        ~/Descriptor_Deck_Pack_REB_Armored_Rifles_LAW_US_M113_Dragon_US_0_1,
+        ~/Descriptor_Deck_Pack_REB_Armored_Rifles_AT4_US_M113A3_US_0_1,
+        ~/Descriptor_Deck_Pack_REB_Engineers_Flash_US_M113A3_US_0_1,
+
+        ~/Descriptor_Deck_Pack_REB_M270_MLRS_US_0_1,
+        ~/Descriptor_Deck_Pack_REB_M110A2_HOWZ_ER_US_0_1,
+        ~/Descriptor_Deck_Pack_REB_Howz_M198_155mm_cluster_US_HEMTT_US_1_1,
+        ~/Descriptor_Deck_Pack_REB_Howz_M102_105mm_US_M35_supply_US_1_1,
+        ~/Descriptor_Deck_Pack_REB_M106A2_HOWZ_US_1_1,
+
+        ~/Descriptor_Deck_Pack_REB_M1A1_Abrams_CMD_US_1_1,
+        ~/Descriptor_Deck_Pack_REB_M1A1_Abrams_US_0_1,
+        ~/Descriptor_Deck_Pack_REB_M60A3_Patton_US_0_1,
+        ~/Descriptor_Deck_Pack_REB_M901A1_ITW_US_0_1,
+
+        ~/Descriptor_Deck_Pack_REB_OA10A_US_0_1,
+        ~/Descriptor_Deck_Pack_REB_LRRP_FOLT_US_M151_MUTT_trans_US_2_1,
+        ~/Descriptor_Deck_Pack_REB_Scout_US_M151A2_scout_US_0_1,
+        ~/Descriptor_Deck_Pack_REB_M981_FISTV_US_0_1,
+
+        ~/Descriptor_Deck_Pack_REB_DCA_I_Hawk_US_HEMTT_US_0_1,
+        ~/Descriptor_Deck_Pack_REB_M48_Chaparral_MIM72F_US_0_1,
+        ~/Descriptor_Deck_Pack_REB_M163_PIVADS_US_0_1,
+        ~/Descriptor_Deck_Pack_REB_MANPAD_Stinger_C_US_M151_MUTT_trans_US_0_1,
+
+        ~/Descriptor_Deck_Pack_REB_AH1S_Cobra_US_0_1,
+        ~/Descriptor_Deck_Pack_REB_AH1E_Cobra_noNG_AT1_US_0_1,
+
+        ~/Descriptor_Deck_Pack_REB_F16E_AA3_US_0_1,
+        ~/Descriptor_Deck_Pack_REB_F16E_HE_US_0_1,
+		~/Descriptor_Deck_Pack_REB_A10_Thunderbolt_II_ATGM_US_0_1,
+    ]
+)
+
+export Descriptor_Deck_SOV_3_Gds_Rifle_multi_Rule is TDeckDescriptor
+(
+    DeckDivision = $/GFX/Division/Descriptor_Deck_Division_SOV_3_Gds_Rifle_multi
+    DeckName = "JHKSBVHBCV"
+    DeckPackList =
+    [
+        ~/Descriptor_Deck_Pack_REB_FOB_SOV_0_1,
+        ~/Descriptor_Deck_Pack_REB_MTLB_CMD_SOV_0_1,
+        ~/Descriptor_Deck_Pack_REB_MTLB_supply_SOV_0_1,
+        ~/Descriptor_Deck_Pack_REB_ZIL_131_supply_SOV_0_1,
+
+        ~/Descriptor_Deck_Pack_REB_ATteam_KonkursM_TTsko_SOV_UAZ_469_SOV_0_1,
+        ~/Descriptor_Deck_Pack_REB_ATteam_RCL_SPG9_SOV_ZIL_131_SOV_0_1,
+        ~/Descriptor_Deck_Pack_REB_HMGteam_AGS17_TTsko_SOV_UAZ_469_SOV_0_1,
+        ~/Descriptor_Deck_Pack_REB_MotRifles_CMD_TTsko_SOV_UAZ_469_SOV_0_1,
+        ~/Descriptor_Deck_Pack_REB_MotRifles_Metis_TTsko_SOV_BMP_2AG_SOV_0_1,
+        ~/Descriptor_Deck_Pack_REB_MotRifles_BTR_TTsko_SOV_BTR_70_AGS_SOV_0_1,
+        ~/Descriptor_Deck_Pack_REB_Engineers_Flam_TTsko_SOV_BTR_70_Rys_SOV_0_1,
+
+        ~/Descriptor_Deck_Pack_REB_BM27_Uragan_SOV_0_1,
+        ~/Descriptor_Deck_Pack_REB_BM21_Grad_SOV_1_1,
+        ~/Descriptor_Deck_Pack_REB_Howz_MstaB_150mm_SOV_KrAZ_255B_supply_SOV_1_1,
+        ~/Descriptor_Deck_Pack_REB_Howz_D30_122mm_cluster_SOV_ZIL_131_supply_SOV_1_1,
+        ~/Descriptor_Deck_Pack_REB_Mortier_2S12_120mm_TTsko_SOV_ZIL_131_SOV_1_1,
+
+        ~/Descriptor_Deck_Pack_REB_T72_CMD_SOV_1_1,
+        ~/Descriptor_Deck_Pack_REB_T72_SOV_0_1,
+        ~/Descriptor_Deck_Pack_REB_AT_2A45_SprutB_SOV_KrAZ_255B_SOV_0_1,
+        ~/Descriptor_Deck_Pack_REB_BRDM_2_Konkurs_M_SOV_0_1,
+
+        ~/Descriptor_Deck_Pack_REB_Scout_Spetsnaz_SOV_Mi_8TV_SOV_2_1,
+        ~/Descriptor_Deck_Pack_REB_Scout_TTsko_SOV_UAZ_469_Reco_SOV_0_1,
+
+        ~/Descriptor_Deck_Pack_REB_2K12_KUB_SOV_0_1,
+        ~/Descriptor_Deck_Pack_REB_Osa_9K33M3_SOV_0_1,
+        ~/Descriptor_Deck_Pack_REB_ZSU_23_Shilka_early_SOV_0_1,
+        ~/Descriptor_Deck_Pack_REB_MANPAD_Igla_TTsko_SOV_UAZ_469_SOV_0_1,
+
+        ~/Descriptor_Deck_Pack_REB_Mi_24V_AT_SOV_0_1,
+        ~/Descriptor_Deck_Pack_REB_Mi_8TB_SOV_0_1,
+
+        ~/Descriptor_Deck_Pack_REB_MiG_29_AA2_SOV_0_1,
+        ~/Descriptor_Deck_Pack_REB_Su_25_rkt_SOV_0_1,
+        ~/Descriptor_Deck_Pack_REB_Su_25_SOV_0_1,
+        ~/Descriptor_Deck_Pack_REB_MiG_27M_bombe_SOV_0_1,
+    ]
+)

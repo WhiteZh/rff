@@ -1,0 +1,8 @@
+export DefaultBombTrajectory is TRTTIBombTrajectoryConfig
+(
+    ReferenceAltitudeGRU = 1000
+    ReferenceSpeedKmph = 500
+    ShootingDistanceGRUFromReferenceAltitudeAndSpeed = 1000
+    FlyingTimeFromReferenceAltitudeAndSpeed = 4.3
+)
+

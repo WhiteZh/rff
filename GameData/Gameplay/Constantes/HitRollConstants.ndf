@@ -1,0 +1,71 @@
+private bonusPrecision is 3
+
+export HitRollParams is TRollParameters
+(
+    // Distance parcouru par la cible entre deux tirs successifs au delà de laquelle on considère que l'unité a bougé
+    DistanceToleranceGRU = 100
+
+    // Chance to pierce if weaponPenetrationLevel > armorLevel - PiercingThresholdBias
+    PiercingThresholdBias = 1
+
+    // Success if roll > DiceNumberFaces - modifiersum
+    DicesNumberFaces =
+    [
+        100,    // Hit
+        1,      // Pierce
+        100,    // Critic
+    ]
+
+    // Uniquement sur Hit
+    // Si distance/maxRange < Valeur dans le tableau, on gagne le premier bonus valide. /!\Interpolation entre les paliers si InterpolateRangeTable est à true/!\
+    InterpolateRangeTable = true
+    RangeModifiersTable =
+    [
+		(0.0000001024,		1000),
+		(0.000000512,		900),
+		(0.00000256, 		800),
+        (0.0000128, 		700),
+		(0.000064,			600),
+        (0.00032, 			500),
+		(0.00071554175,		450),
+		(0.0016, 			400),
+		(0.00357770876, 	350),
+        (0.008, 	 		300),
+		(0.01788854382,		250),
+		(0.02674961219, 	225),
+		(0.04, 				200),
+		(0.05981395124,		175),
+		(0.0894427191,		150),
+		(0.13374806099,		125),
+        (0.2,				100),
+		(0.29906975624,		75),
+		(0.4472135955,		50),
+		(0.66874030497,		25),
+		(0.72477966367,		20),
+		(0.78551503023,		15),
+		(0.85133992252,		10),
+		(0.92268083459,		5),
+		(1.0, 		  		0),
+        (9999, 0)  // Au cas où on vise au delà de la portée pour certains calculs pas de bonus de precision
+    ]
+
+    // Uniquement sur Hit
+    SuccessiveHitModifiersTable =
+    [
+        (0,  0), //     successiveHits <= 0    ->  0
+        (1,  1*bonusPrecision), // 0 < successiveHits <= 1    ->  1
+        (2,  2*bonusPrecision), // 1 < successiveHits <  inf  ->  2
+        (3,  3*bonusPrecision),
+        (4,  4*bonusPrecision),
+        (5,  5*bonusPrecision),
+        (6,  6*bonusPrecision),
+        (7,  7*bonusPrecision),
+        (8,  8*bonusPrecision),
+        (9,  9*bonusPrecision),
+        (10, 10*bonusPrecision),
+    ]
+    // Note : un autre modificateur entre en compte. Ce modificateur est défini dans l'ODS des paliers de dégâts de suppression.
+
+    // défini quel sera le minimum, cad qu'on prend le max entre BaseHitChance - ECM et MinimalHitChanceWithECM
+    MinimalHitChanceWithECM = 1
+)

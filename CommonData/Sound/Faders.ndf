@@ -1,0 +1,80 @@
+// Fader Global : passe de 1 à 0 lors de la perte de focus et inversement
+export GlobalNoFocusFader is TSoundSettingsFader(Volume = 1.0)
+
+// ----------------------------------------------------------------
+// Voix / Video
+// ----------------------------------------------------------------
+
+// fader option joueur
+export VoiceVolumeOptionFader   is TSoundSettingsFader(Volume = 1.0)
+
+export VideoFullScreenFader     is TSoundSettingsFader(Father = ~/VoiceVolumeOptionFader Volume = 1.0)
+export DialogGfxFader           is TSoundSettingsFader(Father = ~/VoiceVolumeOptionFader Volume = 1.0)
+// fader pour video 33 ou video in game.
+export VideoInGameFader         is TSoundSettingsFader(Father = ~/VoiceVolumeOptionFader Volume = 1.0)
+
+// fader option joueur
+export AcknowsVolumeOptionFader   is TSoundSettingsFader(Volume = 1.0)
+export AcknowUnitFader          is TSoundSettingsFader(Father = ~/AcknowsVolumeOptionFader Volume = 1.0)
+
+// fader option joueur
+export FXVolumeOptionFader      is TSoundSettingsFader(Father = ~/GlobalNoFocusFader Volume = 1.0)
+
+// fader gendarme de son.
+export FXVolumeControlFader     is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 1.0)
+
+// fader option joueur
+export HudVolumeOptionFader    is TSoundSettingsFader(Father = ~/GlobalNoFocusFader Volume = 1.0)
+
+export HudVolumeControlFader    is TSoundSettingsFader(Father = ~/HudVolumeOptionFader Volume = 1.0)
+
+export GlobalMusicFader         is TSoundSettingsFader(Father = ~/GlobalNoFocusFader Volume = 1.0)
+
+// fader option joueur
+export GlobalAmbienceOptionFader      is TSoundSettingsFader(Father = ~/GlobalNoFocusFader Volume = 1.0)
+
+export GlobalAmbienceFader is TSoundSettingsFader(Father = ~/GlobalAmbienceOptionFader Volume = 1.0)
+
+export Ambience2DFader is TSoundSettingsFader(Father = ~/GlobalAmbienceFader Volume = 1.0)
+
+export Volume1Fader    is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 0.1)
+export Volume2Fader    is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 0.2)
+export Volume3Fader    is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 0.3)
+export Volume4Fader    is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 0.4)
+export Volume5Fader    is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 0.5)
+export Volume6Fader    is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 0.6)
+export Volume7Fader    is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 0.7)
+export Volume8Fader    is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 0.8)
+export Volume9Fader    is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 0.9)
+export Volume10Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 1.0)
+export Volume11Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 1.1)
+export Volume12Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 1.2)
+export Volume13Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 1.3)
+export Volume14Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 1.4)
+export Volume15Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 1.5)
+export Volume16Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 1.6)
+export Volume17Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 1.7)
+export Volume18Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 1.8)
+export Volume19Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 1.9)
+export Volume20Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 2.0)
+export Volume21Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 2.1)
+export Volume22Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 2.2)
+export Volume23Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 2.3)
+export Volume24Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 2.4)
+export Volume25Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 2.5)
+export Volume26Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 2.6)
+export Volume27Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 2.7)
+export Volume28Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 2.8)
+export Volume29Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 2.9)
+export Volume30Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 3.0)
+export Volume31Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 3.1)
+export Volume32Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 3.2)
+export Volume33Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 3.3)
+export Volume34Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 3.4)
+export Volume35Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 3.5)
+export Volume36Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 3.6)
+export Volume37Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 3.7)
+export Volume38Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 3.8)
+export Volume39Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 3.9)
+export Volume40Fader   is TSoundSettingsFader(Father = ~/FXVolumeOptionFader Volume = 4.0)
+

@@ -1,0 +1,27 @@
+// Ne pas éditer, ce fichier est généré par DivisionTypesFileWriter
+
+DivisionTypeDescriptions is TDivisionTypeDescriptions
+(
+    DivisionTypes = MAP [
+        ('INFANREG', 'Texture_Division_Type_infantry'),
+		('MOTORIZD', 'Texture_Division_Type_mechinf'),
+		('MECHANIZ', 'Texture_Division_Type_mechinfifv'),
+		('MTNINFTY', 'Texture_Division_Type_mtninfantry'),
+		('ARMORED', 'Texture_Division_Type_armor'),
+		('HVYARMOR', 'Texture_Division_Type_heavyarmor'),
+		('ARMORAIR', 'Texture_Division_Type_armorairborne'),
+		('ARMORREC', 'Texture_Division_Type_armorrecon'),
+        ('AIRBORNE', 'Texture_Division_Type_airborne'),
+		('AIRMOBIL', 'Texture_Division_Type_airassault'),
+		('AIRASSLT', 'Texture_Division_Type_airborneassault'),
+		('AMPHINFY', 'Texture_Division_Type_amphibinfantry'),
+		('AMPHARMR', 'Texture_Division_Type_amphibarmor'),
+		('AMPHAIRB', 'Texture_Division_Type_amphibairborne'),
+        ('DIVNAVAL', 'Texture_Division_Type_amphibmechinf'),
+		('ARTYINFD', 'Texture_Division_Type_artillery'),
+		('AIRFORCE', 'Texture_Division_Type_air'),
+		('ANTIAIR', 'Texture_Division_Type_aa'),
+		('HDQRTRS', 'Texture_Division_Type_hq'),
+		('SPECIALF', 'Texture_Division_Type_sof'),
+    ]
+)

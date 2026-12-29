@@ -1,0 +1,3252 @@
+//-------------------------------------------------------------------------
+//------------------------- MISSIONS D'ATTAQUE ----------------------------
+//-------------------------------------------------------------------------
+// Parametres TMacroActionDescriptor_Common
+//-------------------------------------------------------------------------
+// GenerationType :
+// NumberLaunchBasedOnGenerationType :
+// ParametresDeMission : Transport, Airstrike, Support, ArtilleryStrike
+// PoolModelList : liste des unites demandees
+// DisableReinforcement : si on recoit des renforts en cours d'attaque ou pas
+// IgnoreSafePath : Le pathfind de la mission cherche ou non à esquiver la menace
+// TuerLaMissionEnFinDeVieAuLieuDeLaRelancer : (bool)
+// MissionOmnisciente : Pas utilise dans Normandie (systeme de connaissance de zone)
+//-------------------------------------------------------------------------
+// Parametres TAttackRatioSettingHolder
+//-------------------------------------------------------------------------
+// RatioMinimumPourAttaquer : (float) le ratio qu'on doit posséder pour pouvoir déclencher l'attaque
+//-------------------------------------------------------------------------
+// Parametres TForcedPlacementSettingHolder
+//-------------------------------------------------------------------------
+// ForcedCorridor : (format special ex:[1]) permet de forcer l'attaque sur un couloir.
+//
+
+//-------------------------------------------------------------------------
+// Settings
+//-------------------------------------------------------------------------
+MinimumResourceForLaunch_GroundAttack is MAP [($/GFX/Resources/Resource_CommandPoints, 300), ($/GFX/Resources/Resource_Tickets, 60)]
+
+Default_Support_Request_Attack_Settings is
+[
+    TAirStrikeSettingHolder(Setting = ~/BasicAirstrikeSupport),
+    TCoordinationSettingHolder(CoordinationType = ESupportingStatus/NeedSupport),
+]
+//-------------------------------------------------------------------------
+Blitzkrieg_Attack_Settings is
+[
+    TBlitzkriegSettingHolder(RatioFactorToDisableSelfPreservation = 2.0   MinimumCostForSelfPreservation = 100),
+]
+//-------------------------------------------------------------------------
+AvoidFillerCorridors_Attack_Settings is
+[
+    TAvoidCorridorTagsSettingHolder(AvoidedCorridorTags = ["Filler"]),
+]
+//-------------------------------------------------------------------------
+// Attaque d'objectifs
+//-------------------------------------------------------------------------
+private template Template_Objective_Attack
+[
+    MinimumResourceForLaunch = MAP[],
+    AdditionnalParameter = [],
+]
+is TMacroActionDescriptor_ObjectiveAttack_Specific
+(
+    ParametresDeMission =
+    ~/Default_Support_Request_Attack_Settings
+    +
+    ~/Blitzkrieg_Attack_Settings
+    +
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible] PoolModelList = [Pool_Objective_Attack]),
+        TAttackRatioSettingHolder(RatioMinimumPourAttaquer = 0.15 RatioPourAttaquerPerduAChaqueTick = 0.0025),
+        TAttackRatioSettingHolder(DifficultyList = [EIADifficulty/TresFacile] RatioMinimumPourAttaquer = 60.0),
+        TMacroActionLifetimeSettingHolder(MinimumResourceForLaunch = <MinimumResourceForLaunch>),
+    ]
+    +
+    <AdditionnalParameter>
+)
+//-------------------------------------------------------------------------
+//export Attack_Objectives is Template_Objective_Attack
+//(
+//)
+//-------------------------------------------------------------------------
+// Objective Attack
+//-------------------------------------------------------------------------
+export Attack_Objectives is TMacroActionDescriptor_CorridorAttack_Specific
+(
+    ParametresDeMission =
+    ~/Default_Support_Request_Attack_Settings
+    +
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_BasedOnNumberOfObjectives NumberLaunchBasedOnGenerationType = 1 ConsiderOnlyAssignedCorridors = true ConsiderOnlyOwnedObjectives = false),
+        TArtilleryAmountSettingHolder(ArtilleryAmount = 2),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible] PoolModelList = [~/Pool_Objective_Attack]),
+        TAttackRatioSettingHolder(RatioMinimumPourAttaquer = 0.15 RatioPourAttaquerPerduAChaqueTick = 0.0025),
+        TForcedPlacementSettingHolder(ForceInAssignedCorridor = true),
+        TCorridorPlacementSettingHolder(MargeDeRegroupementDepuisLaLigneDeFront = 1 ActiveComportementEnBoutDeCouloir = true),
+    ]
+)
+
+//-------------------------------------------------------------------------
+export Attack_Objectives_Autogen is Template_Objective_Attack
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_GroundAttack
+)
+
+//-------------------------------------------------------------------------
+export Attack_Objectives_Allied_Autogen is Template_Objective_Attack
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_GroundAttack
+    AdditionnalParameter =
+    [
+        TObjectiveRequiresEnnemiesPossessionSettingHolder(),
+        TObjectiveAttackSetting(ZoneSources = [EMapSlicingZoneSource/ScenarioIAStrat, EMapSlicingZoneSource/ScenarioCommand] PriorizeObjectiveNotInMyCorridor = true),
+    ]
+)
+
+//-------------------------------------------------------------------------
+// COULOIR
+//-------------------------------------------------------------------------
+private template Template_Main_Attack
+[
+    MinimumResourceForLaunch = MAP[],
+    AdditionnalParameter = [],
+    SupportingStatus = ESupportingStatus/NeedSupport,
+    PoolModel_Generic = ~/Pool_Main_Attack,
+    PoolModel_Easy = ~/Pool_Main_Attack_Easy,
+    RatioMinimumPourAttaquer = 0.15,
+    ProdProperties = [TProdProperty_LaunchAsSoonAsPossible],
+]
+is TMacroActionDescriptor_CorridorAttack_Specific
+(
+    ParametresDeMission =
+    ~/Default_Support_Request_Attack_Settings
+    +
+    ~/Blitzkrieg_Attack_Settings
+    +
+    ~/AvoidFillerCorridors_Attack_Settings
+    +
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+        TCoordinationSettingHolder(CoordinationType = <SupportingStatus>),
+        TAirStrikeSettingHolder(Setting = ~/BasicAirstrikeSupport),
+        TArtilleryAmountSettingHolder(ArtilleryAmount = 1),
+        TMacroActionProductionSettingHolder(ProdProperties = <ProdProperties> PoolModelList = [<PoolModel_Generic>]
+            TaggedPoolModelList = [(["AttackMain"], [<PoolModel_Generic>]), (["AttackCombined"], [~/Pool_Combined_Attack]),] PrioritizeCorridorsForTaggedPoolModels = true),
+        TMacroActionProductionSettingHolder(DifficultyList = [EIADifficulty/Facile] ProdProperties = <ProdProperties> PoolModelList = [<PoolModel_Easy>] TaggedPoolModelList = [(["AttackMain"], [<PoolModel_Easy>]),] PrioritizeCorridorsForTaggedPoolModels = true),
+
+        TAttackRatioSettingHolder(RatioMinimumPourAttaquer = <RatioMinimumPourAttaquer> RatioPourAttaquerPerduAChaqueTick = 0.0025), // 0.15 over 60 consecutive regrouping updates
+        TMacroActionLifetimeSettingHolder(MinimumResourceForLaunch = <MinimumResourceForLaunch>),
+        TForcedPlacementSettingHolder(ForceInAssignedCorridor = true),
+        TCorridorPlacementSettingHolder(MargeDeRegroupementDepuisLaLigneDeFront = 1 ActiveComportementEnBoutDeCouloir = true),
+    ]
+    +
+    <AdditionnalParameter>
+)
+//-------------------------------------------------------------------------
+export Attack_Main is Template_Main_Attack
+(
+)
+//-------------------------------------------------------------------------
+export Attack_Main_BKT is Template_Main_Attack
+(
+    PoolModel_Generic = ~/Pool_Main_Attack_BKT
+    PoolModel_Easy = ~/Pool_Main_Attack_BKT
+)
+//-------------------------------------------------------------------------
+export Attack_Main_Diversify_BKT is Template_Main_Attack
+(
+    PoolModel_Generic = ~/Pool_Main_Attack_Diversify_BKT
+    PoolModel_Easy = ~/Pool_Main_Attack_Diversify_BKT
+)
+//-------------------------------------------------------------------------
+export Attack_Main_Autogen is Template_Main_Attack
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_GroundAttack
+)
+//-------------------------------------------------------------------------
+//-------------------------------------------------------------------------
+//-------------------------------------------------------------------------
+export Attack_Filler is TMacroActionDescriptor_CorridorAttack_Specific
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_BasedOnNumberOfCorridors NumberLaunchBasedOnGenerationType = 1 ConsiderOnlyAssignedCorridors = true),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible] PoolModelList = [~/Pool_Attack_Filler]),
+        TAttackRatioSettingHolder(RatioMinimumPourAttaquer = 0.15 RatioPourAttaquerPerduAChaqueTick = 0.0025),
+        TForcedPlacementSettingHolder(ForceInAssignedCorridor = true),
+        TCorridorPlacementSettingHolder(MargeDeRegroupementDepuisLaLigneDeFront = 1 ActiveComportementEnBoutDeCouloir = true),
+    ]
+)
+
+//-------------------------------------------------------------------------
+//-------------------------------------------------------------------------
+//-------------------------------------------------------------------------
+private template Template_Attack_Corridor
+[
+    MinimumResourceForLaunch = MAP[],
+    RatioMinimumPourAttaquer:float = 0.15,
+    AdditionnalParameter = [],
+]
+is TMacroActionDescriptor_CorridorAttack_Specific
+(
+    ParametresDeMission =
+    ~/Default_Support_Request_Attack_Settings
+    +
+    ~/Blitzkrieg_Attack_Settings
+    +
+    ~/AvoidFillerCorridors_Attack_Settings
+    +
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible]
+        PoolModelList = [
+            Pool_Default_Attack_1,
+            Pool_Default_Attack_2,
+            Pool_Default_Attack_3,
+        ]
+        TaggedPoolModelList =
+        [
+            (["AttackInfantry"], [ Pool_Infantry_Attack_1, Pool_Infantry_Attack_2, Pool_Infantry_Attack_3 ]),
+            (["AttackCombined"], [ Pool_Combined_Attack_1, Pool_Combined_Attack_2, Pool_Combined_Attack_3 ]),
+            (["AttackTank"], [ Pool_Tank_Attack_1, Pool_Tank_Attack_2, Pool_Tank_Attack_3 ]),
+        ]
+        ),
+        TAttackRatioSettingHolder(RatioMinimumPourAttaquer = <RatioMinimumPourAttaquer> RatioPourAttaquerPerduAChaqueTick = 0.0025),
+        TMacroActionLifetimeSettingHolder(MinimumResourceForLaunch = <MinimumResourceForLaunch>),
+        TForcedPlacementSettingHolder(ForceInAssignedCorridor = true),
+        TCorridorPlacementSettingHolder(MargeDeRegroupementDepuisLaLigneDeFront = 1 ActiveComportementEnBoutDeCouloir = true),
+    ]
+    +
+    <AdditionnalParameter>
+)
+//-------------------------------------------------------------------------
+export Attack_Adaptive is Template_Attack_Corridor
+(
+)
+//-------------------------------------------------------------------------
+export Attack_Adaptive_Autogen is Template_Attack_Corridor
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_GroundAttack
+    RatioMinimumPourAttaquer = 0.15
+)
+
+//-------------------------------------------------------------------------
+//-------------------------------------------------------------------------
+private template Template_Attack_Helo
+[
+    MinimumResourceForLaunch = MAP[],
+    RatioMinimumPourAttaquer:float = 0.15,
+    AdditionnalParameter = [],
+    SupportingStatus = ESupportingStatus/NeedSupport,
+    ProdProperties = [TProdProperty_LaunchAsSoonAsPossible],
+]
+is TMacroActionDescriptor_CorridorAttack_Specific
+(
+    ParametresDeMission =
+    ~/Blitzkrieg_Attack_Settings
+    +
+    ~/AvoidFillerCorridors_Attack_Settings
+    +
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+        TAirStrikeSettingHolder(Setting = ~/BasicAirstrikeSupport),
+        TArtilleryAmountSettingHolder(ArtilleryAmount = 1),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible]
+        PoolModelList = [
+            Pool_Attack_Helo,
+        ]
+        DisableReinforcement = true),
+        TAttackRatioSettingHolder(RatioMinimumPourAttaquer = <RatioMinimumPourAttaquer> RatioPourAttaquerPerduAChaqueTick = 0.0025),
+        TMacroActionLifetimeSettingHolder(MinimumResourceForLaunch = <MinimumResourceForLaunch>),
+        TForcedPlacementSettingHolder(ForceInAssignedCorridor = true),
+        TCorridorPlacementSettingHolder(MargeDeRegroupementDepuisLaLigneDeFront = 1 ActiveComportementEnBoutDeCouloir = true),
+    ]
+    +
+    <AdditionnalParameter>
+)
+//-------------------------------------------------------------------------
+export Attack_Helo is Template_Attack_Helo
+(
+)
+
+//-------------------------------------------------------------------------
+export Attack_Helo_Autogen is Template_Attack_Helo
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_GroundAttack
+)
+
+//-------------------------------------------------------------------------
+private template Template_Infantry_Attack
+[
+    MinimumResourceForLaunch = MAP[],
+    AdditionnalParameter = [],
+    RatioMinimumPourAttaquer:float = 0.15,
+]
+is TMacroActionDescriptor_CorridorAttack_Specific
+(
+    ParametresDeMission =
+    ~/Default_Support_Request_Attack_Settings
+    +
+    ~/Blitzkrieg_Attack_Settings
+    +
+    ~/AvoidFillerCorridors_Attack_Settings
+    +
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible]
+            PoolModelList = [~/Pool_Infantry_Attack_2, ~/Pool_Infantry_Attack_1, ~/Pool_Infantry_Attack_3]),
+        TArtilleryAmountSettingHolder(ArtilleryAmount = 1),
+        TAttackRatioSettingHolder(RatioMinimumPourAttaquer = <RatioMinimumPourAttaquer> RatioPourAttaquerPerduAChaqueTick = 0.0025),
+        TMacroActionLifetimeSettingHolder(MinimumResourceForLaunch = <MinimumResourceForLaunch>),
+        TForcedPlacementSettingHolder(ForceInAssignedCorridor = true),
+        TCorridorPlacementSettingHolder(MargeDeRegroupementDepuisLaLigneDeFront = 1 ActiveComportementEnBoutDeCouloir = true),
+    ]
+    +
+    <AdditionnalParameter>
+)
+//-------------------------------------------------------------------------
+export Attack_Infantry is Template_Infantry_Attack
+(
+)
+//-------------------------------------------------------------------------
+// Deployment attacks
+//-------------------------------------------------------------------------
+// Opening attacks use a phase-specific ground pool. Infanterie_IFV is an
+// infantry-unit tag and therefore only a proxy for armed ground transport;
+// actual transport preference is configured separately by DefaultTransportTags.
+private template Template_Deployment_Corridor_Attack
+[
+    MinimumResourceForLaunch = MAP[],
+    ArtillerySettings = [],
+    AttackPool = ~/Pool_Deployment_Attack,
+    RatioDecayPerTick:float = 0.0025,
+]
+is TMacroActionDescriptor_ObjectiveAttack_Specific
+(
+    ParametresDeMission =
+    ~/Default_Support_Request_Attack_Settings
+    +
+    ~/Blitzkrieg_Attack_Settings
+    +
+    ~/AvoidFillerCorridors_Attack_Settings
+    +
+    <ArtillerySettings>
+    +
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible] PoolModelList = [<AttackPool>] DisableReinforcement = false),
+        TAttackRatioSettingHolder(RatioMinimumPourAttaquer = 0.15 RatioPourAttaquerPerduAChaqueTick = <RatioDecayPerTick>),
+        TMacroActionLifetimeSettingHolder(MinimumResourceForLaunch = <MinimumResourceForLaunch>),
+        TForcedPlacementSettingHolder(ForceInAssignedCorridor = true),
+        TCorridorPlacementSettingHolder(MargeDeRegroupementDepuisLaLigneDeFront = 1 ActiveComportementEnBoutDeCouloir = true),
+    ]
+)
+//-------------------------------------------------------------------------
+export Attack_Deployment_Corridor is Template_Deployment_Corridor_Attack
+(
+)
+//-------------------------------------------------------------------------
+export Attack_Deployment_Corridor_Supported is Template_Deployment_Corridor_Attack
+(
+    AttackPool = ~/Pool_Deployment_Corridor_Supported
+    ArtillerySettings = [TArtilleryAmountSettingHolder(ArtilleryAmount = 1)]
+    RatioDecayPerTick = 0.0025
+)
+//-------------------------------------------------------------------------
+export Attack_Deployment_Corridor_Autogen is Template_Deployment_Corridor_Attack
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_GroundAttack
+)
+//-------------------------------------------------------------------------
+export Attack_Deployment_Corridor_Supported_Autogen is Template_Deployment_Corridor_Attack
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_GroundAttack
+    ArtillerySettings = [TArtilleryAmountSettingHolder(ArtilleryAmount = 1)]
+    RatioDecayPerTick = 0.0025
+)
+//-------------------------------------------------------------------------
+export Attack_Deployment_Objectives is TMacroActionDescriptor_ObjectiveAttack_Specific
+(
+    ParametresDeMission =
+    ~/Default_Support_Request_Attack_Settings
+    +
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_BasedOnNumberOfObjectives NumberLaunchBasedOnGenerationType = 1 ConsiderOnlyAssignedCorridors = true ConsiderOnlyOwnedObjectives = false),
+        TArtilleryAmountSettingHolder(ArtilleryAmount = 2),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible] PoolModelList = [~/Pool_Deployment_Objective_Attack] DisableReinforcement = false),
+        TAttackRatioSettingHolder(RatioMinimumPourAttaquer = 0.15 RatioPourAttaquerPerduAChaqueTick = 0.0025),
+        TForcedPlacementSettingHolder(ForceInAssignedCorridor = true),
+        TCorridorPlacementSettingHolder(MargeDeRegroupementDepuisLaLigneDeFront = 1 ActiveComportementEnBoutDeCouloir = true),
+    ]
+)
+//-------------------------------------------------------------------------
+private template Template_Deployment_Objective_Attack_Autogen
+[
+    MinimumResourceForLaunch = MAP[],
+    AdditionnalParameter = [],
+]
+is TMacroActionDescriptor_ObjectiveAttack_Specific
+(
+    ParametresDeMission =
+    ~/Default_Support_Request_Attack_Settings
+    +
+    ~/Blitzkrieg_Attack_Settings
+    +
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible] PoolModelList = [~/Pool_Deployment_Objective_Attack] DisableReinforcement = false),
+        TAttackRatioSettingHolder(RatioMinimumPourAttaquer = 0.15 RatioPourAttaquerPerduAChaqueTick = 0.0025),
+        TAttackRatioSettingHolder(DifficultyList = [EIADifficulty/TresFacile] RatioMinimumPourAttaquer = 60.0),
+        TMacroActionLifetimeSettingHolder(MinimumResourceForLaunch = <MinimumResourceForLaunch>),
+    ]
+    +
+    <AdditionnalParameter>
+)
+//-------------------------------------------------------------------------
+export Attack_Deployment_Objectives_Autogen is Template_Deployment_Objective_Attack_Autogen
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_GroundAttack
+)
+//-------------------------------------------------------------------------
+export Attack_Deployment_Objectives_Allied_Autogen is Template_Deployment_Objective_Attack_Autogen
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_GroundAttack
+    AdditionnalParameter =
+    [
+        TObjectiveRequiresEnnemiesPossessionSettingHolder(),
+        TObjectiveAttackSetting(ZoneSources = [EMapSlicingZoneSource/ScenarioIAStrat, EMapSlicingZoneSource/ScenarioCommand] PriorizeObjectiveNotInMyCorridor = true),
+    ]
+)
+//-------------------------------------------------------------------------
+export Attack_Deployment_Filler is TMacroActionDescriptor_CorridorAttack_Specific
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_BasedOnNumberOfCorridors NumberLaunchBasedOnGenerationType = 1 ConsiderOnlyAssignedCorridors = true),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible] PoolModelList = [~/Pool_Deployment_Filler] DisableReinforcement = false),
+        TAttackRatioSettingHolder(RatioMinimumPourAttaquer = 0.15 RatioPourAttaquerPerduAChaqueTick = 0.0025),
+        TForcedPlacementSettingHolder(ForceInAssignedCorridor = true),
+        TCorridorPlacementSettingHolder(MargeDeRegroupementDepuisLaLigneDeFront = 1 ActiveComportementEnBoutDeCouloir = true),
+    ]
+)
+//-------------------------------------------------------------------------
+// Command and consolidation attacks
+//-------------------------------------------------------------------------
+private template Template_Command_Corridor_Attack
+[
+    PoolModel = ~/Pool_Command_Early_Attack,
+    MinimumResourceForLaunch = MAP[],
+    ArtillerySettings = [],
+    RatioDecayPerTick:float = 0.0025,
+]
+is TMacroActionDescriptor_CorridorAttack_Specific
+(
+    ParametresDeMission =
+    ~/Default_Support_Request_Attack_Settings
+    +
+    ~/Blitzkrieg_Attack_Settings
+    +
+    ~/AvoidFillerCorridors_Attack_Settings
+    +
+    <ArtillerySettings>
+    +
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible] PoolModelList = [<PoolModel>]),
+        TAttackRatioSettingHolder(RatioMinimumPourAttaquer = 0.15 RatioPourAttaquerPerduAChaqueTick = <RatioDecayPerTick>),
+        TMacroActionLifetimeSettingHolder(MinimumResourceForLaunch = <MinimumResourceForLaunch>),
+        TForcedPlacementSettingHolder(ForceInAssignedCorridor = true),
+        TCorridorPlacementSettingHolder(MargeDeRegroupementDepuisLaLigneDeFront = 1 ActiveComportementEnBoutDeCouloir = true),
+    ]
+)
+//-------------------------------------------------------------------------
+export Attack_Command_Early_Supported is Template_Command_Corridor_Attack
+(
+    PoolModel = ~/Pool_Command_Early_Attack
+    ArtillerySettings = [TArtilleryAmountSettingHolder(ArtilleryAmount = 1)]
+    RatioDecayPerTick = 0.0025
+)
+//-------------------------------------------------------------------------
+export Attack_Command_Early_Autogen is Template_Command_Corridor_Attack
+(
+    PoolModel = ~/Pool_Command_Early_Attack
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_GroundAttack
+    ArtillerySettings = [TArtilleryAmountSettingHolder(ArtilleryAmount = 1)]
+    RatioDecayPerTick = 0.0025
+)
+//-------------------------------------------------------------------------
+export Attack_Command_Mid_Supported is Template_Command_Corridor_Attack
+(
+    PoolModel = ~/Pool_Command_Mid_Attack
+    ArtillerySettings = [TArtilleryAmountSettingHolder(ArtilleryAmount = 1)]
+    RatioDecayPerTick = 0.0025
+)
+//-------------------------------------------------------------------------
+export Attack_Command_Mid is Template_Command_Corridor_Attack
+(
+    PoolModel = ~/Pool_Command_Mid_Attack
+)
+//-------------------------------------------------------------------------
+export Attack_Command_Mid_Autogen is Template_Command_Corridor_Attack
+(
+    PoolModel = ~/Pool_Command_Mid_Attack
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_GroundAttack
+)
+//-------------------------------------------------------------------------
+export Attack_Command_Late_Supported is Template_Command_Corridor_Attack
+(
+    PoolModel = ~/Pool_Command_Late_Attack
+    ArtillerySettings = [TArtilleryAmountSettingHolder(ArtilleryAmount = 1)]
+    RatioDecayPerTick = 0.0025
+)
+//-------------------------------------------------------------------------
+export Attack_Command_Late_Autogen is Template_Command_Corridor_Attack
+(
+    PoolModel = ~/Pool_Command_Late_Attack
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_GroundAttack
+    ArtillerySettings = [TArtilleryAmountSettingHolder(ArtilleryAmount = 1)]
+    RatioDecayPerTick = 0.0025
+)
+//-------------------------------------------------------------------------
+export Attack_Defensive_Late_Supported is Template_Command_Corridor_Attack
+(
+    PoolModel = ~/Pool_Defensive_Late_Attack
+    ArtillerySettings = [TArtilleryAmountSettingHolder(ArtilleryAmount = 1)]
+    RatioDecayPerTick = 0.0025
+)
+//-------------------------------------------------------------------------
+export Attack_Defensive_Late_Autogen is Template_Command_Corridor_Attack
+(
+    PoolModel = ~/Pool_Defensive_Late_Attack
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_GroundAttack
+    ArtillerySettings = [TArtilleryAmountSettingHolder(ArtilleryAmount = 1)]
+    RatioDecayPerTick = 0.0025
+)
+//-------------------------------------------------------------------------
+export Attack_Command_Objectives is TMacroActionDescriptor_ObjectiveAttack_Specific
+(
+    ParametresDeMission =
+    ~/Default_Support_Request_Attack_Settings
+    +
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_BasedOnNumberOfObjectives NumberLaunchBasedOnGenerationType = 1 ConsiderOnlyAssignedCorridors = true ConsiderOnlyOwnedObjectives = false),
+        TArtilleryAmountSettingHolder(ArtilleryAmount = 2),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible] PoolModelList = [~/Pool_Command_Early_Attack]),
+        TAttackRatioSettingHolder(RatioMinimumPourAttaquer = 0.15 RatioPourAttaquerPerduAChaqueTick = 0.0025),
+        TForcedPlacementSettingHolder(ForceInAssignedCorridor = true),
+        TCorridorPlacementSettingHolder(MargeDeRegroupementDepuisLaLigneDeFront = 1 ActiveComportementEnBoutDeCouloir = true),
+    ]
+)
+//-------------------------------------------------------------------------
+export Attack_Command_Objectives_Autogen is TMacroActionDescriptor_ObjectiveAttack_Specific
+(
+    ParametresDeMission =
+    ~/Default_Support_Request_Attack_Settings
+    +
+    ~/Blitzkrieg_Attack_Settings
+    +
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible] PoolModelList = [~/Pool_Command_Early_Attack]),
+        TAttackRatioSettingHolder(RatioMinimumPourAttaquer = 0.15 RatioPourAttaquerPerduAChaqueTick = 0.0025),
+        TAttackRatioSettingHolder(DifficultyList = [EIADifficulty/TresFacile] RatioMinimumPourAttaquer = 60.0),
+        TMacroActionLifetimeSettingHolder(MinimumResourceForLaunch = ~/MinimumResourceForLaunch_GroundAttack),
+    ]
+)
+//-------------------------------------------------------------------------
+private template Template_Command_Flank_Attack
+[
+    PoolModel = ~/Pool_Command_Late_Attack,
+    MinimumResourceForLaunch = MAP[],
+]
+is TMacroActionDescriptor_ObjectiveAttack_Specific
+(
+    ParametresDeMission =
+    ~/Default_Support_Request_Attack_Settings
+    +
+    ~/Blitzkrieg_Attack_Settings
+    +
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+        TArtilleryAmountSettingHolder(ArtilleryAmount = 1),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible] PoolModelList = [<PoolModel>]),
+        TAttackRatioSettingHolder(RatioMinimumPourAttaquer = 0.15 RatioPourAttaquerPerduAChaqueTick = 0.0025),
+        TMacroActionLifetimeSettingHolder(MinimumResourceForLaunch = <MinimumResourceForLaunch>),
+        TObjectiveRequiresEnnemiesPossessionSettingHolder(),
+        TObjectiveAttackSetting(ZoneSources = [EMapSlicingZoneSource/ScenarioIAStrat, EMapSlicingZoneSource/ScenarioCommand] PriorizeObjectiveNotInMyCorridor = true),
+    ]
+)
+//-------------------------------------------------------------------------
+export Attack_Command_Flank is Template_Command_Flank_Attack
+(
+)
+//-------------------------------------------------------------------------
+export Attack_Command_Flank_Autogen is Template_Command_Flank_Attack
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_GroundAttack
+)
+//-------------------------------------------------------------------------
+export Attack_Defensive_Flank is Template_Command_Flank_Attack
+(
+    PoolModel = ~/Pool_Defensive_Late_Attack
+)
+//-------------------------------------------------------------------------
+export Attack_Defensive_Flank_Autogen is Template_Command_Flank_Attack
+(
+    PoolModel = ~/Pool_Defensive_Late_Attack
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_GroundAttack
+)
+//-------------------------------------------------------------------------
+export Attack_Command_Filler is TMacroActionDescriptor_CorridorAttack_Specific
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_BasedOnNumberOfCorridors NumberLaunchBasedOnGenerationType = 1 ConsiderOnlyAssignedCorridors = true),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible] PoolModelList = [~/Pool_Command_Filler]),
+        TAttackRatioSettingHolder(RatioMinimumPourAttaquer = 0.15 RatioPourAttaquerPerduAChaqueTick = 0.0025),
+        TForcedPlacementSettingHolder(ForceInAssignedCorridor = true),
+        TCorridorPlacementSettingHolder(MargeDeRegroupementDepuisLaLigneDeFront = 1 ActiveComportementEnBoutDeCouloir = true),
+    ]
+)
+//-------------------------------------------------------------------------
+// Budgets
+//-------------------------------------------------------------------------
+Budget_Objective_Attack is MAP [($/GFX/Resources/Resource_CommandPoints, 500) , ($/GFX/Resources/Resource_Tickets, 100)]
+Budget_Main_Attack is MAP [($/GFX/Resources/Resource_CommandPoints, 600) , ($/GFX/Resources/Resource_Tickets, 120)]
+Budget_Reinforce_Main_Attack is MAP [($/GFX/Resources/Resource_CommandPoints, 200) , ($/GFX/Resources/Resource_Tickets, 40)]
+Budget_Default_Attack is MAP [($/GFX/Resources/Resource_CommandPoints, 200) , ($/GFX/Resources/Resource_Tickets, 40)]
+Budget_Attack_Helo is MAP [($/GFX/Resources/Resource_CommandPoints, 250) , ($/GFX/Resources/Resource_Tickets, 50)]
+Budget_Infantry_Attack is MAP [($/GFX/Resources/Resource_CommandPoints, 200) , ($/GFX/Resources/Resource_Tickets, 40)]
+Budget_Tank_Attack is MAP [($/GFX/Resources/Resource_CommandPoints, 200) , ($/GFX/Resources/Resource_Tickets, 40)]
+Budget_Combined_Attack is MAP [($/GFX/Resources/Resource_CommandPoints, 200) , ($/GFX/Resources/Resource_Tickets, 40)]
+Budget_Attack_Filler is MAP [($/GFX/Resources/Resource_CommandPoints, 80) , ($/GFX/Resources/Resource_Tickets, 16)]
+Budget_Deployment_Attack is MAP [($/GFX/Resources/Resource_CommandPoints, 300) , ($/GFX/Resources/Resource_Tickets, 60)]
+Budget_Command_Early_Attack is MAP [($/GFX/Resources/Resource_CommandPoints, 250) , ($/GFX/Resources/Resource_Tickets, 50)]
+Budget_Command_Mid_Attack is MAP [($/GFX/Resources/Resource_CommandPoints, 300) , ($/GFX/Resources/Resource_Tickets, 60)]
+Budget_Command_Late_Attack is MAP [($/GFX/Resources/Resource_CommandPoints, 450) , ($/GFX/Resources/Resource_Tickets, 90)]
+//-------------------------------------------------------------------------
+// PoolModelList
+//-------------------------------------------------------------------------
+// Deployment pool: two infantry-first slots establish rollout mass before a
+// dedicated cheap-tank slot. Every slot retains infantry-, recon-, and
+// tank-heavy deck fallbacks; the opening infantry slots and tank destroyer
+// slot use random price comparison, while the other choices remain cheapest.
+DeploymentAttackSlotsBeforeRecon is [
+        TPoolElement(
+            DescriptorId = GUID:{2dfd1512-3d01-4672-ad4b-4f891f02cf8a}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_IFV",
+                "Infanterie_Standard",
+                "Infanterie_Reco",
+                "Infanterie_AT",
+                "Infanterie_noAT",
+                "ChasseurDeChar_Standard",
+                "Char_Standard",
+                "Vehicule_Reco",
+                "Char",
+            ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Armed transport immediately after the first infantry-first slot.
+        TPoolElement(
+            DescriptorId = GUID:{1da5345f-d98e-4fcf-b040-050786113f16}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{386af65d-05e1-4e89-be99-b3ffe76730f1}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_IFV",
+                "Infanterie_Standard",
+                "Infanterie_Reco",
+                "Infanterie_AT",
+                "Infanterie_noAT",
+                "ChasseurDeChar_Standard",
+                "Char_Standard",
+                "Vehicule_Reco",
+                "Char",
+            ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Armed transport immediately after the second infantry-first slot.
+        TPoolElement(
+            DescriptorId = GUID:{f980dce5-5cb2-435d-a100-ad3c2a7000fd}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{9d6a1c5c-abd6-4c4f-a787-626d485ef9d1}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Char_Standard",
+                "ChasseurDeChar_Standard",
+                "Infanterie_IFV",
+                "Infanterie_Standard",
+                "Infanterie_Reco",
+                "Vehicule_Reco",
+                "Char",
+            ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry fallback slot.
+        TPoolElement(
+            DescriptorId = GUID:{4b5a3646-4615-50fb-b673-80f78d39517a}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+]
+
+DeploymentAttackSlotsAfterRecon is [
+        // Transport companion for the preceding infantry fallback slot.
+        TPoolElement(
+            DescriptorId = GUID:{3e9168c2-8ba3-5ef2-850a-843d18a50b9d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{a1f0ce3d-82d0-41ee-a0c4-47f1db09db29}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "ChasseurDeChar_Standard",
+                "ChasseurDeChar",
+                "Char_Standard",
+                "Infanterie_IFV",
+                "Infanterie_Standard",
+                "Infanterie_AT",
+                "Infanterie_Reco",
+                "Vehicule_Reco",
+                "Char_Reco",
+                "Char",
+            ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry fallback slot.
+        TPoolElement(
+            DescriptorId = GUID:{c1cdd85a-f530-5df4-ba8b-28215d7d14ee}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{04ee7e76-c5aa-4992-bf1a-455e0802acff}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Infanterie_IFV",
+                "Infanterie_Standard",
+                "Infanterie_Reco",
+                "Infanterie_AT",
+                "ChasseurDeChar_Standard",
+                "Char_Standard",
+                "Vehicule_Reco",
+                "Char",
+            ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Armed transport immediately after the final infantry-first slot.
+        TPoolElement(
+            DescriptorId = GUID:{da4389ef-3a7b-438a-9967-e80411745f7c}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+]
+
+export Pool_Deployment_Attack is TPoolModel
+(
+    Budget = ~/Budget_Deployment_Attack
+    ModelList = ~/DeploymentAttackSlotsBeforeRecon + [
+        TPoolElement(
+            DescriptorId = GUID:{991c613f-ebfd-4523-b0b8-936c53247b80}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Infanterie_IFV",
+                "Infanterie_Standard",
+                "ChasseurDeChar_Standard",
+                "Char_Standard",
+                "Infanterie_Reco",
+                "Vehicule_Reco",
+                "Char_Reco",
+                "Char",
+            ]
+            ForbiddenTags = ["Commandant"]
+        ),
+    ] + ~/DeploymentAttackSlotsAfterRecon
+)
+
+export Pool_Deployment_Corridor_Supported is TPoolModel
+(
+    Budget = ~/Budget_Deployment_Attack
+    ModelList = ~/DeploymentAttackSlotsBeforeRecon + [
+        TPoolElement(
+            DescriptorId = GUID:{2e4768b0-366d-40db-b785-cd7a24f6e006}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Vehicule_Reco",
+                "Char_Reco",
+                "Infanterie_IFV",
+                "Infanterie_Standard",
+                "ChasseurDeChar_Standard",
+                "Char_Standard",
+                "Infanterie_Reco",
+                "Char",
+            ]
+            ForbiddenTags = ["Commandant"]
+        ),
+    ] + ~/DeploymentAttackSlotsAfterRecon
+)
+//-------------------------------------------------------------------------
+// Objective-opening pool: modest price variations are allowed for infantry,
+// vehicle recon, and tank destroyers. The dedicated tank slot remains cheapest.
+export Pool_Deployment_Objective_Attack is TPoolModel
+(
+    Budget = ~/Budget_Deployment_Attack
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{708076e0-e112-4f4d-947f-45e7b65e584a}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_IFV",
+                "Infanterie_Standard",
+                "Infanterie_Reco",
+                "Infanterie_AT",
+                "Infanterie_noAT",
+                "ChasseurDeChar_Standard",
+                "Char_Standard",
+                "Vehicule_Reco",
+                "Char",
+            ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Armed transport immediately after the first infantry-first slot.
+        TPoolElement(
+            DescriptorId = GUID:{5732958d-86ab-4cb8-a321-f47bc1ca4e72}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{b2552abf-1e26-4fba-b697-f2d74e4c6c93}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_IFV",
+                "Infanterie_Standard",
+                "Infanterie_Reco",
+                "Infanterie_AT",
+                "Infanterie_noAT",
+                "ChasseurDeChar_Standard",
+                "Char_Standard",
+                "Vehicule_Reco",
+                "Char",
+            ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Armed transport immediately after the second infantry-first slot.
+        TPoolElement(
+            DescriptorId = GUID:{2925492f-cf2b-4b39-a682-e02f00774843}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{6ebc2a2a-d9ab-47df-a6df-660a0b96945d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Char_Standard",
+                "ChasseurDeChar_Standard",
+                "Infanterie_IFV",
+                "Infanterie_Standard",
+                "Infanterie_Reco",
+                "Vehicule_Reco",
+                "Char",
+            ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry fallback slot.
+        TPoolElement(
+            DescriptorId = GUID:{a75da7f8-178a-5640-96e6-662c54a14750}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d4ad363c-bbd5-4c11-bd31-f5eb61d98615}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_IFV",
+                "Infanterie_Standard",
+                "ChasseurDeChar_Standard",
+                "Char_Standard",
+                "Infanterie_Reco",
+                "Vehicule_Reco",
+                "Char_Reco",
+                "Char",
+            ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry fallback slot.
+        TPoolElement(
+            DescriptorId = GUID:{6268fb31-cd5c-5400-821e-08db93113978}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{f9bd2dca-c245-4983-bdc2-f70d04cabda9}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "ChasseurDeChar_Standard",
+                "ChasseurDeChar",
+                "Char_Standard",
+                "Infanterie_IFV",
+                "Infanterie_Standard",
+                "Infanterie_AT",
+                "Infanterie_Reco",
+                "Vehicule_Reco",
+                "Char_Reco",
+                "Char",
+            ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry fallback slot.
+        TPoolElement(
+            DescriptorId = GUID:{e8f02bde-3dde-5ee2-8fbd-099278c4e59c}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{94040526-9131-42f3-8229-b527282e7692}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_IFV",
+                "Infanterie_Standard",
+                "Infanterie_Reco",
+                "Infanterie_AT",
+                "ChasseurDeChar_Standard",
+                "Char_Standard",
+                "Vehicule_Reco",
+                "Char",
+            ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Armed transport immediately after the final infantry-first slot.
+        TPoolElement(
+            DescriptorId = GUID:{0675ba30-5e2f-4f23-938a-07720cd60f4b}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+    ]
+)
+//-------------------------------------------------------------------------
+// Command/consolidation early pool: cheap infantry and recon infantry form the
+// mass, followed by a dedicated cheap tank before specialist infantry and TDs.
+export Pool_Command_Early_Attack is TPoolModel
+(
+    Budget = ~/Budget_Command_Early_Attack
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{c131dba4-bb94-4f6e-80dc-436f59701372}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 2
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = ["Infanterie_Standard", "Infanterie_IFV", "Infanterie_Reco", "Infanterie_AT", "Infanterie_noAT", "Vehicule_Reco", "ChasseurDeChar_Standard", "Char_Standard", "Char"]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry-eligible slot.
+        TPoolElement(
+            DescriptorId = GUID:{3422b03a-e119-592b-8693-d68145ef72c0}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 2
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{4a576f17-83e8-460b-99b7-3630f082c891}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 2
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = ["Infanterie_Reco", "Infanterie_Standard", "Infanterie_IFV", "Infanterie_AT", "Infanterie_noAT", "Vehicule_Reco", "ChasseurDeChar_Standard", "Char_Standard", "Char"]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry-eligible slot.
+        TPoolElement(
+            DescriptorId = GUID:{e6f357ee-7ac1-5727-8851-af57f5820cce}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 2
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{81b88a32-27cb-48a6-a818-8df38d087cca}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = ["Char_Standard", "Char", "ChasseurDeChar_Standard", "ChasseurDeChar", "Infanterie_Reco", "Vehicule_Reco", "Infanterie_IFV", "Infanterie_Standard"]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry-eligible slot.
+        TPoolElement(
+            DescriptorId = GUID:{58428146-96a3-500f-83fc-5d37e087d54d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{7c331b9c-8616-470f-b986-04cbddc3f85b}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = ["Infanterie_IFV", "Infanterie_Standard", "Infanterie_Reco", "Infanterie_AT", "Vehicule_Reco", "ChasseurDeChar_Standard", "Char_Standard", "Char"]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry-eligible slot.
+        TPoolElement(
+            DescriptorId = GUID:{c21d9a5e-ff1f-5b34-a301-f1c7b477b11a}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{44ca0c5c-b5cf-49c1-924a-571776e5e28f}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = ["ChasseurDeChar_Standard", "ChasseurDeChar", "Char_Standard", "Infanterie_AT", "Infanterie_Reco", "Vehicule_Reco", "Infanterie_IFV", "Infanterie_Standard", "Char"]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry-eligible slot.
+        TPoolElement(
+            DescriptorId = GUID:{ee19db0a-81a3-56d0-91f7-ddd6c16926f9}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+    ]
+)
+//-------------------------------------------------------------------------
+// Mid-command pool: the same roles remain, with a tank in the third slot and
+// random selection accepting quality upgrades instead of minimizing price.
+export Pool_Command_Mid_Attack is TPoolModel
+(
+    Budget = ~/Budget_Command_Mid_Attack
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{cac73b61-a976-4b53-bbab-dc5417efb720}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 2
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Infanterie_Standard", "Infanterie_IFV", "Infanterie_Reco", "Infanterie_AT", "Infanterie_noAT", "Vehicule_Reco", "ChasseurDeChar_Standard", "Char_Standard", "Char"]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry-eligible slot.
+        TPoolElement(
+            DescriptorId = GUID:{cba0e4d9-5f4e-5f77-8066-ea873e1d62f9}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 2
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{306743f4-404c-4998-8f12-2931f3124d4c}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Infanterie_Reco", "Infanterie_Standard", "Infanterie_IFV", "Infanterie_AT", "Infanterie_noAT", "Vehicule_Reco", "ChasseurDeChar_Standard", "Char_Standard", "Char"]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry-eligible slot.
+        TPoolElement(
+            DescriptorId = GUID:{1056aad3-2c82-5b35-a290-7ffe5bcdd0a6}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d8dbd87c-3969-4d2b-ba63-65f49dfea785}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Char_Standard", "Char", "ChasseurDeChar_Standard", "ChasseurDeChar", "Infanterie_Reco", "Vehicule_Reco", "Infanterie_IFV", "Infanterie_Standard"]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry-eligible slot.
+        TPoolElement(
+            DescriptorId = GUID:{be70dee3-b8c5-5ee0-8de5-268566ff56dd}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{4f8feec7-40c1-4645-82d5-0b415644593b}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Infanterie_IFV", "Infanterie_Standard", "Infanterie_Reco", "Infanterie_AT", "Vehicule_Reco", "ChasseurDeChar_Standard", "Char_Standard", "Char"]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry-eligible slot.
+        TPoolElement(
+            DescriptorId = GUID:{75d6e505-0270-5502-b5c5-0f51542e05dc}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{aa25d6cd-cf5e-49bc-a94a-8289630f0727}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["ChasseurDeChar_Standard", "ChasseurDeChar", "Char_Standard", "Infanterie_AT", "Infanterie_Reco", "Vehicule_Reco", "Infanterie_IFV", "Infanterie_Standard", "Char"]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry-eligible slot.
+        TPoolElement(
+            DescriptorId = GUID:{1b2d85be-c7ad-5a8e-9120-9493f449da79}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{b9ad6dc3-f860-484e-8214-804fd2d8de42}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Infanterie_AT", "Infanterie_Standard", "Infanterie_Reco", "Infanterie_IFV", "ChasseurDeChar_Standard", "Vehicule_Reco", "Char_Standard", "Char"]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry-eligible slot.
+        TPoolElement(
+            DescriptorId = GUID:{649c3285-ccc6-5976-8371-6bba48f8636a}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+    ]
+)
+//-------------------------------------------------------------------------
+// Late and flank pool: a combined force of two high-value tanks, three
+// infantry units, and recon. Tank destroyers occur only behind tank tags.
+export Pool_Command_Late_Attack is TPoolModel
+(
+    Budget = ~/Budget_Command_Late_Attack
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{134b793f-8b52-4e47-8597-957a25226916}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 2
+            PriceComparisonMethod = EPriceComparatorType/MostExpensive
+            TagsPriority = ["Char_Standard", "Char", "ChasseurDeChar_Standard", "ChasseurDeChar", "Infanterie_Reco", "Vehicule_Reco", "Char_Reco", "Infanterie_IFV", "Infanterie_Standard"]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry-eligible slot.
+        TPoolElement(
+            DescriptorId = GUID:{ccdacc2b-65a0-5ee4-b4ac-8c0859704dde}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 2
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{86ff8752-40f6-4044-89c2-c3faf401fdc4}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 3
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Infanterie_IFV", "Infanterie_Standard", "Infanterie_Reco", "Infanterie_Spec_Attaque", "Infanterie_AT", "Infanterie_noAT", "Vehicule_Reco", "Char_Standard", "Char"]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry-eligible slot.
+        TPoolElement(
+            DescriptorId = GUID:{e058b9fa-ccbf-5bb8-afc4-45e263bbfbe4}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 3
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d8c1dce2-060a-4b02-abaa-b415fb2b265a}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Infanterie_Reco", "Vehicule_Reco", "Char_Reco", "Infanterie_IFV", "Infanterie_Standard", "Char_Standard", "Char"]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry-eligible slot.
+        TPoolElement(
+            DescriptorId = GUID:{96f64140-b47f-586b-9ac5-cb369aa4ffd6}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+    ]
+)
+//-------------------------------------------------------------------------
+// Defensive late variant: one generic infantry slot is converted into a
+// dedicated AT-infantry slot while preserving tanks, recon, and TD fallback.
+export Pool_Defensive_Late_Attack is TPoolModel
+(
+    Budget = ~/Budget_Command_Late_Attack
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{82725d0c-e0d0-48a8-88af-8586f7f0151d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 2
+            PriceComparisonMethod = EPriceComparatorType/MostExpensive
+            TagsPriority = ["Char_Standard", "Char", "ChasseurDeChar_Standard", "ChasseurDeChar", "Infanterie_Reco", "Vehicule_Reco", "Char_Reco", "Infanterie_IFV", "Infanterie_Standard"]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry-eligible slot.
+        TPoolElement(
+            DescriptorId = GUID:{602f9841-88fd-5c08-bb6f-2651ec096733}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 2
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{e5191793-4acd-48bb-9e7f-bf1ea95d4686}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 2
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Infanterie_IFV", "Infanterie_Standard", "Infanterie_Reco", "Infanterie_Spec_Attaque", "Infanterie_AT", "Vehicule_Reco", "Char_Standard", "Char"]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry-eligible slot.
+        TPoolElement(
+            DescriptorId = GUID:{7ef14ec6-d762-5a0a-b412-f540eb18cc91}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 2
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{3e9daf75-e339-43f4-a5bf-c7a941b9be21}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Infanterie_AT", "Infanterie_Standard", "Infanterie_Reco", "Infanterie_IFV", "Vehicule_Reco", "Char_Standard", "Char"]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry-eligible slot.
+        TPoolElement(
+            DescriptorId = GUID:{fe9fe452-9b9d-533e-9a0e-17f0a25dc4a9}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{4114792d-e1f9-4bde-a3af-ea2d3cf6ea57}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Infanterie_Reco", "Vehicule_Reco", "Char_Reco", "Infanterie_IFV", "Infanterie_Standard", "Char_Standard", "Char"]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry-eligible slot.
+        TPoolElement(
+            DescriptorId = GUID:{3dd6b93e-e5ed-5703-9706-58050a623f7a}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+    ]
+)
+//-------------------------------------------------------------------------
+export Pool_Command_Filler is TPoolModel
+(
+    Budget = ~/Budget_Attack_Filler
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{dad3ec3a-e7b0-4a55-ab85-68c9d4a9e4ae}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = ["Infanterie_Standard", "Infanterie_IFV", "Infanterie_Reco", "Infanterie_AT", "Vehicule_Reco", "ChasseurDeChar_Standard", "Char_Standard", "Char"]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry-eligible slot.
+        TPoolElement(
+            DescriptorId = GUID:{2d1a7bbe-e132-5208-8846-eaa91b9679d9}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{a688a7cc-c159-4025-b58b-de8f27e0c062}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = ["Infanterie_Reco", "Infanterie_Standard", "Infanterie_IFV", "Infanterie_AT", "Vehicule_Reco", "ChasseurDeChar_Standard", "Char_Standard", "Char"]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry-eligible slot.
+        TPoolElement(
+            DescriptorId = GUID:{b00716b9-753d-52d2-8c8a-62c546ea536b}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+    ]
+)
+//-------------------------------------------------------------------------
+export Pool_Deployment_Filler is TPoolModel
+(
+    Budget = ~/Budget_Attack_Filler
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{5a2ecab5-9599-4e98-9307-24243e2ad256}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Infanterie_IFV",
+                "Infanterie_Standard",
+                "Infanterie_Reco",
+                "Infanterie_AT",
+                "ChasseurDeChar_Standard",
+                "Char_Standard",
+                "Vehicule_Reco",
+                "Char",
+            ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Armed transport immediately after the filler infantry-first slot.
+        TPoolElement(
+            DescriptorId = GUID:{fd134c79-b1d4-4be6-a7ec-a5ceeee5ebc9}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{eff2dc8d-756d-439b-9f64-2e99d85df989}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Infanterie_IFV",
+                "Infanterie_Standard",
+                "ChasseurDeChar_Standard",
+                "Char_Standard",
+                "Infanterie_Reco",
+                "Vehicule_Reco",
+                "Char",
+            ]
+            ForbiddenTags = ["Commandant"]
+        ),
+        // Transport companion for the preceding infantry fallback slot.
+        TPoolElement(
+            DescriptorId = GUID:{5ed5e411-115d-5e80-8712-4389e3951bc5}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Transport_Arme", "Helo_Transport_Arme", "Helo_Transport", ]
+            ForbiddenTags = ["Commandant"]
+        ),
+    ]
+)
+//-------------------------------------------------------------------------
+// Fallback - Quelques infanteries au cas ou c'est la deche de tanks ou vehicules
+//--------------------------------------------------------------------------------
+Infantry_Fallback_Attack is [
+        TPoolElement(
+            DescriptorId = GUID:{80ad5c30-d931-11e8-baba-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Standard",
+                "Infanterie_Spec_Attaque",
+                "Vehicule_Appui",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80ad8340-d931-11e8-86a9-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Standard",
+                "Infanterie_Spec_Attaque",
+                "Vehicule_Appui",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80ad8341-d931-11e8-bdb1-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Standard",
+                "Infanterie_Spec_Attaque",
+                "Infanterie_Spec_Defense",
+                "Vehicule_Appui",
+            ]
+        ),
+]
+
+// Fallback - Quelques véhicules ou chars au cas où ce soit la dèche d'infanteries
+//--------------------------------------------------------------------------------
+Vehicule_Fallback_Attack is [
+        TPoolElement(
+            DescriptorId = GUID:{80ad8342-d931-11e8-9432-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Vehicule_Appui",
+                "Char_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80ad8343-d931-11e8-b678-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Vehicule_Appui",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80ad8344-d931-11e8-8ce6-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+            ]
+        ),
+]
+//--------------------------------------------------------------------------------
+Main_Attack_Fallback_Attack is [
+        TPoolElement(
+            DescriptorId = GUID:{701573e4-5fc0-4d25-a804-8d085c76f8c8}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Standard",
+                "Infanterie_Spec_Attaque",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{cd3157f2-61ee-49dc-8f6a-47255aef8093}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Standard",
+                "Infanterie_Spec_Attaque",
+                "Infanterie_Spec_Defense",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{2a75756c-d980-4ef9-87aa-302138915cb4}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Vehicule_Appui",
+                "Char_Standard",
+                "Vehicule_Transport_Arme",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{8265b643-58b6-49ff-9395-ff32d4595a82}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Standard",
+                "Infanterie_Spec_Attaque",
+                "Vehicule_Appui",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{1ff9f706-c332-4d91-a8fd-983879a6309f}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Vehicule_Appui",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{e3c6b7c2-108d-4ab6-9330-4e50bf961a57}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+            ]
+        ),
+]
+//-------------------------------------------------------------------------
+export Pool_Attack_Filler is TPoolModel
+(
+    Budget = ~/Budget_Attack_Filler
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{80ad8347-d931-11e8-891e-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Infanterie_Standard",
+                "Infanterie_Spec_Attaque",
+                "Vehicule_Appui",
+                "Char_Standard"
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80ad8348-d931-11e8-ae84-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Spec_Defense",
+                "Infanterie_Standard",
+            ]
+        ),
+    ]
+)
+//-------------------------------------------------------------------------
+export Pool_Objective_Attack is TPoolModel
+(
+    Budget = ~/Budget_Objective_Attack
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{80ad8349-d931-11e8-be17-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char"
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80ad834a-d931-11e8-8367-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Reco",
+                "Char_Reco",
+                "Vehicule_Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80ad834b-d931-11e8-80ff-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80ad834b-d931-11e8-80ff-2c56dc4c150e}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Vehicule_Appui",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80ad8349-d931-11e8-be17-2c56dc4c158d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80ad834c-d931-11e8-b641-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Vehicule_Appui",
+                "Infanterie_Standard",
+            ]
+        ),
+    ]
+    + ~/Infantry_Fallback_Attack
+)
+//-------------------------------------------------------------------------
+export Pool_Main_Attack_Easy is TPoolModel
+(
+    Budget = ~/Budget_Default_Attack
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{c51b237f-b62a-42ea-a3b5-e3c92496276b}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+                "Vehicule_Appui",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{85714d9f-7b4d-44ad-9c78-896d67eece24}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Reco",
+                "Vehicule_Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{c06e4fd1-70d7-499d-90d2-86e3d559cf80}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Spec_Attaque",
+                "Infanterie_Standard",
+            ]
+        ),
+    ]
+)
+//-------------------------------------------------------------------------
+export Pool_Main_Attack is TPoolModel
+(
+    Budget = ~/Budget_Main_Attack
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{80ad834f-d931-11e8-a5fe-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/MostExpensive
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+                "Vehicule_Appui",
+            ]
+            ForbiddenTags = [
+                "Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{f72874f1-5234-4bd0-ae15-abded838b646}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "ChasseurDeChar_Standard",
+                "ChasseurDeChar",
+                "Infanterie_AT",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80ad8350-d931-11e8-a5e4-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/MostExpensive
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+                "Vehicule_Appui",
+            ]
+            ForbiddenTags = [
+                "Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80ad8352-d931-11e8-a5e4-2c56dc4c150e}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/MostExpensive
+            TagsPriority = [
+                "Infanterie_IFV",
+                "Vehicule_Transport_Arme",
+                "Infanterie_Spec_Attaque",
+                "Infanterie_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80ad834d-d931-11e8-809f-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+            ]
+            ForbiddenTags = [
+                "Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80ad834e-d931-11e8-8949-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Reco",
+                "Vehicule_Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80ad8351-d931-11e8-988c-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_IFV",
+                "Infanterie_Standard",
+                "Infanterie_Spec_Attaque",
+                "Infanterie_noAT",
+            ]
+        ),
+    ]
+    + ~/Main_Attack_Fallback_Attack
+)
+
+//-------------------------------------------------------------------------
+export Pool_Main_Attack_BKT is TPoolModel
+(
+    Budget = ~/Budget_Main_Attack
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{eafcb26b-1def-4fb8-b869-227bbf0a53ef}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/MostExpensive
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+                "Vehicule_Appui",
+            ]
+            ForbiddenTags = [
+                "Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{b580b9d8-fa93-4700-8a41-ddc1c081ad10}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "ChasseurDeChar_Standard",
+                "ChasseurDeChar",
+                "Infanterie_AT",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{13323a1b-ccdb-403b-884a-cfa567435da2}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/MostExpensive
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+                "Vehicule_Appui",
+            ]
+            ForbiddenTags = [
+                "Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{da7964d1-aa49-4356-87da-2985a137d33c}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "ChasseurDeChar_Standard",
+                "ChasseurDeChar",
+                "Infanterie_AT",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{8f7c6736-86ba-4912-9713-2633fea9d2d8}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+                "Vehicule_Appui",
+            ]
+            ForbiddenTags = [
+                "Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{f2d7f4c4-bfb5-472f-b6ce-db995370ef4f}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+                "Vehicule_Appui",
+            ]
+            ForbiddenTags = [
+                "Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{36d791a8-fbf9-4b2c-bd09-8f2b5778a177}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+                "Vehicule_Appui",
+            ]
+            ForbiddenTags = [
+                "Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{ccefcc9e-7491-4771-8a2d-a9a68778a82a}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+                "Vehicule_Appui",
+            ]
+            ForbiddenTags = [
+                "Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{ff79a930-c7f8-442d-a26f-11e0cbb2289d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{509a672c-d243-450f-9b2d-23b05cbb21f1}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_AT",
+                "ChasseurDeChar_Standard",
+                "ChasseurDeChar",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{7c929528-49bb-4666-a9f0-42eedfb12676}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Helo_AT",
+                "Helo_Gunship",
+                "Char_Standard",
+                "Char",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{b5089c88-ed3e-4795-bc4a-55e2f994ec90}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_IFV",
+                "Infanterie_Standard",
+                "Infanterie_Spec_Attaque",
+                "Infanterie_noAT",
+            ]
+        ),
+    ]
+    + ~/Main_Attack_Fallback_Attack
+)
+
+//-------------------------------------------------------------------------
+// NEW: Pool_Combined_Attack
+// A balanced combined-arms pool for the AttackCombined corridor tag.
+// Composition: tank, AT infantry, IFV, standard infantry, reco.
+// This pool is selected when a corridor carries the "AttackCombined" tag,
+// giving the AI a specifically balanced mixed-force attack option.
+//-------------------------------------------------------------------------
+export Pool_Combined_Attack is TPoolModel
+(
+    Budget = ~/Budget_Combined_Attack
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{ca01834f-d931-11e8-a5fe-2c56dc4ca001}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/MostExpensive
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+            ]
+            ForbiddenTags = [
+                "Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{ca01834f-d931-11e8-a5fe-2c56dc4ca002}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_IFV",
+                "Vehicule_Transport_Arme",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{ca01834f-d931-11e8-a5fe-2c56dc4ca003}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_AT",
+                "ChasseurDeChar_Standard",
+                "ChasseurDeChar",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{ca01834f-d931-11e8-a5fe-2c56dc4ca004}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 2
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Standard",
+                "Infanterie",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{ca01834f-d931-11e8-a5fe-2c56dc4ca006}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/MostExpensive
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+            ]
+            ForbiddenTags = [
+                "Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{ca01834f-d931-11e8-a5fe-2c56dc4ca005}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Infanterie_Reco",
+                "Vehicule_Reco",
+                "Char_Reco",
+            ]
+        ),
+    ]
+    + ~/Infantry_Fallback_Attack
+)
+
+//-------------------------------------------------------------------------
+export Pool_Main_Attack_Diversify_BKT is TPoolModel
+(
+    Budget = ~/Budget_Main_Attack
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{c8d7a847-2c7d-4c87-98d7-0d17f5fe92ac}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/MostExpensive
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+                "Vehicule_Appui",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d83ea866-e596-41d1-bbe3-51faedfdfd30}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_IFV",
+                "Infanterie_Standard",
+                "Infanterie_Spec_Attaque",
+                "Infanterie_noAT",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{06d99d8b-4e27-4455-94d9-54f7efd647ae}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "ChasseurDeChar_Standard",
+                "ChasseurDeChar",
+                "Infanterie_AT",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{9e477835-c5c4-4394-aead-c8bde67ca59c}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_IFV",
+                "Infanterie_Standard",
+                "Infanterie_Spec_Attaque",
+                "Infanterie_noAT",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{ece44530-1aaa-4471-bf22-2e84854f47b7}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+                "Vehicule_Appui",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{13e0535a-ea03-4b47-94ff-bb7e93a197dc}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{7f98385b-fc89-4bb4-8e75-961a1fb394e5}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_IFV",
+                "Infanterie_Standard",
+                "Infanterie_Spec_Attaque",
+                "Infanterie_noAT",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{0b4fcf6c-7548-402b-a797-35761b7835cb}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+                "Vehicule_Appui",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{922344cd-b2eb-46eb-bd87-580ad33fef34}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_AT",
+                "ChasseurDeChar_Standard",
+                "ChasseurDeChar",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{f54e6e0c-16b9-45ca-bc40-11ee9570d665}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Helo_AT",
+                "Helo_Gunship",
+                "Char_Standard",
+                "Char",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{a9792eee-325a-449d-857b-be5a47fffc52}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+                "Vehicule_Appui",
+            ]
+        ),
+    ]
+    + ~/Main_Attack_Fallback_Attack
+)
+
+//-------------------------------------------------------------------------
+export Pool_Default_Attack_1 is TPoolModel
+(
+    Budget = ~/Budget_Default_Attack
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{80ad8352-d931-11e8-9bfa-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Vehicule_Appui"
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80ad8353-d931-11e8-a966-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+                "Vehicule_Appui",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80adaa4f-d931-11e8-b416-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Reco",
+                "Char_Reco",
+                "Vehicule_Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80adaa50-d931-11e8-a01b-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Vehicule_Appui",
+                "Infanterie_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80adaa51-d931-11e8-93f1-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+                "Vehicule_Appui",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80adaa52-d931-11e8-b667-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Vehicule_Appui",
+            ]
+        ),
+    ]
+    + ~/Infantry_Fallback_Attack
+)
+//-------------------------------------------------------------------------
+export Pool_Default_Attack_2 is TPoolModel
+(
+    Budget = ~/Budget_Default_Attack
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{80adaa53-d931-11e8-82b7-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80adaa54-d931-11e8-afc7-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Standard",
+                "Vehicule_Appui",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80adaa55-d931-11e8-9b7d-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Reco",
+                "Char_Reco",
+                "Vehicule_Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80adaa57-d931-11e8-9960-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Vehicule_Appui",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80adaa58-d931-11e8-a47f-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+            ]
+        ),
+    ]
+    + ~/Infantry_Fallback_Attack
+)
+//-------------------------------------------------------------------------
+export Pool_Default_Attack_3 is TPoolModel
+(
+    Budget = ~/Budget_Default_Attack
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{80adaa59-d931-11e8-b397-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Infanterie_Standard",
+                "Vehicule_Appui",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80adaa5b-d931-11e8-a934-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80adaa5c-d931-11e8-a5d0-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{80adaa5d-d931-11e8-b280-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+            ]
+        ),
+    ]
+    + ~/Infantry_Fallback_Attack
+)
+//-------------------------------------------------------------------------
+export Pool_Tank_Attack_1 is TPoolModel
+(
+    Budget = ~/Budget_Tank_Attack
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{d998f391-e1b5-11e8-9b3e-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d998f392-e1b5-11e8-b7c8-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Infanterie_Reco",
+                "Char_Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d998f393-e1b5-11e8-aad3-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Infanterie_Reco",
+                "Vehicule_Reco",
+                "Infanterie_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d998f394-e1b5-11e8-9ab0-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d998f395-e1b5-11e8-8ec4-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d998f396-e1b5-11e8-b0b6-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+            ]
+        ),
+    ]
+)
+//-------------------------------------------------------------------------
+export Pool_Tank_Attack_2 is TPoolModel
+(
+    Budget = ~/Budget_Tank_Attack
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{d998f397-e1b5-11e8-aab8-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d9991aa1-e1b5-11e8-8256-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Reco",
+                "Char_Reco",
+                "Vehicule_Reco",
+                "Infanterie_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d9991aa2-e1b5-11e8-b46e-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Char_Standard",
+                "Vehicule_Appui",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d9991aa3-e1b5-11e8-848f-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d9991aa4-e1b5-11e8-93c4-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d9991aa5-e1b5-11e8-8a94-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+            ]
+        ),
+    ]
+)
+//-------------------------------------------------------------------------
+export Pool_Tank_Attack_3 is TPoolModel
+(
+    Budget = ~/Budget_Tank_Attack
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{d9991aa6-e1b5-11e8-ab2c-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d9991aa7-e1b5-11e8-85c9-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Infanterie_Reco",
+                "Char_Reco",
+                "Vehicule_Appui",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d9991aa8-e1b5-11e8-a391-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d9991aa9-e1b5-11e8-95e6-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Infanterie_Reco",
+                "Vehicule_Reco",
+                "Infanterie_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d9991aaa-e1b5-11e8-a57e-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d9991aab-e1b5-11e8-9a7a-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+            ]
+        ),
+    ]
+)
+//-------------------------------------------------------------------------
+export Pool_Infantry_Attack_1 is TPoolModel
+(
+    Budget = ~/Budget_Infantry_Attack
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{d9991aac-e1b5-11e8-a105-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Standard",
+                "Infanterie_Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d9991aad-e1b5-11e8-8999-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Spec_Attaque",
+                "Infanterie_Standard",
+                "Infanterie_Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d9991aae-e1b5-11e8-bdce-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Infanterie_Reco",
+                "Vehicule_Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d9991aaf-e1b5-11e8-b5b9-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Vehicule_Appui",
+                "Char_Standard",
+                "ChasseurDeChar_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d9991ab0-e1b5-11e8-9d6c-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Spec_Attaque",
+                "Infanterie_Standard",
+                "Infanterie_Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d9991ab1-e1b5-11e8-a5f3-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Spec_Attaque",
+                "Infanterie_Standard",
+                "Infanterie_Reco",
+            ]
+        ),
+    ]
+    + ~/Vehicule_Fallback_Attack
+)
+//-------------------------------------------------------------------------
+export Pool_Infantry_Attack_2 is TPoolModel
+(
+    Budget = ~/Budget_Infantry_Attack
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{d9991ab2-e1b5-11e8-9556-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Infanterie_Reco",
+                "Vehicule_Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d9991ab3-e1b5-11e8-8f16-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Infanterie_Spec_Attaque",
+                "Infanterie_Standard",
+                "Infanterie_Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d9991ab4-e1b5-11e8-ba0e-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Infanterie_Standard",
+                "Infanterie_Spec_Attaque",
+                "Infanterie_Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d9991ab5-e1b5-11e8-9b81-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Standard",
+                "Infanterie_Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d9991ab6-e1b5-11e8-9f3d-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Vehicule_Appui",
+                "Char_Standard",
+                "ChasseurDeChar_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d99941b0-e1b5-11e8-a6e1-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Infanterie_Spec_Attaque",
+                "Infanterie_Standard",
+                "Infanterie_Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d99941b1-e1b5-11e8-a41e-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Spec_Attaque",
+                "Infanterie_Standard",
+                "Infanterie_Reco",
+            ]
+        ),
+    ]
+    + ~/Vehicule_Fallback_Attack
+)
+//-------------------------------------------------------------------------
+export Pool_Infantry_Attack_3 is TPoolModel
+(
+    Budget = ~/Budget_Infantry_Attack
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{d99941b2-e1b5-11e8-92c0-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Standard",
+                "Infanterie_Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d99941b3-e1b5-11e8-97c2-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Spec_Attaque",
+                "Infanterie_Standard",
+                "Infanterie_Reco",
+            ]
+        ),
+
+        TPoolElement(
+            DescriptorId = GUID:{d99941b6-e1b5-11e8-afb6-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Infanterie_Reco",
+                "Vehicule_Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d99941b4-e1b5-11e8-a3b4-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Vehicule_Appui",
+                "Char_Standard",
+                "ChasseurDeChar_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d99941b5-e1b5-11e8-b083-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Spec_Attaque",
+                "Infanterie_Standard",
+                "Infanterie_Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d99941b7-e1b5-11e8-9c55-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Spec_Attaque",
+                "Infanterie_Standard",
+                "Infanterie_Reco",
+            ]
+        ),
+    ]
+    + ~/Vehicule_Fallback_Attack
+)
+//-------------------------------------------------------------------------
+export Pool_Combined_Attack_1 is TPoolModel
+(
+    Budget = ~/Budget_Combined_Attack
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{d99941b8-e1b5-11e8-b9bc-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d99941b9-e1b5-11e8-a485-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Vehicule_Appui",
+                "Char",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d99941ba-e1b5-11e8-a5a6-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Spec_Attaque",
+                "Infanterie_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d99941bb-e1b5-11e8-b737-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Infanterie_Reco",
+                "Vehicule_Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d99941bc-e1b5-11e8-8b22-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Vehicule_Appui",
+                "ChasseurDeChar_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d99941bd-e1b5-11e8-891d-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Spec_Attaque",
+                "Infanterie_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d99941be-e1b5-11e8-9c40-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Spec_Attaque",
+                "Infanterie_Standard",
+            ]
+        ),
+    ]
+    + ~/Vehicule_Fallback_Attack
+)
+//-------------------------------------------------------------------------
+export Pool_Combined_Attack_2 is TPoolModel
+(
+    Budget = ~/Budget_Combined_Attack
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{d99941bf-e1b5-11e8-aaec-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Char_Standard",
+                "Vehicule_Appui",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d99941c0-e1b5-11e8-82fc-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Spec_Attaque",
+                "Infanterie_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d99941c1-e1b5-11e8-9990-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Spec_Attaque",
+                "Infanterie_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d99941c2-e1b5-11e8-af52-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Reco",
+                "Vehicule_Reco",
+                "Char_Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d99941c3-e1b5-11e8-b7e8-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Spec_Attaque",
+                "Infanterie_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d99941c4-e1b5-11e8-a6aa-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+                "Vehicule_Appui",
+            ]
+        ),
+    ]
+    + ~/Vehicule_Fallback_Attack
+)
+//-------------------------------------------------------------------------
+export Pool_Combined_Attack_3 is TPoolModel
+(
+    Budget = ~/Budget_Combined_Attack
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{d99941c5-e1b5-11e8-b018-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d99941c6-e1b5-11e8-8bb1-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Vehicule_Appui",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d99941c7-e1b5-11e8-903f-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Reco",
+                "Char_Reco",
+                "Vehicule_Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d99941c8-e1b5-11e8-bb0f-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Spec_Attaque",
+                "Infanterie_Standard",
+            ]
+        ),
+
+        TPoolElement(
+            DescriptorId = GUID:{d99968c0-e1b5-11e8-93f8-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Char_Standard",
+                "Vehicule_Appui",
+                "Char",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d99968c1-e1b5-11e8-8f55-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Spec_Attaque",
+                "Infanterie_Standard",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d99968c2-e1b5-11e8-a465-2c56dc4c150d}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Spec_Attaque",
+                "Infanterie_Standard",
+            ]
+        ),
+    ]
+    + ~/Vehicule_Fallback_Attack
+)
+
+
+//-------------------------------------------------------------------------
+export Pool_Attack_Helo is TPoolModel
+(
+    Budget = ~/Budget_Attack_Helo
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{28210a0b-5cfa-4d5e-a95e-8c92ceb462ab}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Helo_Gunship",
+                "Helo_AT",
+                "Helo_Transport_Arme",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{1a1142b1-2873-4a2b-9929-74c65b749d89}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Helo_Gunship",
+                "Helo_AT",
+                "Helo_Transport_Arme",
+            ]
+        ),
+    ]
+)

@@ -1,0 +1,16 @@
+// Temps de vie total = CadaverPeriodeEnFeu + CadaverDurationApresFeu
+export CadaverPeriodeEnFeu_Minimum is 1
+export CadaverPeriodeEnFeu_Maximum is 300
+export CadaverDurationApresFeu is 3600
+
+// Temps de vie total = CadaverPeriodEnFeu + CadaverDurationApresFeu
+export CadaverPeriodeEnFeu_Minimum_Batiment is 1
+export CadaverPeriodeEnFeu_Maximum_Batiment is 300
+
+export CadaverDurationApresFeu_Batiment is 3600
+
+// Dans le cas de l'infanterie on a pas de Cadaver en feu donc :
+export CadaverDuration_Infanterie is 3600
+
+//new
+export CadaverDuration_Helico is 600

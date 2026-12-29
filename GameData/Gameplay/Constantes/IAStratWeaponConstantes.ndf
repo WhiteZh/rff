@@ -1,0 +1,24 @@
+
+// CONSTANTES POUR LE GAME DESIGN
+
+export IAStratWeaponConstantes is TIAStratWeaponConstantesDescriptor
+(
+
+    // GunThreatInfMap
+    SafeDamageType = [ DamageFamily_smoke, DamageFamily_ap, DamageFamily_ap_missile, DamageFamily_ap_missile_sead, DamageFamily_artillerie, DamageFamily_assaut, DamageFamily_balleaa, DamageFamily_balledca, DamageFamily_bombe, DamageFamily_cac, DamageFamily_clu_sol_ap, DamageFamily_cluster, DamageFamily_cluster_ap, DamageFamily_flamme, DamageFamily_frag, DamageFamily_grenades, DamageFamily_grenades_flashbang, DamageFamily_he, DamageFamily_he_dca, DamageFamily_he_gatling_gunship, DamageFamily_he_autocanon, DamageFamily_he_autocanon_gunship, DamageFamily_he_cluster, DamageFamily_howz, DamageFamily_howz_gunship, DamageFamily_howz_bombe, DamageFamily_mmgballe, DamageFamily_missile_he, DamageFamily_pmballe, DamageFamily_roquette, DamageFamily_superhe, DamageFamily_superhe_sol, DamageFamily_thermobarique, DamageFamily_roquette_ap, DamageFamily_ffhe,] //DamageFamily_balle, DamageFamily_fmballe, DamageFamily_balle_mg,
+
+    DamageWithMenaceForDangerounessArmor = []
+    AlwaysThreateningDamageFamily = [ DamageFamily_suppress, DamageFamily_suppressap, DamageFamily_suppressdca, DamageFamily_suppressfmballe, DamageFamily_suppressflamme, DamageFamily_suppressfrag, DamageFamily_suppressgrenades, DamageFamily_suppresshe, DamageFamily_suppresshowz, DamageFamily_suppresshowz_bombe, DamageFamily_suppresssuperhe, DamageFamily_suppressthermobarique, DamageFamily_suppressmissile_he, ] //DamageFamily_suppress, DamageFamily_suppressap, DamageFamily_suppressdca, DamageFamily_suppressfmballe, DamageFamily_suppressflamme, DamageFamily_suppressfrag, DamageFamily_suppressgrenades, DamageFamily_suppresshe, DamageFamily_suppresshowz, DamageFamily_suppresshowz_bombe, DamageFamily_suppresssuperhe, DamageFamily_suppressthermobarique, DamageFamily_suppressmissile_he,
+    MacroActionArtilleryDamageTypeThreat = [DamageFamily_he, DamageFamily_howz, DamageFamily_superhe, DamageFamily_thermobarique]
+    AttackDamageTypeThreat = []
+    DamageTypeForPrincipalAmmo = [DamageFamily_he, DamageFamily_ap, DamageFamily_roquette_ap, DamageFamily_roquette, DamageFamily_ap_missile]
+)
+
+    // GunThreatInfMap
+    //SafeDamageType = [DamageFamily_suppress, DamageFamily_suppressap, DamageFamily_smoke]
+
+    //DamageWithMenaceForDangerounessArmor = [DamageFamily_howz_bombe, DamageFamily_clu_sol_ap, DamageFamily_ap_missile, DamageFamily_ap_missile_sead]
+    //AlwaysThreateningDamageFamily = [  ]
+    //MacroActionArtilleryDamageTypeThreat = [DamageFamily_he, DamageFamily_howz, DamageFamily_superhe, DamageFamily_thermobarique]
+    //AttackDamageTypeThreat = [DamageFamily_flamme, DamageFamily_howz, DamageFamily_thermobarique, DamageFamily_howz_bombe, DamageFamily_he, DamageFamily_missile_he, DamageFamily_superhe, DamageFamily_balleaa, DamageFamily_balledca, DamageFamily_fmballe, DamageFamily_pmballe]
+    //DamageTypeForPrincipalAmmo = [DamageFamily_he, DamageFamily_ap]

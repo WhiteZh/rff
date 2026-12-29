@@ -1,0 +1,19 @@
+export StandardWargameVisibilityRollRule is TVisibilityRollRuleDescriptor
+(
+    ShortDistancePercent               = 0.01
+    MediumDistancePercent              = 0.10
+
+    ShortDistanceModifier              = 0.001   //- de ShortDistancePercent de DetectionBase + BaseDissimulation //Changer cette valeur n'a pas trop de sens puisqu'une unite passera forcement en identifie si elle passe en dessous de PourcentageCourteDistance de DetectionBase + BaseDissimulation (il n'y aura pas de lancer de des !)
+    MediumDistanceModifier             = 0.0001   //de ShortDistancePercent a MediumDistancePercent de DetectionBase + BaseDissimulation
+    LongDistanceModifier               = 0.00001   //de MediumDistancePercent a 100% de DetectionBase + BaseDissimulation
+
+    Time1ForAlreadyIdentifyModifier    = 1.0
+    Time2ForAlreadyIdentifyModifier    = 2.0
+    Time3ForAlreadyIdentifyModifier    = 3.0
+
+    IdentifyAgainLessThanTime1Modifier = 0.3   //Identification moins de Time1ForAlreadyIdentifyModifier secondes apres disparition
+    IdentifyAgainLessThanTime2Modifier = 0.2   //Identification moins de Time2ForAlreadyIdentifyModifier secondes apres disparition
+    IdentifyAgainLessThanTime3Modifier = 0.1   //Identification moins de Time3ForAlreadyIdentifyModifier secondes apres disparition
+
+    MovingTargetModifier               = 1.0
+)

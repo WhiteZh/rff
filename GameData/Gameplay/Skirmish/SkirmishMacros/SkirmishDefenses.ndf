@@ -1,0 +1,1365 @@
+//-------------------------------------------------------------------------
+//------------------------- MISSIONS DE DEFENSE ---------------------------
+//-------------------------------------------------------------------------
+// Parametres TMacroActionDescriptor_Common
+//-------------------------------------------------------------------------
+// GenerationType :
+// NumberLaunchBasedOnGenerationType :
+// ParametresDeMission : Transport, Airstrike, Support, ArtilleryStrike
+// PoolModelList : liste des unites demandees
+// DisableReinforcement : si on recoit des renforts en cours d'attaque ou pas
+// IgnoreSafePath : Le pathfind de la mission cherche ou non à esquiver la menace
+// TuerLaMissionEnFinDeVieAuLieuDeLaRelancer : (bool)
+// MissionOmnisciente : Pas utilise dans Normandie (systeme de connaissance de zone)
+//-------------------------------------------------------------------------
+// Parametres TMacroActionDescriptor_CorridorDefense_Specific
+//-------------------------------------------------------------------------
+// ForcedCorridor : (format special ex:[1]) permet de forcer l'attaque sur un couloir.
+//
+
+
+//-------------------------------------------------------------------------
+// Budgets
+//-------------------------------------------------------------------------
+Budget_Defense_Objective_BKT is MAP [($/GFX/Resources/Resource_CommandPoints, 100) , ($/GFX/Resources/Resource_Tickets, 20)]
+
+//-------------------------------------------------------------------------
+// MAINTAINS
+//-------------------------------------------------------------------------
+export Maintain_CorridorDefenses is TMacroActionDescriptor_CorridorDefense_Specific
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_Maintain),
+    ]
+)
+//-------------------------------------------------------------------------
+private template Template_Defense_Corridor
+[
+    NumberLaunchBasedOnGenerationType:int = 1,
+    MinimumResourceForLaunch = MAP[],
+    PoolModelList = [~/Pool_AT_Defense, ~/Pool_HMG_Defense],
+    UseTaggedPool:bool = true
+]
+is TMacroActionDescriptor_CorridorDefense_Specific
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = <NumberLaunchBasedOnGenerationType>),
+        TAirStrikeSettingHolder(Setting = ~/BasicAirstrikeSupport),
+        TArtilleryAmountSettingHolder(ArtilleryAmount = 1),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible]
+        PoolModelList = <PoolModelList>
+        TaggedPoolModelList = (
+        <UseTaggedPool> == false ? [] :
+        [
+            (["DefenseInfantry"], [~/Pool_HMG_Defense]),
+            (["DefenseTank"], [~/Pool_AT_Defense]),
+        ])
+        DisableReinforcement = false),
+        TMacroActionLifetimeSettingHolder(MinimumResourceForLaunch = <MinimumResourceForLaunch>),
+    ]
+)
+//-------------------------------------------------------------------------
+// Defenses couloir classiques
+//-------------------------------------------------------------------------
+export Defense_Corridor_Adaptive is Template_Defense_Corridor
+(
+)
+//-------------------------------------------------------------------------
+export Defense_Corridor_AA is Template_Defense_Corridor
+(
+    PoolModelList = [ ~/Pool_AA_Defense ]
+    UseTaggedPool = true
+)
+export Defense_Static_Adaptive is Template_Defense_Corridor
+(
+    PoolModelList = [ ~/Pool_EW_Defense_Static ]
+    UseTaggedPool = true
+)
+//-------------------------------------------------------------------------
+export Defense_Static_AA is Template_Defense_Corridor
+(
+    PoolModelList = [ ~/Pool_AA_Defense_Static ]
+    UseTaggedPool = true
+)
+//-------------------------------------------------------------------------
+export Defense_Dynamic_AA is Template_Defense_Corridor
+(
+    PoolModelList = [ ~/Pool_AA_Defense ]
+    UseTaggedPool = true
+)
+//-------------------------------------------------------------------------
+export Defense_Manpad_AA is Template_Defense_Corridor
+(
+    PoolModelList = [ ~/Pool_AA_Manpad_Defense ]
+    UseTaggedPool = true
+)
+//-------------------------------------------------------------------------
+export Defense_Dynamic_Adaptive is Template_Defense_Corridor
+(
+)
+//-------------------------------------------------------------------------
+export Defense_Helo is Template_Defense_Corridor
+(
+    PoolModelList = [ ~/Pool_Defense_Helo ]
+    UseTaggedPool = true
+)
+//-------------------------------------------------------------------------
+// Defenses couloir autogen
+//-------------------------------------------------------------------------
+export Defense_Corridor_AA_Autogen is Template_Defense_Corridor
+(
+    PoolModelList = [ ~/Pool_AA_Defense ]
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_Stage_1
+    UseTaggedPool = true
+)
+//-------------------------------------------------------------------------
+export Defense_Corridor_Adaptive_Autogen is Template_Defense_Corridor
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_Stage_1
+)
+export Defense_Static_Adaptive_Autogen is Template_Defense_Corridor
+(
+    PoolModelList = [ ~/Pool_EW_Defense_Static ]
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_Stage_1
+    UseTaggedPool = true
+)
+//-------------------------------------------------------------------------
+export Defense_Static_AA_Autogen is Template_Defense_Corridor
+(
+    PoolModelList = [ ~/Pool_AA_Defense_Static ]
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_Stage_1
+    UseTaggedPool = true
+)
+//-------------------------------------------------------------------------
+export Defense_Dynamic_AA_Autogen is Template_Defense_Corridor
+(
+    PoolModelList = [ ~/Pool_AA_Defense ]
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_Stage_1
+    UseTaggedPool = true
+)
+export Defense_Manpad_AA_Autogen is Template_Defense_Corridor
+(
+    PoolModelList = [ ~/Pool_AA_Manpad_Defense ]
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_Stage_1
+    UseTaggedPool = true
+)
+//-------------------------------------------------------------------------
+export Defense_Dynamic_Adaptive_Autogen is Template_Defense_Corridor
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_Stage_1
+)
+export Defense_Helo_Autogen is Template_Defense_Corridor
+(
+    PoolModelList = [ ~/Pool_Defense_Helo ]
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_Stage_1
+    UseTaggedPool = true
+)
+//-------------------------------------------------------------------------
+export Defense_Filler is TMacroActionDescriptor_CorridorDefense_Specific
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+        TAirStrikeSettingHolder(DifficultyList = [EIADifficulty/TresFacile]  Setting = ~/BasicAirstrikeSupport),
+        TAirStrikeSettingHolder(Setting = ~/BasicAirstrikeSupport),
+        TArtilleryAmountSettingHolder(ArtilleryAmount = 1),
+        TMacroActionProductionSettingHolder(PoolModelList = [ ~/Pool_Defense_Filler]),
+    ]
+)
+//-------------------------------------------------------------------------
+// Pool Models
+//-------------------------------------------------------------------------
+ProductionFallback is [
+				"AA_radar",
+				"Canon_AA_Standard",
+				"Canon_AA_DCA_Heavy",
+				"Canon_AA_DCA",
+				"Infanterie_AA",
+] // Ce fallback permet d'assurer la production d'au moins une unite pour les corridors taggués. Sinon ça bloque le couloir
+//-------------------------------------------------------------------------
+export Pool_Defense_Filler is TPoolModel
+(
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{f1e0a59e-f2b6-11e6-8c2e-4ccc6a0550f6}
+            Required = false
+            Nb = 1
+            IndexPriorityOverPrice = false
+			PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+				"Infanterie_Spec_Defense",
+				"Canon_AA_DCA_Heavy",
+				"Canon_AA_DCA",
+                "Vehicule_Transport_Arme",
+				"ChasseurDeChar",
+                "Char_Standard",
+            ]
+        ),
+    ]
+)
+//-------------------------------------------------------------------------
+GroundDefenseProductionFallback is [
+    "Vehicule_Appui",
+    "Infanterie_Standard",
+    "Vehicule_Transport_Arme",
+    "Char"
+]
+
+export Pool_HMG_Defense is TPoolModel
+(
+    // Pas de budget, il faut quelqu'un
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{e902abc0-d39e-11e8-8ff8-88d7f642f58e}
+            Required = true
+            Nb = 1
+            IndexPriorityOverPrice = true
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Infanterie_Spec_Defense",
+                "Infanterie_Standard",
+                "Vehicule_Appui",
+            ]
+            +~/GroundDefenseProductionFallback
+            ForbiddenTags = [
+                "Canon_AA",
+                "Infanterie_AA",
+                "AA_Defence",
+                "AA_Mobile",
+                "AA_Long",
+            ] + ~/RebsLongRangeAATags
+        ),
+    ]
+)
+//-------------------------------------------------------------------------
+export Pool_AT_Defense is TPoolModel
+(
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{d99aef61-e1b5-11e8-b6c1-2c56dc4c150d}
+            Required = true
+            Nb = 1
+            IndexPriorityOverPrice = true
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Infanterie_AT",
+                "Canon_AT_Lourd",
+                "ChasseurDeChar_Lourd",
+                "Canon_AT_Standard",
+                "ChasseurDeChar_Standard",
+            ]
+            +~/GroundDefenseProductionFallback
+            ForbiddenTags = [
+                "Canon_AA",
+                "Infanterie_AA",
+                "AA_Defence",
+                "AA_Mobile",
+                "AA_Long",
+            ] + ~/RebsLongRangeAATags
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{d99aef62-e1b5-11e8-9f25-2c56dc4c150d}
+            Required = false
+            Nb = 1
+            IndexPriorityOverPrice = true
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Infanterie_Spec_Defense",
+            ]
+            +~/GroundDefenseProductionFallback
+            ForbiddenTags = [
+                "Canon_AA",
+                "Infanterie_AA",
+                "AA_Defence",
+                "AA_Mobile",
+                "AA_Long",
+            ] + ~/RebsLongRangeAATags
+        ),
+    ]
+)
+//-------------------------------------------------------------------------
+export Pool_AA_Defense_Static is TPoolModel
+(
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{92c0825b-8802-4d43-b641-3e99146bf5gd}
+            Required = true
+            Nb = 1
+            IndexPriorityOverPrice = true
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+				"AA_radar_long",
+				"AA_radar",
+            ]
+            +~/ProductionFallback
+        ),
+    ]
+)
+
+//-------------------------------------------------------------------------
+export Pool_EW_Defense_Static is TPoolModel
+(
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{92c0825b-8802-4d43-b641-3e99146bf5ew}
+            Required = true
+            Nb = 1
+            IndexPriorityOverPrice = false
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+				"Jammer",
+				"Air_Radar",
+				"COC",
+				"Sigint",
+            ]
+            +~/ProductionFallback
+            ForbiddenTags = ~/RebsLongRangeAATags
+        ),
+    ]
+)
+
+//-------------------------------------------------------------------------
+export Pool_AA_Defense is TPoolModel
+(
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{e902abc2-d39e-11e8-800a-88d7f642f58e}
+            Required = true
+            Nb = 1
+            IndexPriorityOverPrice = true
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+				"Canon_AA_Standard",
+				"Canon_AA_DCA_Heavy",
+				"Canon_AA_DCA",
+            ]
+            ForbiddenTags = ~/RebsLongRangeAATags
+        ),
+    ]
+)
+export Pool_AA_Manpad_Defense is TPoolModel
+(
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{1932a4c2-d39e-11e4-800a-8827f646f588}
+            Required = true
+            Nb = 1
+            IndexPriorityOverPrice = true
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+				"Infanterie_AA",
+            ]
+        ),
+    ]
+)
+//-------------------------------------------------------------------------
+private template Template_Capture_Command_Zone
+[
+    GenerationType = TGenerationType_FixedSize,
+    NumberLaunchBasedOnGenerationType:int = 0,
+    AlsoConsiderTheseDescriptorsForMaintain = [],
+    RoundFloor:bool = false,
+    PoolModelList = [~/Pool_Commandant],
+    ConsiderOnlyAssignedCorridors:bool = false,
+    ForceInAssignedCorridor:bool = false,
+]
+is TMacroActionDescriptor_CaptureCommandZone_Specific
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(GenerationType = <GenerationType> NumberLaunchBasedOnGenerationType = <NumberLaunchBasedOnGenerationType> ConsiderOnlyAssignedCorridors = <ConsiderOnlyAssignedCorridors> AlsoConsiderTheseDescriptorsForMaintain = <AlsoConsiderTheseDescriptorsForMaintain> RoundFloor = <RoundFloor>),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible] PoolModelList = <PoolModelList>),
+        TForcedPlacementSettingHolder(OrderedPrioritaryZoneWeightList = [~/CommandZoneCustomWeighForIAStrat] ForceInAssignedCorridor = <ForceInAssignedCorridor>),
+        TDefenseBehaviorSettingHolder(
+            DisableAttackDuringZoneDefense = false
+            DefensePointScoringFeature =
+                TDefensePointScoringFeature(DefensePointScoringValue =  MAP
+                [
+                    (EDefensePointScoringFeature/AltitudeCoeff, 0.0),                       // Bonus dépendant de l'altitude min et max sur la carte et appliqué sur toute la carte
+
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),                       // | Entre 0 et DistanceMargin => Bonus de DistanceBonus
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 1000),                   // | Entre DistanceMargin et DistanceDecayLength => Diminution progressive du bonus jusqu'à 0
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 1800),             // | Après DistanceDecayLength => Malus progressif
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, -1.0),
+
+                    (EDefensePointScoringFeature/DistrictCoeff, 3.0),                       // | Bonus appliqués en fonction de la présence d'un quartier ou d'un terrain
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.0),                     // | Seul le bonus le plus prioritaire est appliqué si plusieurs bonus sont applicables
+                    (EDefensePointScoringFeature/ForetLightCoeff, 3.0),                     // | Ordre de priorité : District > Foret Dense > Foret Legere
+
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 15.0),                     // Bonus si la case contient un objectif
+                    (EDefensePointScoringFeature/MalusDefaultDefensePoint, 10.0),           // Malus si la case a été prise à défaut d'autres possibilités
+                ]
+            DefensePointPositioning = EDefensePointPositioningType/Defensive)
+            ForbidDefenseOnZoneBorder = true
+        ),
+        TDisableUnitToReleaseSettingHolder(),
+    ]
+)
+//-------------------------------------------------------------------------
+export CaptureOneObjectifForAlliance is Template_Capture_Command_Zone
+(
+    GenerationType = TGenerationType_FixedSize
+    NumberLaunchBasedOnGenerationType = 1
+)
+//-------------------------------------------------------------------------
+export CaptureOneObjectif is Template_Capture_Command_Zone
+(
+    GenerationType = TGenerationType_FixedSize
+    NumberLaunchBasedOnGenerationType = 1
+)
+//-------------------------------------------------------------------------
+export CaptureAllZoneObjectif is Template_Capture_Command_Zone
+(
+    GenerationType = TGenerationType_BasedOnNumberOfObjectives
+    NumberLaunchBasedOnGenerationType = 1
+    AlsoConsiderTheseDescriptorsForMaintain = [CaptureOneObjectif, CaptureHalfZoneObjectif_Floor, CaptureHalfZoneObjectif_Ceil, VHard_CaptureHalfObjectives_Opening]
+)
+//-------------------------------------------------------------------------
+export CaptureHalfZoneObjectif_Floor is Template_Capture_Command_Zone
+(
+    GenerationType = TGenerationType_BasedOnNumberOfObjectives
+    NumberLaunchBasedOnGenerationType = 2
+    RoundFloor = true
+    AlsoConsiderTheseDescriptorsForMaintain = [CaptureOneObjectif, CaptureHalfZoneObjectif_Ceil, VHard_CaptureHalfObjectives_Opening, CaptureAllZoneObjectif]
+)
+//-------------------------------------------------------------------------
+export CaptureHalfZoneObjectif_Ceil is Template_Capture_Command_Zone
+(
+    GenerationType = TGenerationType_BasedOnNumberOfObjectives
+    NumberLaunchBasedOnGenerationType = 2
+    AlsoConsiderTheseDescriptorsForMaintain = [CaptureOneObjectif, CaptureHalfZoneObjectif_Floor, VHard_CaptureHalfObjectives_Opening, CaptureAllZoneObjectif]
+)
+//-------------------------------------------------------------------------
+// Very Hard opening capture is deliberately separate from the generic
+// commander template. Generate one mission per two assigned corridors, rounded
+// up, without narrowing target selection to assigned corridors.
+export VHard_CaptureHalfObjectives_Opening is TMacroActionDescriptor_CaptureCommandZone_Specific
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(
+            GenerationType = TGenerationType_BasedOnNumberOfCorridors
+            NumberLaunchBasedOnGenerationType = 2
+            AlsoConsiderTheseDescriptorsForMaintain = []
+        ),
+        TMacroActionProductionSettingHolder(
+            ProdProperties = [TProdProperty_LaunchAsSoonAsPossible]
+            PoolModelList = [~/Pool_Commandant_VHard_Opening]
+            DisableReinforcement = true
+        ),
+        TForcedPlacementSettingHolder(
+            OrderedPrioritaryZoneWeightList = [~/CommandZoneCustomWeighForIAStrat]
+        ),
+        TDefenseBehaviorSettingHolder(
+            DisableAttackDuringZoneDefense = false
+            DefensePointScoringFeature = TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP
+                [
+                    (EDefensePointScoringFeature/AltitudeCoeff, 0.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 1000),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 1800),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, -1.0),
+                    (EDefensePointScoringFeature/DistrictCoeff, 3.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.0),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 3.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 15.0),
+                    (EDefensePointScoringFeature/MalusDefaultDefensePoint, 10.0),
+                ]
+                DefensePointPositioning = EDefensePointPositioningType/Defensive
+            )
+            ForbidDefenseOnZoneBorder = true
+        ),
+        TDisableUnitToReleaseSettingHolder(),
+    ]
+)
+//-------------------------------------------------------------------------
+export Pool_Commandant is TPoolModel
+(
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{06d4d81f-c895-4966-87b2-1c40a298757a}
+            Required = true
+            Nb = 1
+            IndexPriorityOverPrice = true
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "InfmapCommander",
+            ]
+        ),
+    ]
+)
+
+//-------------------------------------------------------------------------
+export Pool_Commandant_VHard_Opening is TPoolModel
+(
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{d5c21e7b-3049-4bc0-97a2-7418f63de905}
+            Required = true
+            Nb = 1
+            IndexPriorityOverPrice = true
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Vehicule_CMD",
+                "InfmapCommander",
+            ]
+        ),
+    ]
+)
+
+//-------------------------------------------------------------------------
+export Defense_Objectif is TMacroActionDescriptor_Defense_Specific
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_BasedOnNumberOfObjectives NumberLaunchBasedOnGenerationType = 1 ConsiderOnlyOwnedObjectives = true ConsiderOnlyAssignedCorridors = true),
+        TAirStrikeSettingHolder(Setting = ~/BasicAirstrikeSupport),
+        TArtilleryAmountSettingHolder(ArtilleryAmount = 1),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible] PoolModelList = [ ~/Pool_Defense_Objectif]),
+        TForcedPlacementSettingHolder(OrderedPrioritaryZoneWeightList = [~/CommandZoneCustomWeighForIAStrat] ForceInAssignedCorridor = true),
+        TDefenseBehaviorSettingHolder(
+            DisableAttackDuringZoneDefense = true
+            ForbidDefenseOnZoneBorder = true
+        ),
+    ]
+)
+
+//-------------------------------------------------------------------------
+export Pool_Defense_Objectif is TPoolModel
+(
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{beefdfae-432e-4b42-9b46-4d8c47521c17}
+            Required = true
+            Nb = 1
+            IndexPriorityOverPrice = true
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Spec_Defense",
+                "Infanterie_Standard",
+            ]
+        ),
+       TPoolElement(
+            DescriptorId = GUID:{136b6510-30d8-4ddd-bcb4-4517117b6ab7}
+            Required = true
+            Nb = 1
+            IndexPriorityOverPrice = true
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_AA",
+                "Canon_AA_Standard",
+                "Canon_AA_Porte",
+            ]
+            ForbiddenTags = ~/RebsLongRangeAATags
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{beefdfae-432e-4b42-9b46-4d8c47521c16}
+            Required = false
+            Nb = 1
+            IndexPriorityOverPrice = true
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = [
+                "Vehicule_Appui",
+                "Canon_AT_Standard",
+                "Infanterie_Spec_Defense",
+                "Char"
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{88fc254d-5acb-4e49-8636-3a6b308dc142}
+            Required = false
+            Nb = 1
+            IndexPriorityOverPrice = false
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Reco",
+                "Vehicule_Reco",
+            ]
+        ),
+    ]
+)
+
+//-------------------------------------------------------------------------
+private template Template_Defense_Objectif_BKT
+[
+    GenerationType = TGenerationType_BasedOnNumberOfObjectives,
+    Pool = ~/Pool_Defense_Objectif_BKT,
+]
+is TMacroActionDescriptor_Defense_Specific
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(GenerationType = <GenerationType> NumberLaunchBasedOnGenerationType = 1 ConsiderOnlyAssignedCorridors = true),
+        TAirStrikeSettingHolder(Setting = ~/BasicAirstrikeSupport),
+        TArtilleryAmountSettingHolder(ArtilleryAmount = 1),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible] PoolModelList = [ <Pool> ]),
+        TForcedPlacementSettingHolder(OrderedPrioritaryZoneWeightList = [~/CommandZoneCustomWeighForIAStrat] ForceInAssignedCorridor = false),
+        TDefenseBehaviorSettingHolder(DisableAttackDuringZoneDefense = false),
+    ]
+)
+
+//-------------------------------------------------------------------------
+export Defense_Objectif_BKT is Template_Defense_Objectif_BKT
+(
+)
+
+//-------------------------------------------------------------------------
+export Defense_Objectif_Helo_BKT is Template_Defense_Objectif_BKT
+(
+    Pool = ~/Pool_Defense_Helo
+)
+
+//-------------------------------------------------------------------------
+export Defense_Objectif_BKT_Scaling is Template_Defense_Objectif_BKT
+(
+    GenerationType = ~/TGenerationType_FixedSize
+)
+
+//-------------------------------------------------------------------------
+export Defense_Objectif_AA_BKT is Template_Defense_Objectif_BKT
+(
+    GenerationType = ~/TGenerationType_FixedSize
+    Pool = ~/Pool_AA_Defense
+)
+
+//-------------------------------------------------------------------------
+Infantry_Fallback is [
+		TPoolElement(
+            DescriptorId = GUID:{5cd21f4b-6a78-437f-a80a-0513504349e4}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Spec_Defense",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{5eff6bd7-31e7-42c6-8414-f630f76572d8}
+            Required = false
+            IndexPriorityOverPrice = true
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Standard",
+            ]
+        ),
+]
+
+//-------------------------------------------------------------------------
+export Pool_Defense_Objectif_BKT is TPoolModel
+(
+    Budget = ~/Budget_Defense_Objective_BKT
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{0127a0a8-9eb2-4484-ba5e-27e794bced2a}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/MostExpensive
+            TagsPriority = [
+                "Char_Standard",
+                "Char",
+                "Vehicule_Transport_Arme",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{ed7876a8-f655-4e07-8024-96ecada6a3f7}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "ChasseurDeChar_Standard",
+                "ChasseurDeChar",
+                "Helo_AT",
+                "Infanterie_AT",
+            ]
+        ),
+		TPoolElement(
+            DescriptorId = GUID:{c75b7c7c-e060-468a-8809-02cf16dda577}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_AT",
+                "ChasseurDeChar_Standard",
+                "ChasseurDeChar",
+                "Helo_AT",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{bc20987c-3a20-4f54-b70b-173cd4952765}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+				"Canon_AA_Standard",
+                "Helo_AA",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{af3c5873-772f-4c90-aba2-42c4d640b464}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Reco",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{f592640f-0846-40dd-a7f6-9a5bc59e0atc}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_IFV",
+                "Infanterie_Standard",
+                "Infanterie_Spec_Attaque",
+            ]
+        ),
+		TPoolElement(
+            DescriptorId = GUID:{f5g2640f-0846-40dd-a7f6-9a5ba59e0aec}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_IFV",
+                "Infanterie_Standard",
+				"Infanterie_Spec_Defense",
+            ]
+        ),
+		TPoolElement(
+            DescriptorId = GUID:{f5g2640f-0846-40dd-a7f6-9a5ba59e0cac}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+				"Infanterie_Spec_Defense",
+            ]
+        ),
+		TPoolElement(
+            DescriptorId = GUID:{80ad834b-d931-11e8-80ff-2c56debc16b7}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+				"Infanterie_AT",
+				"ChasseurDeChar_canon_AT",
+            ]
+        ),
+    ]
+    + ~/Infantry_Fallback
+)
+
+//-------------------------------------------------------------------------
+export Pool_Defense_Helo is TPoolModel
+(
+    Budget = ~/Budget_Attack_Helo
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{71aac14e-c8ed-44ed-853b-2a2d0b0c0b55}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Helo_Gunship",
+                "Helo_AT",
+                "Helo_Transport_Arme",
+            ]
+        ),
+    ]
+)
+
+//-------------------------------------------------------------------------
+//-------------------------------------------------------------------------
+private template Template_Defense_Corridor_BKT
+[
+    NumberLaunchBasedOnGenerationType:int = 1,
+    PoolModelList = [~/Pool_AT_Defense, Pool_HMG_Defense],
+    OrderedPrioritaryZoneWeightList = []
+]
+is TMacroActionDescriptor_Defense_Specific
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = <NumberLaunchBasedOnGenerationType>),
+        TForcedPlacementSettingHolder(OrderedPrioritaryZoneWeightList = <OrderedPrioritaryZoneWeightList>),
+        TAirStrikeSettingHolder(Setting = ~/BasicAirstrikeSupport),
+        TArtilleryAmountSettingHolder(ArtilleryAmount = 1),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible] PoolModelList = <PoolModelList> DisableReinforcement = false),
+    ]
+)
+
+//-------------------------------------------------------------------------
+
+export Defense_Static_ATGM_BKT is Template_Defense_Corridor_BKT
+(
+    NumberLaunchBasedOnGenerationType = 1
+    PoolModelList = [Pool_Defense_ATGM_BKT]
+    OrderedPrioritaryZoneWeightList = [13]
+)
+
+//-------------------------------------------------------------------------
+
+export Defense_Static_ATGM_Reco_BKT is Template_Defense_Corridor_BKT
+(
+    NumberLaunchBasedOnGenerationType = 1
+    PoolModelList = [Pool_Defense_Reco_ATGM_BKT]
+    OrderedPrioritaryZoneWeightList = [20]
+)
+
+//-------------------------------------------------------------------------
+
+export Defense_Static_Inf_BKT is Template_Defense_Corridor_BKT
+(
+    NumberLaunchBasedOnGenerationType = 1
+    PoolModelList = [Pool_Defense_Inf_BKT]
+    OrderedPrioritaryZoneWeightList = [23]
+)
+
+//-------------------------------------------------------------------------
+export Pool_Defense_ATGM_BKT is TPoolModel
+(
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{257abb13-f578-4ead-8101-59f8d7305ab1}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "ChasseurDeChar",
+                "Infanterie_AT",
+                "Char"
+            ]
+        ),
+    ]
+)
+
+
+//-------------------------------------------------------------------------
+export Pool_Defense_Reco_ATGM_BKT is TPoolModel
+(
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{64dc224d-f595-46fa-a85f-23a4f843e72e}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "ChasseurDeChar",
+                "Infanterie_AT",
+                "Char"
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{c5d31dae-0167-4651-9b20-1de26f657ab9}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Reco",
+            ]
+        ),
+    ]
+)
+
+//-------------------------------------------------------------------------
+export Pool_Defense_Inf_BKT is TPoolModel
+(
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{f368647b-91dc-4bce-aa3c-90a0108fctyc}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+                "Infanterie_Standard",
+            ]
+        ),
+		TPoolElement(
+            DescriptorId = GUID:{f368647b-91dc-4bce-aa3c-90a0108fce2c}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+				"Infanterie_Spec_Defense",
+            ]
+        ),
+		TPoolElement(
+            DescriptorId = GUID:{80ad834b-d931-11e8-80ff-2c56debc1z16}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = [
+				"Infanterie_AT",
+				"ChasseurDeChar_canon_AT",
+            ]
+        ),
+    ]
+)
+//-------------------------------------------------------------------------
+RebsLongRangeAATags is [
+    "AA_radar_long",
+    "UNITE_Crotale_FR",
+    "UNITE_DCA_AZP_S60_CUB",
+    "UNITE_DCA_I_Hawk_USMCR_US",
+    "UNITE_DCA_Rapier_Darkfire_UK",
+    "UNITE_DCA_Rapier_FSA_UK",
+    "UNITE_DCA_Roland_CAROL_VEN",
+    "UNITE_DCA_S125_quad_Neva_CUB",
+    "UNITE_DCA_XM85_Chaparral_US",
+    "UNITE_DCA_XMIM_115A_Roland_US",
+    "UNITE_M113_ADATS_CAN",
+    "UNITE_M48_Chaparral_MIM72F_US",
+    "UNITE_MAN_Kat_8x8_Roland_RFA",
+    "UNITE_Marder_Roland_2_RFA",
+    "UNITE_Marder_Roland_RFA",
+    "UNITE_Osa_9K33M_CUB",
+    "UNITE_Roland_2_ESP",
+    "UNITE_Roland_2_FR",
+    "UNITE_Roland_3_FR",
+    "UNITE_T34_KS19_CUB",
+    "UNITE_ZSU_57_2_CUB",
+]
+
+RebsAAStageOne is MAP [($/GFX/Resources/Resource_CommandPoints, 300), ($/GFX/Resources/Resource_Tickets, 60)]
+
+export Pool_Rebs_AA_Short is TPoolModel
+(
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{eef2d2a5-635f-438f-ab0f-3b2af94f66a3}
+            Required = true
+            Nb = 1
+            IndexPriorityOverPrice = false
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Canon_AA_Standard", "Canon_AA_Porte", "Canon_AA_DCA", "Infanterie_AA", "Canon_AA"]
+            ForbiddenTags = ~/RebsLongRangeAATags
+        ),
+    ]
+)
+
+export Pool_AA_Mobile_Defense is TPoolModel
+(
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{18d28305-48b7-4ed7-8566-d4fa1055f444}
+            Required = true
+            Nb = 1
+            IndexPriorityOverPrice = true
+            PriceComparisonMethod = EPriceComparatorType/Cheapest
+            TagsPriority = ["Canon_AA_Porte", "Canon_AA_Standard", "Infanterie_AA", "Canon_AA_DCA"]
+            ForbiddenTags = ~/RebsLongRangeAATags
+        ),
+    ]
+)
+
+export Pool_AA_LongRange is TPoolModel
+(
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{c10feb44-70c8-444b-ac9b-ac2383ad0ba4}
+            Required = true
+            Nb = 1
+            IndexPriorityOverPrice = true
+            PriceComparisonMethod = EPriceComparatorType/MostExpensive
+            TagsPriority = ~/RebsLongRangeAATags
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{81784dbb-27bf-4c5b-aa27-57f3c388e63a}
+            Required = false
+            Nb = 1
+            IndexPriorityOverPrice = true
+            PriceComparisonMethod = EPriceComparatorType/Random
+            TagsPriority = ["Vehicule_Logistique"]
+        ),
+    ]
+)
+
+export Defense_Corridor_AA_Mobile is TMacroActionDescriptor_Defense_Specific
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(
+            GenerationType = TGenerationType_FixedSize
+            NumberLaunchBasedOnGenerationType = 1
+            ConsiderOnlyOwnedObjectives = true
+        ),
+        TMacroActionProductionSettingHolder(
+            ProdProperties = [TProdProperty_LaunchAsSoonAsPossible]
+            PoolModelList = [ ~/Pool_AA_Mobile_Defense ]
+            DisableReinforcement = true
+        ),
+        TForcedPlacementSettingHolder(
+            OrderedPrioritaryZoneWeightList = [~/CommandZoneCustomWeighForIAStrat]
+        ),
+        TDefenseBehaviorSettingHolder(
+            DisableAttackDuringZoneDefense = true
+            ForbidDefenseOnZoneBorder = true
+            DefensePointScoringFeature = TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP
+                [
+                    (EDefensePointScoringFeature/AltitudeCoeff, 1.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 800),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 1500),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 1.0),
+                    (EDefensePointScoringFeature/DistrictCoeff, -5.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.0),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 2.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 0.0),
+                    (EDefensePointScoringFeature/MalusDefaultDefensePoint, 10.0),
+                ]
+                DefensePointPositioning = EDefensePointPositioningType/Defensive
+            )
+        ),
+    ]
+)
+
+private template Template_VHard_Defense_Owned_Objective
+[
+    PoolModelList,
+    MinimumResourceForLaunch = MAP[],
+    DisableReinforcement:bool = false,
+    GenerationType = TGenerationType_FixedSize,
+    NumberLaunchBasedOnGenerationType:int = 1,
+    ConsiderOnlyAssignedCorridors:bool = true,
+    ForceInAssignedCorridor:bool = true,
+]
+is TMacroActionDescriptor_Defense_Specific
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(
+            GenerationType = <GenerationType>
+            NumberLaunchBasedOnGenerationType = <NumberLaunchBasedOnGenerationType>
+            ConsiderOnlyOwnedObjectives = true
+            ConsiderOnlyAssignedCorridors = <ConsiderOnlyAssignedCorridors>
+        ),
+        TMacroActionProductionSettingHolder(
+            ProdProperties = [TProdProperty_LaunchAsSoonAsPossible]
+            PoolModelList = <PoolModelList>
+            DisableReinforcement = <DisableReinforcement>
+        ),
+        TMacroActionLifetimeSettingHolder(MinimumResourceForLaunch = <MinimumResourceForLaunch>),
+        TForcedPlacementSettingHolder(
+            OrderedPrioritaryZoneWeightList = [~/CommandZoneCustomWeighForIAStrat]
+            ForceInAssignedCorridor = <ForceInAssignedCorridor>
+        ),
+        TDefenseBehaviorSettingHolder(
+            DisableAttackDuringZoneDefense = true
+            ForbidDefenseOnZoneBorder = true
+        ),
+    ]
+)
+
+export VHard_Defense_Owned_Objective_AA is Template_VHard_Defense_Owned_Objective
+(
+    PoolModelList = [~/Pool_Rebs_AA_Short]
+    GenerationType = TGenerationType_BasedOnNumberOfObjectives
+    NumberLaunchBasedOnGenerationType = 2
+    DisableReinforcement = false
+)
+
+export VHard_Defense_Owned_Objective_AA_Autogen is Template_VHard_Defense_Owned_Objective
+(
+    PoolModelList = [~/Pool_Rebs_AA_Short]
+    MinimumResourceForLaunch = ~/RebsAAStageOne
+    GenerationType = TGenerationType_BasedOnNumberOfObjectives
+    NumberLaunchBasedOnGenerationType = 2
+    DisableReinforcement = false
+)
+
+export VHard_Defense_Owned_Objective_AA_Fixed is Template_VHard_Defense_Owned_Objective
+(
+    PoolModelList = [~/Pool_Rebs_AA_Short]
+    DisableReinforcement = false
+)
+
+export VHard_Defense_Owned_Objective_AA_Fixed_Autogen is Template_VHard_Defense_Owned_Objective
+(
+    PoolModelList = [~/Pool_Rebs_AA_Short]
+    MinimumResourceForLaunch = ~/RebsAAStageOne
+    DisableReinforcement = false
+)
+
+export VHard_Defense_Owned_Objective_AA_LongRange is Template_VHard_Defense_Owned_Objective
+(
+    PoolModelList = [~/Pool_AA_LongRange]
+    ConsiderOnlyAssignedCorridors = true
+    ForceInAssignedCorridor = true
+)
+
+export VHard_Defense_Owned_Objective_AA_LongRange_Autogen is Template_VHard_Defense_Owned_Objective
+(
+    PoolModelList = [~/Pool_AA_LongRange]
+    MinimumResourceForLaunch = ~/RebsAAStageOne
+    ConsiderOnlyAssignedCorridors = true
+    ForceInAssignedCorridor = true
+)
+
+export Rebs_Defense_Corridor_AA_Autogen is TMacroActionDescriptor_Defense_Specific
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(
+            GenerationType = TGenerationType_FixedSize
+            NumberLaunchBasedOnGenerationType = 1
+            ConsiderOnlyOwnedObjectives = true
+            ConsiderOnlyAssignedCorridors = true
+        ),
+        TAirStrikeSettingHolder(Setting = ~/BasicAirstrikeSupport),
+        TArtilleryAmountSettingHolder(ArtilleryAmount = 1),
+        TMacroActionProductionSettingHolder(
+            ProdProperties = [TProdProperty_LaunchAsSoonAsPossible]
+            PoolModelList = [ ~/Pool_Rebs_AA_Short ]
+            DisableReinforcement = true
+        ),
+        TMacroActionLifetimeSettingHolder(MinimumResourceForLaunch = ~/RebsAAStageOne),
+        TForcedPlacementSettingHolder(
+            OrderedPrioritaryZoneWeightList = [~/CommandZoneCustomWeighForIAStrat]
+            ForceInAssignedCorridor = true
+        ),
+        TDefenseBehaviorSettingHolder(
+            DisableAttackDuringZoneDefense = true
+            ForbidDefenseOnZoneBorder = true
+            DefensePointScoringFeature = TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP
+                [
+                    (EDefensePointScoringFeature/AltitudeCoeff, 1.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 800),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 1500),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 1.0),
+                    (EDefensePointScoringFeature/DistrictCoeff, -5.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.0),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 2.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 0.0),
+                    (EDefensePointScoringFeature/MalusDefaultDefensePoint, 10.0),
+                ]
+                DefensePointPositioning = EDefensePointPositioningType/Defensive
+            )
+        ),
+    ]
+)
+
+private template Template_Defense_Corridor_Helo
+[
+    MinimumResourceForLaunch = MAP[],
+    DisableReinforcement:bool = true,
+    PoolModelList = [~/Pool_Defense_Helo],
+]
+is TMacroActionDescriptor_CorridorDefense_Specific
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+        TAvoidCorridorTagsSettingHolder(AvoidedCorridorTags = ["Filler"]),
+        TMacroActionProductionSettingHolder(
+            ProdProperties = [TProdProperty_LaunchAsSoonAsPossible]
+            PoolModelList = <PoolModelList>
+            DisableReinforcement = <DisableReinforcement>
+        ),
+        TMacroActionLifetimeSettingHolder(MinimumResourceForLaunch = <MinimumResourceForLaunch>),
+        TDefenseBehaviorSettingHolder(
+            DisableAttackDuringZoneDefense = true
+            DefensePointScoringFeature = TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP
+                [
+                    (EDefensePointScoringFeature/AltitudeCoeff, 2.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 1500),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 3000),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 1.0),
+                    (EDefensePointScoringFeature/DistrictCoeff, 0.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 0.0),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 0.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, -2.0),
+                    (EDefensePointScoringFeature/MalusDefaultDefensePoint, 10.0),
+                ]
+                DefensePointPositioning = EDefensePointPositioningType/Defensive
+            )
+            ForbidDefenseOnZoneBorder = true
+        ),
+    ]
+)
+
+private template Template_Defense_Corridor_FireSupport_Experimental
+[
+    MinimumResourceForLaunch = MAP[],
+    DisableReinforcement:bool = true,
+    PoolModelList = [~/Pool_Defense_Corridor_FireSupport_Experimental],
+]
+is TMacroActionDescriptor_CorridorDefense_Specific
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = 1),
+        TAvoidCorridorTagsSettingHolder(AvoidedCorridorTags = ["Filler"]),
+        TMacroActionProductionSettingHolder(
+            ProdProperties = [TProdProperty_LaunchAsSoonAsPossible]
+            PoolModelList = <PoolModelList>
+            DisableReinforcement = <DisableReinforcement>
+        ),
+        TMacroActionLifetimeSettingHolder(MinimumResourceForLaunch = <MinimumResourceForLaunch>),
+        TDefenseBehaviorSettingHolder(
+            DisableAttackDuringZoneDefense = true
+            DefensePointScoringFeature = TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP
+                [
+                    (EDefensePointScoringFeature/AltitudeCoeff, 2.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 1500),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 3000),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 1.0),
+                    (EDefensePointScoringFeature/DistrictCoeff, 0.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 0.0),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 0.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, -2.0),
+                    (EDefensePointScoringFeature/MalusDefaultDefensePoint, 10.0),
+                ]
+                DefensePointPositioning = EDefensePointPositioningType/Defensive
+            )
+            ForbidDefenseOnZoneBorder = true
+        ),
+    ]
+)
+
+export Defense_Corridor_FireSupport_Experimental is Template_Defense_Corridor_FireSupport_Experimental
+(
+)
+
+export Defense_Corridor_FireSupport_Experimental_Autogen is Template_Defense_Corridor_FireSupport_Experimental
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_Stage_1
+)
+
+export Pool_Defense_Corridor_FireSupport_Experimental is TPoolModel
+(
+    ModelList =
+    [
+        TPoolElement(
+            DescriptorId = GUID:{b940c208-65ca-4313-b8e9-bbcad61d3681}
+            Required = false
+            Nb = 1
+            IndexPriorityOverPrice = true
+            PriceComparisonMethod = EPriceComparatorType/MostExpensive
+            TagsPriority = [
+                "Char",
+                "Helo_AT",
+                "Helo_Gunship",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{c7ce4c69-4506-4e5b-9ca6-c4e855a0885a}
+            Required = false
+            Nb = 1
+            IndexPriorityOverPrice = true
+            PriceComparisonMethod = EPriceComparatorType/MostExpensive
+            TagsPriority = [
+                "Char",
+                "Helo_AT",
+                "Helo_Gunship",
+            ]
+        ),
+        TPoolElement(
+            DescriptorId = GUID:{7f389cd8-79ad-43ad-ae31-5cd73ab6e2f4}
+            Required = false
+            Nb = 1
+            IndexPriorityOverPrice = true
+            PriceComparisonMethod = EPriceComparatorType/MostExpensive
+            TagsPriority = [
+                "Char",
+                "Helo_AT",
+                "Helo_Gunship",
+            ]
+        ),
+    ]
+)
+
+export Defense_Corridor_Helo is Template_Defense_Corridor_Helo
+(
+)
+
+export Defense_Corridor_Helo_Autogen is Template_Defense_Corridor_Helo
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_Stage_1
+)
+
+export VHard_Defense_Corridor_Helo_Expensive_Autogen is Template_Defense_Corridor_Helo
+(
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_Stage_1
+    PoolModelList = [~/Pool_Defense_Helo_Scaling_Expensive]
+)
+
+export VHard_Defense_Owned_Objective_Ground is Template_VHard_Defense_Owned_Objective
+(
+    PoolModelList = [~/Pool_AT_Defense, ~/Pool_HMG_Defense]
+    GenerationType = TGenerationType_BasedOnNumberOfCorridors
+    ConsiderOnlyAssignedCorridors = false
+    ForceInAssignedCorridor = false
+)
+
+export VHard_Defense_Owned_Objective_Ground_Autogen is Template_VHard_Defense_Owned_Objective
+(
+    PoolModelList = [~/Pool_AT_Defense, ~/Pool_HMG_Defense]
+    MinimumResourceForLaunch = ~/MinimumResourceForLaunch_Stage_1
+    ConsiderOnlyAssignedCorridors = false
+    ForceInAssignedCorridor = false
+)
+
+export Pool_Defense_Helo_Scaling_Expensive is TPoolModel
+(
+    Budget = ~/Budget_Attack_Helo
+    ModelList = [
+        TPoolElement(
+            DescriptorId = GUID:{d3f1a4b2-8c67-4e19-a5d0-7b2c91f630aa}
+            Required = false
+            IndexPriorityOverPrice = false
+            Nb = 1
+            PriceComparisonMethod = EPriceComparatorType/MostExpensive
+            TagsPriority = [
+                "Helo_Gunship",
+                "Helo_AT",
+                "Helo_Transport_Arme",
+            ]
+        ),
+    ]
+)
+
+//new
+private template Template_Defense_Static_BKT
+[
+    NumberLaunchBasedOnGenerationType:int = 1,
+    PoolModelList = [~/Pool_AT_Defense, Pool_HMG_Defense],
+    OrderedPrioritaryZoneWeightList = []
+]
+is TMacroActionDescriptor_Defense_Specific
+(
+    ParametresDeMission =
+    [
+        TGenerationSettingHolder(GenerationType = TGenerationType_FixedSize NumberLaunchBasedOnGenerationType = <NumberLaunchBasedOnGenerationType>),
+        TForcedPlacementSettingHolder(OrderedPrioritaryZoneWeightList = <OrderedPrioritaryZoneWeightList>),
+        TAirStrikeSettingHolder(Setting = ~/BasicAirstrikeSupport),
+        TArtilleryAmountSettingHolder(ArtilleryAmount = 1),
+        TMacroActionProductionSettingHolder(ProdProperties = [TProdProperty_LaunchAsSoonAsPossible] PoolModelList = <PoolModelList> DisableReinforcement = true),
+    ]
+)

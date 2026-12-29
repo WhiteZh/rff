@@ -1,0 +1,81 @@
+
+export FlyingPathFinderParameters is TIAPathfinderParameters
+(
+    CanUseRoads = false
+    ObstacleMasks = ~/ETerrainType/None
+
+    SmartMoveCoeffByTerrain = MAP
+    [
+    ]
+)
+
+export AmphibiousPathFinderParameters is TIAPathfinderParameters
+(
+    CanUseRoads = True
+    EnteringRoadCost = 1.5
+    LeavingRoadCost = 2.5
+
+    ObstacleMasks = ~/ETerrainType/None
+        | ~/ETerrainType/PetitBatiment
+        | ~/ETerrainType/Batiment
+        | ~/ETerrainType/Rocher
+        | ~/ETerrainType/Bloqueur
+
+    SmartMoveCoeffByTerrain = MAP
+    [
+		(~/ETerrainType/EauPeuProfonde,		0.54),
+		(~/ETerrainType/EauProfonde,		0.54),
+		(~/ETerrainType/Ruin,				0.72),
+        (~/ETerrainType/ForetLegere,        0.96),
+        (~/ETerrainType/ForetDense,         0.96),
+		(~/ETerrainType/MediumSmoke,        0.0),
+    ]
+)
+
+export InfantryPathFinderParameters is TIAPathfinderParameters
+(
+    CanUseRoads = False
+    EnteringRoadCost = 1.125
+    LeavingRoadCost = 2.5
+
+    ObstacleMasks = ~/ETerrainType/None
+        | ~/ETerrainType/PetitBatiment
+        | ~/ETerrainType/Batiment
+        | ~/ETerrainType/Bloqueur
+        | ~/ETerrainType/EauProfonde
+        | ~/ETerrainType/Rocher
+
+    SmartMoveCoeffByTerrain = MAP
+    [
+		(~/ETerrainType/EauPeuProfonde,		0.1),
+		(~/ETerrainType/Ruin,				9.0),
+		(~/ETerrainType/Batiment,			16.0),
+		(~/ETerrainType/PetitBatiment,		6.75),
+        (~/ETerrainType/ForetLegere,        5.33),
+        (~/ETerrainType/ForetDense,         5.83),
+		(~/ETerrainType/MediumSmoke,        0.0),
+    ]
+)
+
+export VehiclesPathFinderParameters is TIAPathfinderParameters
+(
+    CanUseRoads = true
+    EnteringRoadCost = 1.0
+    LeavingRoadCost = 2.5
+
+    ObstacleMasks = ~/ETerrainType/None
+        | ~/ETerrainType/EauProfonde
+        | ~/ETerrainType/EauPeuProfonde
+        | ~/ETerrainType/PetitBatiment
+        | ~/ETerrainType/Batiment
+        | ~/ETerrainType/Rocher
+        | ~/ETerrainType/Bloqueur
+
+    SmartMoveCoeffByTerrain = MAP
+    [
+		(~/ETerrainType/Ruin,				0.72),
+        (~/ETerrainType/ForetLegere,        0.96),
+        (~/ETerrainType/ForetDense,         0.96),
+		(~/ETerrainType/MediumSmoke,        0.0),
+    ]
+)

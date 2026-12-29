@@ -1,0 +1,1803 @@
+// Ne pas éditer, ce fichier est généré par WeaponsMinMaxFileWriter
+
+MinMaxValuesInterfaceHelper is TWeaponsMinMaxValuesInterfaceHelper
+(
+    WeaponsMinMaxValues = MAP
+    [
+        ( ~/MinMax_AAM
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 10
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 500
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 40000
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 40000
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0.0
+                       Max = 2.0
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0
+                       Max = 6
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 90
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 90
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 40
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 0
+                       Max = 2
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 300
+              )
+               //new
+               SplashDamageRadiusGRU = TMinMaxValue (
+                       Max = 104
+                       Min = 51
+               )
+               TimeBetweenTwoShots = TMinMaxValue (
+                       Max = 2.0
+                       Min = 0.2
+               )
+               TurretSpeed = TMinMaxValue (
+                       Max = 360
+                       Min = 90
+              )
+         )
+       ),
+
+        ( ~/MinMax_AGM
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 50
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 2500
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 40000
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0
+                       Max = 2
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0
+                       Max = 6
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 90
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 90
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 40
+               )
+               Penetration = TMinMaxValue (
+                       Min = 0
+                       Max = 30
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 0
+                       Max = 2
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 300
+              )
+               //new
+               SplashDamageRadiusGRU = TMinMaxValue (
+                       Max = 4
+                       Min = 2
+               )
+               TimeBetweenTwoShots = TMinMaxValue (
+                       Max = 5.0
+                       Min = 1.0
+               )
+               TurretSpeed = TMinMaxValue (
+                       Max = 360
+                       Min = 60
+              )
+         )
+       ),
+
+        ( ~/MinMax_ATGM
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 5
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 250
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 7000
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0
+                       Max = 5
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0
+                       Max = 15
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 70
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 70
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 10
+               )
+               Penetration = TMinMaxValue (
+                       Min = 0
+                       Max = 30
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 0
+                       Max = 6
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 100
+              )
+               //new
+               SplashDamageRadiusGRU = TMinMaxValue (
+                       Max = 4
+                       Min = 1
+               )
+               TimeBetweenTwoShots = TMinMaxValue (
+                       Max = 8.0
+                       Min = 1.0
+               )
+               TurretSpeed = TMinMaxValue (
+                       Max = 360
+                       Min = 60
+              )
+         )
+       ),
+
+        ( ~/MinMax_Assault_rifle
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 5
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 250
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 1000
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 1000
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 1000
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0
+                       Max = 1.5
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0
+                       Max = 6
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 12
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 12
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 400
+               )
+               Penetration = TMinMaxValue (
+                       Min = 0
+                       Max = 30
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 0
+                       Max = 6
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 10
+              )
+               //new
+               SplashDamageRadiusGRU = TMinMaxValue (
+                       Max = 2
+                       Min = 2
+               )
+               TimeBetweenTwoShots = TMinMaxValue (
+                       Max = 1.0
+                       Min = 1.0
+               )
+               TurretSpeed = TMinMaxValue (
+                       Max = 360
+                       Min = 360
+              )
+         )
+       ),
+
+        ( ~/MinMax_AutocanonHE
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 5
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 250
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 5000
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 5000
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 5000
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0
+                       Max = 5
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0
+                       Max = 10
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 25
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 25
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 400
+               )
+               Penetration = TMinMaxValue (
+                       Min = 0
+                       Max = 30
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 0
+                       Max = 38
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 200
+              )
+               //new
+               SplashDamageRadiusGRU = TMinMaxValue (
+                       Max = 7
+                       Min = 0
+               )
+               TimeBetweenTwoShots = TMinMaxValue (
+                       Max = 0.3
+                       Min = 0.1
+               )
+               TurretSpeed = TMinMaxValue (
+                       Max = 120
+                       Min = 60
+              )
+         )
+       ),
+
+        ( ~/MinMax_Bombe
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 50
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 2500
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 6000
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0.0
+                       Max = 0.0
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0
+                       Max = 2
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 20
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 20
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 600
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 1
+                       Max = 16
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 800
+               )
+               Penetration = TMinMaxValue (
+                       Min = 0
+                       Max = 30
+              )
+               //new
+               SplashDamageRadiusGRU = TMinMaxValue (
+                       Max = 300
+                       Min = 16
+               )
+               TimeBetweenTwoShots = TMinMaxValue (
+                       Max = 0.1
+                       Min = 0.1
+               )
+               TurretSpeed = TMinMaxValue (
+                       Max = 360
+                       Min = 0
+              )
+         )
+       ),
+
+        ( ~/MinMax_CanonAP
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 5
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 250
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 5000
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 5000
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 5000
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0
+                       Max = 5
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0
+                       Max = 10
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 25
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 25
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 400
+               )
+               Penetration = TMinMaxValue (
+                       Min = 0
+                       Max = 30
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 0
+                       Max = 38
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 200
+              )
+               //new
+               SplashDamageRadiusGRU = TMinMaxValue (
+                       Max = 99
+                       Min = 0
+               )
+               TimeBetweenTwoShots = TMinMaxValue (
+                       Max = 7.5
+                       Min = 1.0
+               )
+               TurretSpeed = TMinMaxValue (
+                       Max = 120
+                       Min = 30
+              )
+         )
+       ),
+
+        ( ~/MinMax_Cluster
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 100
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 5000
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 3000
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0.0
+                       Max = 0.0
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0
+                       Max = 1
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 70
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 70
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 300
+               )
+			   Penetration = TMinMaxValue (
+                       Min = 0
+                       Max = 6
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 1
+                       Max = 16
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 600
+               )
+               //new
+               SplashDamageRadiusGRU = TMinMaxValue (
+                       Max = 141
+                       Min = 141
+               )
+               TimeBetweenTwoShots = TMinMaxValue (
+                       Max = 0.1
+                       Min = 0.1
+               )
+               TurretSpeed = TMinMaxValue (
+                       Max = 0
+                       Min = 0
+              )
+         )
+       ),
+
+        ( ~/MinMax_DCA
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 5
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 250
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 5000
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 5000
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 7500
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0
+                       Max = 5
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0
+                       Max = 10
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 25
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 25
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 800
+               )
+               Penetration = TMinMaxValue (
+                       Min = 0
+                       Max = 30
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 0
+                       Max = 38
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 200
+              )
+               //new
+               SplashDamageRadiusGRU = TMinMaxValue (
+                       Max = 16
+                       Min = 2
+               )
+               TimeBetweenTwoShots = TMinMaxValue (
+                       Max = 5.0
+                       Min = 0.2
+               )
+               TurretSpeed = TMinMaxValue (
+                       Max = 120
+                       Min = 60
+              )
+         )
+       ),
+
+        ( ~/MinMax_FLAME
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 5
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 250
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 300
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0
+                       Max = 3
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0
+                       Max = 6
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 12
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 12
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 40
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 0
+                       Max = 120
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 10
+              )
+               //new
+               SplashDamageRadiusGRU = TMinMaxValue (
+                       Max = 25
+                       Min = 9
+               )
+               TimeBetweenTwoShots = TMinMaxValue (
+                       Max = 3.0
+                       Min = 3.0
+               )
+               TurretSpeed = TMinMaxValue (
+                       Max = 360
+                       Min = 90
+              )
+         )
+       ),
+
+        ( ~/MinMax_Gatling
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 5
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 250
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 7500
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 7500
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 7500
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0
+                       Max = 5
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0
+                       Max = 5
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 24
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 24
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 8000
+               )
+               Penetration = TMinMaxValue (
+                       Min = 0
+                       Max = 30
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 0
+                       Max = 200
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 200
+              )
+               //new
+               SplashDamageRadiusGRU = TMinMaxValue (
+                       Max = 11
+                       Min = 0
+               )
+               TimeBetweenTwoShots = TMinMaxValue (
+                       Max = 0.2
+                       Min = 0.1
+               )
+               TurretSpeed = TMinMaxValue (
+                       Max = 120
+                       Min = 60
+              )
+         )
+       ),
+
+        ( ~/MinMax_Grenade
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 5
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 250
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 100
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0.0
+                       Max = 3.0
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0.0
+                       Max = 10.0
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 100
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 100
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0.0
+                       Max = 24.0
+               )
+               Penetration = TMinMaxValue (
+                       Min = 0
+                       Max = 30
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 1
+                       Max = 1
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 1.0
+                       Max = 20.0
+              )
+               //new
+               SplashDamageRadiusGRU = TMinMaxValue (
+                       Max = 177
+                       Min = 0
+               )
+               TimeBetweenTwoShots = TMinMaxValue (
+                       Max = 15.0
+                       Min = 2.0
+               )
+               TurretSpeed = TMinMaxValue (
+                       Max = 360
+                       Min = 360
+              )
+         )
+       ),
+
+        ( ~/MinMax_LAW
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 5
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 250
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 1500
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 1500
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 1500
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0
+                       Max = 6
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0
+                       Max = 6
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 50
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 50
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 50
+               )
+               Penetration = TMinMaxValue (
+                       Min = 0
+                       Max = 30
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 0
+                       Max = 3
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 10
+              )
+               //new
+               SplashDamageRadiusGRU = TMinMaxValue (
+                       Max = 21
+                       Min = 0
+               )
+               TimeBetweenTwoShots = TMinMaxValue (
+                       Max = 1.0
+                       Min = 0.7
+               )
+               TurretSpeed = TMinMaxValue (
+                       Max = 360
+                       Min = 60
+              )
+         )
+       ),
+
+        ( ~/MinMax_MLRS
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 30
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 1500
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 40000
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0
+                       Max = 15
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0
+                       Max = 360
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 24
+               )
+			   Penetration = TMinMaxValue (
+                       Min = 0
+                       Max = 6
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 0
+                       Max = 40
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 1000
+              )
+               //new
+               SplashDamageRadiusGRU = TMinMaxValue (
+                       Max = 270
+                       Min = 2
+               )
+               TimeBetweenTwoShots = TMinMaxValue (
+                       Max = 1.5
+                       Min = 0.3
+               )
+               TurretSpeed = TMinMaxValue (
+                       Max = 60
+                       Min = 1
+              )
+         )
+       ),
+
+        ( ~/MinMax_MMG_HMG
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 5
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 250
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 2000
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 2000
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 4000
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0
+                       Max = 3
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0
+                       Max = 5
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 12
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 12
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 400
+               )
+               Penetration = TMinMaxValue (
+                       Min = 0
+                       Max = 30
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 0
+                       Max = 30
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 10
+              )
+               //new
+               SplashDamageRadiusGRU = TMinMaxValue (
+                       Max = 4
+                       Min = 1
+               )
+               TimeBetweenTwoShots = TMinMaxValue (
+                       Max = 0.3
+                       Min = 0.1
+               )
+               TurretSpeed = TMinMaxValue (
+                       Max = 120
+                       Min = 60
+              )
+         )
+       ),
+
+        ( ~/MinMax_Mortier
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 12
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 600
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 10000
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0
+                       Max = 30
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0
+                       Max = 40
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 50
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 50
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 40
+               )
+			   Penetration = TMinMaxValue (
+                       Min = 0
+                       Max = 6
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 0
+                       Max = 2
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 200
+              )
+               //new
+               SplashDamageRadiusGRU = TMinMaxValue (
+                       Max = 180
+                       Min = 2
+               )
+               TimeBetweenTwoShots = TMinMaxValue (
+                       Max = 5.0
+                       Min = 0.4
+               )
+               TurretSpeed = TMinMaxValue (
+                       Max = 360
+                       Min = 60
+              )
+         )
+       ),
+
+        ( ~/MinMax_Roquette_AS
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 10
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 500
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 10000
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0.0
+                       Max = 2.0
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0.0
+                       Max = 0.5
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 12
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 12
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 600
+               )
+               Penetration = TMinMaxValue (
+                       Min = 1
+                       Max = 30
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 2
+                       Max = 80
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 200
+               )
+               //new
+               SplashDamageRadiusGRU = TMinMaxValue (
+                       Max = 43
+                       Min = 2
+               )
+               TimeBetweenTwoShots = TMinMaxValue (
+                       Max = 0.3
+                       Min = 0.2
+               )
+               TurretSpeed = TMinMaxValue (
+                       Max = 360
+                       Min = 60
+              )
+         )
+       ),
+
+        ( ~/MinMax_SAM
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 10
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 500
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 40000
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 40000
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0.0
+                       Max = 2.0
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0
+                       Max = 240
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 90
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 90
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 10
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 0
+                       Max = 8
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 500
+              )
+               //new
+               SplashDamageRadiusGRU = TMinMaxValue (
+                       Max = 166
+                       Min = 20
+               )
+               TimeBetweenTwoShots = TMinMaxValue (
+                       Max = 6.0
+                       Min = 2.0
+               )
+               TurretSpeed = TMinMaxValue (
+                       Max = 360
+                       Min = 60
+              )
+         )
+       ),
+
+        ( ~/MinMax_SEAD
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 50
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 2500
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 40000
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0
+                       Max = 2
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0
+                       Max = 6
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 90
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 90
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 40
+               )
+               Penetration = TMinMaxValue (
+                       Min = 0
+                       Max = 30
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 0
+                       Max = 2
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 200
+              )
+               //new
+               SplashDamageRadiusGRU = TMinMaxValue (
+                       Max = 16
+                       Min = 11
+               )
+               TimeBetweenTwoShots = TMinMaxValue (
+                       Max = 2.0
+                       Min = 2.0
+               )
+               TurretSpeed = TMinMaxValue (
+                       Max = 360
+                       Min = 360
+              )
+         )
+       ),
+
+        ( ~/MinMax_SMG
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 5
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 250
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 1000
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 1000
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 1000
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0
+                       Max = 1.5
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0
+                       Max = 6
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 12
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 12
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 400
+               )
+               Penetration = TMinMaxValue (
+                       Min = 0
+                       Max = 30
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 0
+                       Max = 6
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 10
+              )
+               //new
+               SplashDamageRadiusGRU = TMinMaxValue (
+                       Max = 2
+                       Min = 2
+               )
+               TimeBetweenTwoShots = TMinMaxValue (
+                       Max = 1.0
+                       Min = 0.8
+               )
+               TurretSpeed = TMinMaxValue (
+                       Max = 360
+                       Min = 360
+              )
+         )
+       ),
+	   
+	   ( ~/MinMax_Shotgun
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 5
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 250
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 1000
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 1000
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 1000
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0
+                       Max = 1.5
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0
+                       Max = 6
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 12
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 12
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 400
+               )
+               Penetration = TMinMaxValue (
+                       Min = 0
+                       Max = 30
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 0
+                       Max = 6
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 10
+              )
+         )
+       ),
+
+        ( ~/MinMax_inf_MMG
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 5
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 250
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 1000
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 1000
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 1000
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0
+                       Max = 3.0
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0
+                       Max = 5
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 12
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 12
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 400
+               )
+               Penetration = TMinMaxValue (
+                       Min = 0
+                       Max = 30
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 0
+                       Max = 10
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 10
+              )
+               //new
+               SplashDamageRadiusGRU = TMinMaxValue (
+                       Max = 4
+                       Min = 2
+               )
+               TimeBetweenTwoShots = TMinMaxValue (
+                       Max = 1.0
+                       Min = 1.0
+               )
+               TurretSpeed = TMinMaxValue (
+                       Max = 360
+                       Min = 360
+              )
+         )
+       ),
+
+
+        ( ~/MinMax_inf_sniper
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 5
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 250
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 1000
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 1000
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 1000
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0
+                       Max = 2.0
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0
+                       Max = 6
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 12
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 12
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 400
+               )
+               Penetration = TMinMaxValue (
+                       Min = 0
+                       Max = 30
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 0
+                       Max = 6
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 10
+              )
+               //new
+               SplashDamageRadiusGRU = TMinMaxValue (
+                       Max = 0
+                       Min = 0
+               )
+               TimeBetweenTwoShots = TMinMaxValue (
+                       Max = 5.0
+                       Min = 2.0
+               )
+               TurretSpeed = TMinMaxValue (
+                       Max = 360
+                       Min = 360
+              )
+         )
+       ),
+
+        ( ~/MinMax_obusier
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 12
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 600
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 40000
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0
+                       Max = 30
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0
+                       Max = 60
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 50
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 50
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 20
+               )
+			   Penetration = TMinMaxValue (
+                       Min = 0
+                       Max = 6
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 0
+                       Max = 2
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 200
+              )
+               //new
+               SplashDamageRadiusGRU = TMinMaxValue (
+                       Max = 168
+                       Min = 2
+               )
+               TimeBetweenTwoShots = TMinMaxValue (
+                       Max = 10.0
+                       Min = 4.0
+               )
+               TurretSpeed = TMinMaxValue (
+                       Max = 90
+                       Min = 30
+              )
+         )
+       ),
+	   
+	    ( ~/MinMax_Glide_Bombe
+        , TWeaponMinMaxValues
+          (
+               // PhysicalDamages x weapon_count_ (Number of weapons)
+               PhysicalDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 50
+               )
+               // SuppressDamages x weapon_count_ (Number of weapons)
+               SuppressDamages = TMinMaxValue (
+                       Min = 0
+                       Max = 2500
+               )
+               MaxRangeGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 40000
+               )
+               MaxRangeHelicopterGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               MaxRangeAirplaneGRU = TMinMaxValue (
+                       Min = 0
+                       Max = 0
+               )
+               AimTime = TMinMaxValue (
+                       Min = 0
+                       Max = 2
+               )
+               ReloadTime = TMinMaxValue (
+                       Min = 0
+                       Max = 6
+               )
+               Accuracy = TMinMaxValue (
+                       Min = 0
+                       Max = 90
+               )
+               AccuracyMovement = TMinMaxValue (
+                       Min = 0
+                       Max = 90
+               )
+               RateOfFire = TMinMaxValue (
+                       Min = 0
+                       Max = 40
+               )
+               Penetration = TMinMaxValue (
+                       Min = 0
+                       Max = 30
+               )
+               NbShotsBySalvo = TMinMaxValue (
+                       Min = 0
+                       Max = 2
+               )
+               SupplyCost = TMinMaxValue (
+                       Min = 0
+                       Max = 150
+              )
+         )
+       ),
+
+    ]
+
+    UnitMinMaxValues = TUnitMinMaxValues (
+           Armor = TMinMaxValue (
+                   Min = 1
+                   Max = 21
+          )
+    )
+)

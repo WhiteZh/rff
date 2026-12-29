@@ -1,0 +1,196 @@
+export WeaponConstantes is TWeaponConstantsDescriptor
+(
+    //---------------------------------------------------------------------------------------//
+    //------------------------------------- Constantes --------------------------------------//
+    //---------------------------------------------------------------------------------------//
+
+    StressMultiplierPerDamageFamily = MAP
+    [
+        (
+            DamageFamily_suppress,
+            0.0
+        ),
+        (
+            DamageFamily_suppressap,
+            0.0
+        ),
+		(
+            DamageFamily_suppressfmballe,
+            0.0
+        ),
+        (
+            DamageFamily_suppressflamme,
+            0.0
+        ),
+		(
+            DamageFamily_suppressgrenades,
+            0.0
+        ),
+        (
+            DamageFamily_suppresshe,
+            0.0
+        ),
+		(
+            DamageFamily_suppressfrag,
+            0.0
+        ),
+		(
+            DamageFamily_suppresshowz,
+            0.0
+        ),
+        (
+            DamageFamily_suppresshowz_bombe,
+            0.0
+        ),
+		(
+            DamageFamily_suppresssuperhe,
+            0.0
+        ),
+        (
+            DamageFamily_suppressmissile_he,
+            0.0
+        ),
+    ]
+
+    DefaultSuppressDamage = TDamageTypeRTTI(Family=DamageFamily_suppress Index=1)
+    SuppressDamagePerFamily = MAP
+    [
+        (
+            DamageFamily_ap,
+            TDamageTypeRTTI(Family=DamageFamily_suppressap Index=1)
+        ),
+        (
+            DamageFamily_ap_missile,
+            TDamageTypeRTTI(Family=DamageFamily_suppressap Index=1)
+        ),
+		(
+            DamageFamily_clu_sol_ap,
+            TDamageTypeRTTI(Family=DamageFamily_suppressap Index=1)
+        ),
+		(
+            DamageFamily_balledca,
+            TDamageTypeRTTI(Family=DamageFamily_suppressfmballe Index=1)
+        ),
+		(
+            DamageFamily_fmballe,
+            TDamageTypeRTTI(Family=DamageFamily_suppressfmballe Index=1)
+        ),
+		(
+            DamageFamily_pmballe,
+            TDamageTypeRTTI(Family=DamageFamily_suppressfmballe Index=1)
+        ),
+		(
+            DamageFamily_flamme,
+            TDamageTypeRTTI(Family=DamageFamily_suppressflamme Index=1)
+        ),
+		(
+            DamageFamily_grenades,
+            TDamageTypeRTTI(Family=DamageFamily_suppressgrenades Index=1)
+        ),
+		(
+            DamageFamily_he,
+            TDamageTypeRTTI(Family=DamageFamily_suppresshe Index=1)
+        ),
+		(
+            DamageFamily_howz,
+            TDamageTypeRTTI(Family=DamageFamily_suppresshowz Index=1)
+        ),
+		(
+            DamageFamily_howz_bombe,
+            TDamageTypeRTTI(Family=DamageFamily_suppresshowz_bombe Index=1)
+        ),
+		(
+            DamageFamily_superhe,
+            TDamageTypeRTTI(Family=DamageFamily_suppresssuperhe Index=1)
+        ),
+		(
+            DamageFamily_smoke,
+            TDamageTypeRTTI(Family=DamageFamily_suppressthermobarique Index=1)
+        ),
+		(
+            DamageFamily_thermobarique,
+            TDamageTypeRTTI(Family=DamageFamily_suppressthermobarique Index=1)
+        ),
+		(
+            DamageFamily_suppressmissile_he,
+            TDamageTypeRTTI(Family=DamageFamily_suppressmissile_he Index=1)
+        ),
+		(
+            DamageFamily_ap_missile_sead,
+            TDamageTypeRTTI(Family=DamageFamily_suppressmissile_he Index=1)
+        ),
+		(
+            DamageFamily_ffhe,
+            TDamageTypeRTTI(Family=DamageFamily_suppresshe Index=1)
+        ),
+		(
+            DamageFamily_he_dca,
+            TDamageTypeRTTI(Family=DamageFamily_suppressfrag Index=1)
+        ),
+		(
+            DamageFamily_frag,
+            TDamageTypeRTTI(Family=DamageFamily_suppressfrag Index=1)
+        ),
+    ]
+
+    ResistanceFamiliesNeedPiercing =
+    [
+        ResistanceFamily_blindage,
+    ]
+
+    PierceBonusForDamageFamilies = MAP
+    [
+		(
+            DamageFamily_ap_missile_sead,
+            31
+        ),
+		(
+            DamageFamily_ffhe,
+            31
+        ),
+		(
+            DamageFamily_howz_bombe,
+            31
+        ),
+    ]
+
+    ResistanceToMimeticImpact = MAP
+    [
+        (ResistanceFamily_batiment, EImpactSurface/Wall),
+        (ResistanceFamily_infanterie, EImpactSurface/Ground),
+    ]
+
+    DamageTypeToMimeticProjectile = MAP
+    [
+        (DamageFamily_ap, EImpactProjectile/APShell),
+        (DamageFamily_ap_missile, EImpactProjectile/APShell),
+        (DamageFamily_he, EImpactProjectile/HEShell),
+		(DamageFamily_frag, EImpactProjectile/HEShell),
+		(DamageFamily_he_dca, EImpactProjectile/HEShell),
+		(DamageFamily_howz, EImpactProjectile/HEShell),
+		(DamageFamily_howz_bombe, EImpactProjectile/HEShell),
+		(DamageFamily_superhe, EImpactProjectile/HEShell),
+		(DamageFamily_ffhe, EImpactProjectile/HEShell),
+    ]
+
+    BlindagesToIgnoreForDamageFamilies = MAP
+    [
+		(DamageFamily_ap, [ResistanceFamily_infanterie, ResistanceFamily_avion, ResistanceFamily_helico,]),
+		(DamageFamily_ap_missile, [ResistanceFamily_infanterie, ResistanceFamily_avion, ResistanceFamily_helico,]),
+		(DamageFamily_he, [ResistanceFamily_avion,]),
+        (DamageFamily_balle, [ResistanceFamily_blindage,]),
+        (DamageFamily_balledca, [ResistanceFamily_blindage,]),
+		(DamageFamily_ffhe, [ResistanceFamily_infanterie, ResistanceFamily_avion, ResistanceFamily_helico,]),
+		(DamageFamily_superhe, [ResistanceFamily_avion, ResistanceFamily_helico,]),
+		(DamageFamily_howz, [ResistanceFamily_avion, ResistanceFamily_helico,]),
+		(DamageFamily_howz_bombe, [ResistanceFamily_avion, ResistanceFamily_helico,]),
+    ]
+
+    //-----------------------------------------
+    // Valeurs de EfficientShot par défaut
+    EfficientShotMinAccuracy = 0.0
+    EfficientShotMinPenetration = 0.33
+
+    // Garder synchro avec DEFENSIVESMOKERANGEMAX dans FileWritersCommon/AmmunitionFileWriter.py
+    DefensiveSmokeRangeMaxGRU = 88
+)

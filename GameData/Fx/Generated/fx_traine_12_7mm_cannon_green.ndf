@@ -1,0 +1,394 @@
+// Ne pas éditer, ce fichier est généré
+
+export fx_traine_12_7mm_cannon_green is SimultaneousActionDeclaration
+(
+    Params =
+    [
+        private parBombTrajectory is TActionAlias( ExpectedType = 'bool' DefaultValue = false ),
+        private parDestination is TActionAlias( ExpectedType = 'float3' DefaultValue = float3[60000,0,0] ),
+        private parFlyDuration is TActionAlias( ExpectedType = 'float' DefaultValue = 2.5 ),
+        private parImpactOnGround is TActionAlias( ExpectedType = 'bool' DefaultValue = true ),
+        private parInitialShotDelay is TActionAlias( ExpectedType = 'float' DefaultValue = 0 ),
+        private parInitialSpeed is TActionAlias( ExpectedType = 'float3' DefaultValue = float3[1000,0,0] ),
+        private parPower is TActionAlias( ExpectedType = 'float' DefaultValue = 1 ),
+        private parShotCount is TActionAlias( ExpectedType = 'int' DefaultValue = 1 ),
+        private parShotOnGround is TActionAlias( ExpectedType = 'bool' DefaultValue = false ),
+        private parTirPhysic is TActionAlias( ExpectedType = 'bool' DefaultValue = true ),
+        private parTirTendu is TActionAlias( ExpectedType = 'bool' DefaultValue = false ),
+        private parWaitBetweenShot is TActionAlias( ExpectedType = 'float' DefaultValue = 0.1 ),
+    ]
+    Actions = ActionList is
+    [
+        TSimultaneousAction
+        (
+            Mobile = nil
+            Actions =
+            [
+                TActionCall
+                (
+                    Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+                    NamedParams = MAP[
+                        ( 'AbsoluteEndPosition', parDestination ),
+                        ( 'ColorModifier', float3[0.007843138,0.5921569,0] ),
+                        ( 'DurationInSec', parFlyDuration ),
+                        ( 'EmissivePowerScale', 3 ),
+                        ( 'FlameTipScale', 1.68 ),
+                        ( 'InitialSpeed', parInitialSpeed ),
+                        ( 'Opacity', 0.5 ),
+                        ( 'RadiusRandom', 0 ),
+                        ( 'TrailWidthScale', 2 ),
+                        ( 'parCurveHeight', 0.1 ),
+                        ( 'parInitialDelay', parInitialShotDelay ),
+                        ( 'parPinImpactOnGround', parImpactOnGround ),
+                        ( 'parPinPower', parPower ),
+                        ( 'parPinShotCount', 1 ),
+                        ( 'parPinShotOnGround', true ),
+                        ( 'parPinWaitBetweenShot', 1 ),
+                        ( 'parPojectileSpeedMult', 1 ),
+                        ( 'parRandomFrequency', 0 ),
+                        ( 'parRandomSize', 0 ),
+                        ( 'parRebondExplosion', 0 ),
+                    ]
+                ),
+                TSequentialAction
+                (Actions =
+                    [
+                        TWaitInSec( Duration = 0.2 ),
+                        TActionCall
+                        (
+                            Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+                            NamedParams = MAP[
+                                ( 'AbsoluteEndPosition', parDestination ),
+                                ( 'ColorModifier', float3[0.007843138,0.5921569,0] ),
+                                ( 'DurationInSec', parFlyDuration ),
+                                ( 'EmissivePowerScale', 3 ),
+                                ( 'FlameTipScale', 1.68 ),
+                                ( 'InitialSpeed', parInitialSpeed ),
+                                ( 'Opacity', 0.5 ),
+                                ( 'RadiusRandom', 0 ),
+                                ( 'TrailWidthScale', 2 ),
+                                ( 'parCurveHeight', 0.1 ),
+                                ( 'parInitialDelay', parInitialShotDelay ),
+                                ( 'parPinImpactOnGround', parImpactOnGround ),
+                                ( 'parPinPower', parPower ),
+                                ( 'parPinShotCount', 1 ),
+                                ( 'parPinShotOnGround', true ),
+                                ( 'parPinWaitBetweenShot', 1 ),
+                                ( 'parPojectileSpeedMult', 1 ),
+                                ( 'parRandomFrequency', 0 ),
+                                ( 'parRandomSize', 0 ),
+                                ( 'parRebondExplosion', 0 ),
+                            ]
+                        ),
+                    ]
+                ),
+                TSequentialAction
+                (Actions =
+                    [
+                        TWaitInSec( Duration = 0.4 ),
+                        TActionCall
+                        (
+                            Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+                            NamedParams = MAP[
+                                ( 'AbsoluteEndPosition', parDestination ),
+                                ( 'ColorModifier', float3[0.007843138,0.5921569,0] ),
+                                ( 'DurationInSec', parFlyDuration ),
+                                ( 'EmissivePowerScale', 3 ),
+                                ( 'FlameTipScale', 1.68 ),
+                                ( 'InitialSpeed', parInitialSpeed ),
+                                ( 'Opacity', 0.5 ),
+                                ( 'RadiusRandom', 0 ),
+                                ( 'TrailWidthScale', 2 ),
+                                ( 'parCurveHeight', 0.1 ),
+                                ( 'parInitialDelay', parInitialShotDelay ),
+                                ( 'parPinImpactOnGround', parImpactOnGround ),
+                                ( 'parPinPower', parPower ),
+                                ( 'parPinShotCount', 1 ),
+                                ( 'parPinShotOnGround', true ),
+                                ( 'parPinWaitBetweenShot', 1 ),
+                                ( 'parPojectileSpeedMult', 1 ),
+                                ( 'parRandomFrequency', 0 ),
+                                ( 'parRandomSize', 0 ),
+                                ( 'parRebondExplosion', 0 ),
+                            ]
+                        ),
+                    ]
+                ),
+                TSequentialAction
+                (Actions =
+                    [
+                        TWaitInSec( Duration = 0.6 ),
+                        TActionCall
+                        (
+                            Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+                            NamedParams = MAP[
+                                ( 'AbsoluteEndPosition', parDestination ),
+                                ( 'ColorModifier', float3[0.007843138,0.5921569,0] ),
+                                ( 'DurationInSec', parFlyDuration ),
+                                ( 'EmissivePowerScale', 3 ),
+                                ( 'FlameTipScale', 1.68 ),
+                                ( 'InitialSpeed', parInitialSpeed ),
+                                ( 'Opacity', 0.5 ),
+                                ( 'RadiusRandom', 0 ),
+                                ( 'TrailWidthScale', 2 ),
+                                ( 'parCurveHeight', 0.1 ),
+                                ( 'parInitialDelay', parInitialShotDelay ),
+                                ( 'parPinImpactOnGround', parImpactOnGround ),
+                                ( 'parPinPower', parPower ),
+                                ( 'parPinShotCount', 1 ),
+                                ( 'parPinShotOnGround', true ),
+                                ( 'parPinWaitBetweenShot', 1 ),
+                                ( 'parPojectileSpeedMult', 1 ),
+                                ( 'parRandomFrequency', 0 ),
+                                ( 'parRandomSize', 0 ),
+                                ( 'parRebondExplosion', 0 ),
+                            ]
+                        ),
+                    ]
+                ),
+                TSequentialAction
+                (Actions =
+                    [
+                        TWaitInSec( Duration = 0.8 ),
+                        TActionCall
+                        (
+                            Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+                            NamedParams = MAP[
+                                ( 'AbsoluteEndPosition', parDestination ),
+                                ( 'ColorModifier', float3[0.007843138,0.5921569,0] ),
+                                ( 'DurationInSec', parFlyDuration ),
+                                ( 'EmissivePowerScale', 3 ),
+                                ( 'FlameTipScale', 1.68 ),
+                                ( 'InitialSpeed', parInitialSpeed ),
+                                ( 'Opacity', 0.5 ),
+                                ( 'RadiusRandom', 0 ),
+                                ( 'TrailWidthScale', 2 ),
+                                ( 'parCurveHeight', 0.1 ),
+                                ( 'parInitialDelay', parInitialShotDelay ),
+                                ( 'parPinImpactOnGround', parImpactOnGround ),
+                                ( 'parPinPower', parPower ),
+                                ( 'parPinShotCount', 1 ),
+                                ( 'parPinShotOnGround', true ),
+                                ( 'parPinWaitBetweenShot', 1 ),
+                                ( 'parPojectileSpeedMult', 1 ),
+                                ( 'parRandomFrequency', 0 ),
+                                ( 'parRandomSize', 0 ),
+                                ( 'parRebondExplosion', 0 ),
+                            ]
+                        ),
+                    ]
+                ),
+                TSequentialAction
+                (Actions =
+                    [
+                        TWaitInSec( Duration = 1.0 ),
+                        TActionCall
+                        (
+                            Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+                            NamedParams = MAP[
+                                ( 'AbsoluteEndPosition', parDestination ),
+                                ( 'ColorModifier', float3[0.007843138,0.5921569,0] ),
+                                ( 'DurationInSec', parFlyDuration ),
+                                ( 'EmissivePowerScale', 3 ),
+                                ( 'FlameTipScale', 1.68 ),
+                                ( 'InitialSpeed', parInitialSpeed ),
+                                ( 'Opacity', 0.5 ),
+                                ( 'RadiusRandom', 0 ),
+                                ( 'TrailWidthScale', 2 ),
+                                ( 'parCurveHeight', 0.1 ),
+                                ( 'parInitialDelay', parInitialShotDelay ),
+                                ( 'parPinImpactOnGround', parImpactOnGround ),
+                                ( 'parPinPower', parPower ),
+                                ( 'parPinShotCount', 1 ),
+                                ( 'parPinShotOnGround', true ),
+                                ( 'parPinWaitBetweenShot', 1 ),
+                                ( 'parPojectileSpeedMult', 1 ),
+                                ( 'parRandomFrequency', 0 ),
+                                ( 'parRandomSize', 0 ),
+                                ( 'parRebondExplosion', 0 ),
+                            ]
+                        ),
+                    ]
+                ),
+                TSequentialAction
+                (Actions =
+                    [
+                        TWaitInSec( Duration = 1.2 ),
+                        TActionCall
+                        (
+                            Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+                            NamedParams = MAP[
+                                ( 'AbsoluteEndPosition', parDestination ),
+                                ( 'ColorModifier', float3[0.007843138,0.5921569,0] ),
+                                ( 'DurationInSec', parFlyDuration ),
+                                ( 'EmissivePowerScale', 3 ),
+                                ( 'FlameTipScale', 1.68 ),
+                                ( 'InitialSpeed', parInitialSpeed ),
+                                ( 'Opacity', 0.5 ),
+                                ( 'RadiusRandom', 0 ),
+                                ( 'TrailWidthScale', 2 ),
+                                ( 'parCurveHeight', 0.1 ),
+                                ( 'parInitialDelay', parInitialShotDelay ),
+                                ( 'parPinImpactOnGround', parImpactOnGround ),
+                                ( 'parPinPower', parPower ),
+                                ( 'parPinShotCount', 1 ),
+                                ( 'parPinShotOnGround', true ),
+                                ( 'parPinWaitBetweenShot', 1 ),
+                                ( 'parPojectileSpeedMult', 1 ),
+                                ( 'parRandomFrequency', 0 ),
+                                ( 'parRandomSize', 0 ),
+                                ( 'parRebondExplosion', 0 ),
+                            ]
+                        ),
+                    ]
+                ),
+                TSequentialAction
+                (Actions =
+                    [
+                        TWaitInSec( Duration = 1.4 ),
+                        TActionCall
+                        (
+                            Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+                            NamedParams = MAP[
+                                ( 'AbsoluteEndPosition', parDestination ),
+                                ( 'ColorModifier', float3[0.007843138,0.5921569,0] ),
+                                ( 'DurationInSec', parFlyDuration ),
+                                ( 'EmissivePowerScale', 3 ),
+                                ( 'FlameTipScale', 1.68 ),
+                                ( 'InitialSpeed', parInitialSpeed ),
+                                ( 'Opacity', 0.5 ),
+                                ( 'RadiusRandom', 0 ),
+                                ( 'TrailWidthScale', 2 ),
+                                ( 'parCurveHeight', 0.1 ),
+                                ( 'parInitialDelay', parInitialShotDelay ),
+                                ( 'parPinImpactOnGround', parImpactOnGround ),
+                                ( 'parPinPower', parPower ),
+                                ( 'parPinShotCount', 1 ),
+                                ( 'parPinShotOnGround', true ),
+                                ( 'parPinWaitBetweenShot', 1 ),
+                                ( 'parPojectileSpeedMult', 1 ),
+                                ( 'parRandomFrequency', 0 ),
+                                ( 'parRandomSize', 0 ),
+                                ( 'parRebondExplosion', 0 ),
+                            ]
+                        ),
+                    ]
+                ),
+                TSequentialAction
+                (Actions =
+                    [
+                        TWaitInSec( Duration = 1.6 ),
+                        TActionCall
+                        (
+                            Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+                            NamedParams = MAP[
+                                ( 'AbsoluteEndPosition', parDestination ),
+                                ( 'ColorModifier', float3[0.007843138,0.5921569,0] ),
+                                ( 'DurationInSec', parFlyDuration ),
+                                ( 'EmissivePowerScale', 3 ),
+                                ( 'FlameTipScale', 1.68 ),
+                                ( 'InitialSpeed', parInitialSpeed ),
+                                ( 'Opacity', 0.5 ),
+                                ( 'RadiusRandom', 0 ),
+                                ( 'TrailWidthScale', 2 ),
+                                ( 'parCurveHeight', 0.1 ),
+                                ( 'parInitialDelay', parInitialShotDelay ),
+                                ( 'parPinImpactOnGround', parImpactOnGround ),
+                                ( 'parPinPower', parPower ),
+                                ( 'parPinShotCount', 1 ),
+                                ( 'parPinShotOnGround', true ),
+                                ( 'parPinWaitBetweenShot', 1 ),
+                                ( 'parPojectileSpeedMult', 1 ),
+                                ( 'parRandomFrequency', 0 ),
+                                ( 'parRandomSize', 0 ),
+                                ( 'parRebondExplosion', 0 ),
+                            ]
+                        ),
+                    ]
+                ),
+                TSequentialAction
+                (Actions =
+                    [
+                        TWaitInSec( Duration = 1.8 ),
+                        TActionCall
+                        (
+                            Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+                            NamedParams = MAP[
+                                ( 'AbsoluteEndPosition', parDestination ),
+                                ( 'ColorModifier', float3[0.007843138,0.5921569,0] ),
+                                ( 'DurationInSec', parFlyDuration ),
+                                ( 'EmissivePowerScale', 3 ),
+                                ( 'FlameTipScale', 1.68 ),
+                                ( 'InitialSpeed', parInitialSpeed ),
+                                ( 'Opacity', 0.5 ),
+                                ( 'RadiusRandom', 0 ),
+                                ( 'TrailWidthScale', 2 ),
+                                ( 'parCurveHeight', 0.1 ),
+                                ( 'parInitialDelay', parInitialShotDelay ),
+                                ( 'parPinImpactOnGround', parImpactOnGround ),
+                                ( 'parPinPower', parPower ),
+                                ( 'parPinShotCount', 1 ),
+                                ( 'parPinShotOnGround', true ),
+                                ( 'parPinWaitBetweenShot', 1 ),
+                                ( 'parPojectileSpeedMult', 1 ),
+                                ( 'parRandomFrequency', 0 ),
+                                ( 'parRandomSize', 0 ),
+                                ( 'parRebondExplosion', 0 ),
+                            ]
+                        ),
+                    ]
+                ),
+				TSequentialAction
+                (Actions =
+                    [
+                        TWaitInSec( Duration = 2.0 ),
+                        TActionCall
+                        (
+                            Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+                            NamedParams = MAP[
+                                ( 'AbsoluteEndPosition', parDestination ),
+                                ( 'ColorModifier', float3[0.007843138,0.5921569,0] ),
+                                ( 'DurationInSec', parFlyDuration ),
+                                ( 'EmissivePowerScale', 3 ),
+                                ( 'FlameTipScale', 1.68 ),
+                                ( 'InitialSpeed', parInitialSpeed ),
+                                ( 'Opacity', 0.5 ),
+                                ( 'RadiusRandom', 0 ),
+                                ( 'TrailWidthScale', 2 ),
+                                ( 'parCurveHeight', 0.1 ),
+                                ( 'parInitialDelay', parInitialShotDelay ),
+                                ( 'parPinImpactOnGround', parImpactOnGround ),
+                                ( 'parPinPower', parPower ),
+                                ( 'parPinShotCount', 1 ),
+                                ( 'parPinShotOnGround', true ),
+                                ( 'parPinWaitBetweenShot', 1 ),
+                                ( 'parPojectileSpeedMult', 1 ),
+                                ( 'parRandomFrequency', 0 ),
+                                ( 'parRandomSize', 0 ),
+                                ( 'parRebondExplosion', 0 ),
+                            ]
+                        ),
+                    ]
+                ),
+                TActionCall
+                (
+                    Action = $/VFX_Bank/Dummy_Traine
+                    NamedParams = MAP[
+                        ( 'parDummyBombTrajectory', parBombTrajectory ),
+                        ( 'parDummyDestination', parDestination ),
+                        ( 'parDummyFlyDuration', parFlyDuration ),
+                        ( 'parDummyImpactOnGround', parImpactOnGround ),
+                        ( 'parDummyInitialSpeed', parInitialSpeed ),
+                        ( 'parDummyPower', parPower ),
+                        ( 'parDummyShotCount', parShotCount ),
+                        ( 'parDummyShotOnGround', parShotOnGround ),
+                        ( 'parDummyTirPhysic', parTirPhysic ),
+                        ( 'parDummyTirTendu', parTirTendu ),
+                        ( 'parDummyTraineInitialShotDelay', parInitialShotDelay ),
+                        ( 'parDummyWaitBetweenShot', parWaitBetweenShot ),
+                    ]
+                ),
+            ]
+        ),
+    ]
+)

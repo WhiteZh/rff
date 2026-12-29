@@ -1,0 +1,133 @@
+WargameMatchSetupConstantes is TWargameMatchSetupTunableConstante
+(
+    // /!\ MERCI DE RESPECTER L'ORDRE ALPHABETIQUE !
+    // Par catégories puis par constante.
+
+    // 0 is No Time Limit
+    TimeLimitTable = [60, 90, 120, 180, 240, 300, 0]
+    DefaultTimeLimitInMinutes = 120
+
+//--------------------------- Constantes Conquest ---------------------------------------//
+
+    DefaultMoneyWinPerAllianceRateInConquestMode = 3 // medium
+    TimeBeforeEarningConquestPoints = 1.5 // en secondes
+
+    // Tokens de localisation pour le niveau d'income
+    //                                            none         very_low     low         medium      high         very_high
+    MoneyWinLocalisationTokensInConquestMode = [ 'CONQ_NONE', 'CONQ_VLOW', 'CONQ_LOW', 'CONQ_MED', 'CONQ_HIGH', 'CONQ_VHIGH' ]
+
+    // Multiplicateur de points de commandement gagnes par joueur par période de TimeBeforeEarningCommandPoints en mode conquete
+    //                                   none  very_low    low   medium   high    very_high
+    MoneyWinPerAllianceInConquestMode = [0,		0.5,	0.7,	1.0,	1.5,	2.0]
+
+    ConquestPossibleScores =
+    [
+        1500,
+        3000,
+        4500,
+		6000,
+		9000,
+		12000,
+		15000,
+		20000,
+    ]
+
+    CoeffMoneyMaxIfUsingUpkeep = 1.0
+
+//-------------------------- Constantes Economy -----------------------------------------//
+
+    BaseIncome = MAP
+    [
+        (ECombatRule/NotSpecified,   0),
+        (ECombatRule/Conquest,       100),
+        (ECombatRule/Destruction,    100),
+    ]
+    DefaultIncomeMultiplierIndex    = 3 // normal
+    //                  none   very_low   low      normal    high     very_high
+    IncomeMultiplier = [0,		0.5,	0.7,	1.0,	1.5,	2.0]
+    TimeBeforeEarningCommandPointsSkirmish = MAP
+    [
+        (ECombatRule/NotSpecified,   60.0),
+        (ECombatRule/Conquest,       60.0),
+        (ECombatRule/Destruction,    60.0),
+    ]
+	TimeBeforeEarningCommandPointsStrategicBattleground = 60.0
+
+    TimeBeforeEarningCommandPointsFactorToAddByNbPlayers = //Facteur de TimeBeforeEarningCommandPoints à ajouter selon des paliers de joueurs
+                [
+                    (10,    0.1), // à partir de 10 joueurs, 10% de délai pour l'income
+                    (20,    0.3)  // à partir de 20 joueurs, 30% de délai pour l'income
+                ]
+
+//--------------------------- Constantes Destruction ---------------------------------------//
+
+    DefaultIncomeMultiplierIndexInDestructionMode = 3 // medium
+
+    // Tokens de localisation pour le niveau d'income
+    //                                            none         very_low     low         medium
+    IncomeMultiplierTokensInDestructionMode = [ 'CONQ_NONE', 'CONQ_VLOW', 'CONQ_LOW', 'CONQ_MED']
+
+    // Multiplicateur de points de commandement gagnes par joueur par période de TimeBeforeEarningCommandPoints en mode conquete
+    //                                   none  very_low    low   medium
+    IncomeMultiplierInDestructionMode = [  0,      0.5,   0.75,      1]
+
+//------------------------ Constantes Lobby ---------------------------------------//
+
+    ConquestPointsDefaultIndex = 1 //Indice dans ConquestPossibleScores
+    DefaultArgentInitial = 3000
+    ArgentInitialSetting =
+    [
+        500,
+        1000,
+        1500,
+        2000,
+        2500,
+        3000,
+		4000,
+		5000,
+    ]
+
+    DefaultDestructionScoreToReachSetting =
+    [
+        3000,
+        4000,
+        5000,
+        6000,
+        8000,
+		10000,
+		12000,
+        0,
+    ]
+
+    ArgentInitialMinimumPourGererLIA = 250
+    VictoryTypeDestructionLevelsTable = MAP
+    [
+        // Syntaxe :
+        // (Argent Initial Courant, [liste des valeurs de scoreToReach possibles pour cette valeur d'argent initial avec 0 signifiant Total Destruction]),
+        //Toute nouvelle valeur d'ArgentInitial doit apparaitre dans VictoryTypeDestructionLevelsTable du fichier GDConstantes.ndf
+        (500,  [3000, 4000, 5000, 6000, 8000, 10000, 12000, 0]),
+        (1000, [3000, 4000, 5000, 6000, 8000, 10000, 12000, 0]),
+        (1500, [3000, 4000, 5000, 6000, 8000, 10000, 12000, 0]),
+        (2000, [3000, 4000, 5000, 6000, 8000, 10000, 12000, 0]),
+        (2500, [3000, 4000, 5000, 6000, 8000, 10000, 12000, 0]),
+        (3000, [3000, 4000, 5000, 6000, 8000, 10000, 12000, 0]),
+		(4000, [3000, 4000, 5000, 6000, 8000, 10000, 12000, 0]),
+        (5000, [3000, 4000, 5000, 6000, 8000, 10000, 12000, 0]),
+    ]
+
+    UpkeepPercentAvailableSettings =
+    [
+        0,
+		1,
+        2,
+		3,
+        4,
+		5,
+		6,
+		7,
+		8,
+		9,
+		10
+    ]
+    UpkeepPercentDefaultSetting = 2
+)

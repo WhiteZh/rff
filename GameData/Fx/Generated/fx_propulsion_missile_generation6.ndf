@@ -1,0 +1,100 @@
+// Ne pas éditer, ce fichier est généré
+
+export fx_propulsion_missile_generation6 is SimultaneousActionDeclaration
+(
+    Params =
+    [
+        private parFlyDuration is TActionAlias( ExpectedType = 'float' DefaultValue = 30 ),
+    ]
+    Actions = ActionList is
+    [
+        TSimultaneousAction
+        (
+            Mobile = nil
+            Actions =
+            [
+                TActionCall
+                (
+                    Action = $/VFX_Bank/BANK_Light_Fade_Simple
+                    NamedParams = MAP[
+                        ( 'parColor', float3[1.0,0.45,0.05] ),
+                        ( 'parDuration', parFlyDuration ),
+                        ( 'parDurationRatio', 0.5 ),
+                        ( 'parHeight', 850 ),
+                        ( 'parOpacity', 0.2 ),
+                        ( 'parSizeLBU', 80 ),
+                    ]
+                ),
+				TActionCall
+                    (
+                        Action = $/VFX_Bank/FX_BANK_Rocket_Fire_Simple
+                        NamedParams = MAP[
+                            ( 'DurationInSec', parFlyDuration ),
+                            ( 'parLength', 50 ),
+                            ( 'parOpacity', 3 ),
+                            ( 'parStopSpawnerRatio', 0.1 ),
+                            ( 'parWidth', 8.0 ),
+                        ]
+                    ),
+                TActionCall
+                (
+                    Action = $/VFX_Bank/BANK_Propulsion_Missile_Simple
+                    NamedParams = MAP[
+                        ( 'parDisableFlame', false ),
+                        ( 'parDisableLight', false ),
+                        ( 'parDisableSFX', false ),
+                        ( 'parFlameColorMultiplier', 20 ),
+                        ( 'parFlameFrequency', 20 ),
+                        ( 'parFlameIntensity', 1 ),
+                        ( 'parFlameOffset', -100 ),
+                        ( 'parFlameOpacity', 0 ),
+                        ( 'parFlameSize', 600 ),
+                        ( 'parFlameStretch', 3 ),
+                        ( 'parLightColor', float3[1.0,0.65,0.05] ),
+                        ( 'parLightPower', 1 ),
+                        ( 'parLightPowerJittering', 0.1 ),
+                        ( 'parLightSize', 800 ),
+                        ( 'parLightSizeJittering', 0.5 ),
+                        ( 'parSFXId', 2 ),
+                    ]
+                ),
+				TActionCall
+				(
+					Action = $/VFX_Bank/Smoke_Trail_Continuous_Simple
+					NamedParams = MAP[
+						( 'parColor1', float3[1.0,0.65,0.05] ),
+						( 'parColor2', float3[1.0,0.55,0.05] ),
+						( 'parColor3', float3[1.0,0.45,0.05] ),
+						( 'parColorKey1', 0.33 ),
+						( 'parColorKey2', 0.66 ),
+						( 'parDistance', 100 ),
+						( 'parOpacity', 1 ),
+						( 'parSize1', 800 ),
+						( 'parSize2', 0 ),
+						( 'parSmokeDuration', 0.1 ),
+					]
+				),
+				TActionCall
+				(
+					Action = $/VFX_Bank/Smoke_Trail_Simple
+					NamedParams = MAP[
+						( 'DurationInSec', parFlyDuration ),
+						( 'parColor1', float3[1.0,0.45,0.05] ),
+						( 'parColor2', float3[0.5,0.5,0.5] ),
+						( 'parColor3', float3[0.4,0.4,0.4] ),
+						( 'parColorKey1', 0.33 ),
+						( 'parColorKey2', 0.66 ),
+						( 'parDispersion', 50 ),
+						( 'parDistance', 100 ),
+						( 'parLifeDuration', 1 ),
+						( 'parOpacity', 0.8 ),
+						( 'parSize1', 2000 ),
+						( 'parSize2', 4000 ),
+						( 'parStopSpawnerRatio', 1 ),
+					]
+				),
+                TWaitInSec( Duration = 1),
+            ]
+        ),
+    ]
+)

@@ -1,0 +1,518 @@
+// Ne pas éditer, ce fichier est généré par SmokeDescriptorFileWriter_Specific
+
+
+export Descriptor_Smoke_Fumi105mm is TEntityDescriptor
+(
+    World        = WorldIndices_Smokes
+    DescriptorId       = GUID:{e5616293-0f25-4b4d-b1f8-29953bd95a92}
+    ClassNameForDebug  = 'Smoke_Fumi105mm'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ~/SmokePositionModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorSmoke_Depiction
+            (
+                Radius  = 35 * 26 * 2.83
+                Height  = 35 * 26 * 2.83
+                Density = 0.5
+            ))
+            DefaultVisibility  = True
+        ),
+        TSmokeModuleDescriptor
+        (
+            AltitudeGRU       = 35
+            TimeToLive     = 70
+            RadiusGRU         = 35
+            Terrain        = ~/ETerrainType/MediumSmoke
+        ),
+    ]
+)
+export Descriptor_Smoke_Gas is TEntityDescriptor
+(
+    World        = WorldIndices_Smokes
+    DescriptorId       = GUID:{7b78c972-c672-407d-b70a-f7f457993844}
+    ClassNameForDebug  = 'Smoke_Gas'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ~/SmokePositionModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorGas_Depiction
+            (
+                Radius  = 60 * 26 * 2.83
+                Height  = 60 * 26 * 2.83
+                Density = 0.1
+            ))
+            DefaultVisibility  = True
+        ),
+        TSmokeModuleDescriptor
+        (
+            AltitudeGRU       = 60
+            TimeToLive     = 120
+            RadiusGRU         = 60
+            Terrain        = ~/ETerrainType/MediumSmoke
+        ),
+    ]
+)
+export Descriptor_Smoke_Fumi120mm is TEntityDescriptor
+(
+    World        = WorldIndices_Smokes
+    DescriptorId       = GUID:{7ba8c9e2-c632-408d-ba0a-f9f457893844}
+    ClassNameForDebug  = 'Smoke_Fumi120mm'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ~/SmokePositionModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorSmoke_Depiction
+            (
+                Radius  = 30 * 26 * 2.83
+                Height  = 30 * 26 * 2.83
+                Density = 0.5
+            ))
+            DefaultVisibility  = True
+        ),
+        TSmokeModuleDescriptor
+        (
+            AltitudeGRU       = 30
+            TimeToLive     = 60
+            RadiusGRU         = 30
+            Terrain        = ~/ETerrainType/MediumSmoke
+        ),
+    ]
+)
+export Descriptor_Smoke_Fumi120mm_mortier is TEntityDescriptor
+(
+    World        = WorldIndices_Smokes
+    DescriptorId       = GUID:{cdb0f2c0-dc16-4584-8192-e4debf9dbd7a}
+    ClassNameForDebug  = 'Smoke_Fumi120mm_mortier'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ~/SmokePositionModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorSmoke_Depiction
+            (
+                Radius  = 30 * 26 * 2.83
+                Height  = 30 * 26 * 2.83
+                Density = 0.5
+            ))
+            DefaultVisibility  = True
+        ),
+        TSmokeModuleDescriptor
+        (
+            AltitudeGRU       = 30
+            TimeToLive     = 60
+            RadiusGRU         = 30
+            Terrain        = ~/ETerrainType/MediumSmoke
+        ),
+    ]
+)
+export Descriptor_Smoke_Fumi122mm is TEntityDescriptor
+(
+    World        = WorldIndices_Smokes
+    DescriptorId       = GUID:{01182f52-f8eb-4b45-822e-6b83f3ce0822}
+    ClassNameForDebug  = 'Smoke_Fumi122mm'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ~/SmokePositionModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorSmoke_Depiction
+            (
+                Radius  = 40 * 26 * 2.83
+                Height  = 40 * 26 * 2.83
+                Density = 0.5
+            ))
+            DefaultVisibility  = True
+        ),
+        TSmokeModuleDescriptor
+        (
+            AltitudeGRU       = 40
+            TimeToLive     = 80
+            RadiusGRU         = 40
+            Terrain        = ~/ETerrainType/MediumSmoke
+        ),
+    ]
+)
+export Descriptor_Smoke_Fumi152mm is TEntityDescriptor
+(
+    World        = WorldIndices_Smokes
+    DescriptorId       = GUID:{96d317ae-5de8-46ca-a6e0-53fd6c521f60}
+    ClassNameForDebug  = 'Smoke_Fumi152mm'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ~/SmokePositionModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorSmoke_Depiction
+            (
+                Radius  = 45 * 26 * 2.83
+                Height  = 45 * 26 * 2.83
+                Density = 0.5
+            ))
+            DefaultVisibility  = True
+        ),
+        TSmokeModuleDescriptor
+        (
+            AltitudeGRU       = 45
+            TimeToLive     = 90
+            RadiusGRU         = 45
+            Terrain        = ~/ETerrainType/MediumSmoke
+        ),
+    ]
+)
+export Descriptor_Smoke_Fumi155mm is TEntityDescriptor
+(
+    World        = WorldIndices_Smokes
+    DescriptorId       = GUID:{37da1e51-375c-44c7-b95e-ea0b6b3720c2}
+    ClassNameForDebug  = 'Smoke_Fumi155mm'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ~/SmokePositionModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorSmoke_Depiction
+            (
+                Radius  = 45 * 26 * 2.83
+                Height  = 45 * 26 * 2.83
+                Density = 0.5
+            ))
+            DefaultVisibility  = True
+        ),
+        TSmokeModuleDescriptor
+        (
+            AltitudeGRU       = 45
+            TimeToLive     = 90
+            RadiusGRU         = 45
+            Terrain        = ~/ETerrainType/MediumSmoke
+        ),
+    ]
+)
+export Descriptor_Smoke_Fumi203mm is TEntityDescriptor
+(
+    World        = WorldIndices_Smokes
+    DescriptorId       = GUID:{b39be779-537c-48d2-a09c-3a8e0bca6bc3}
+    ClassNameForDebug  = 'Smoke_Fumi203mm'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ~/SmokePositionModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorSmoke_Depiction
+            (
+                Radius  = 60 * 26 * 2.83
+                Height  = 60 * 26 * 2.83
+                Density = 0.5
+            ))
+            DefaultVisibility  = True
+        ),
+        TSmokeModuleDescriptor
+        (
+            AltitudeGRU       = 60
+            TimeToLive     = 120
+            RadiusGRU         = 60
+            Terrain        = ~/ETerrainType/MediumSmoke
+        ),
+    ]
+)
+export Descriptor_Smoke_Fumi60mm is TEntityDescriptor
+(
+    World        = WorldIndices_Smokes
+    DescriptorId       = GUID:{9e5cbce4-64d7-47a6-a968-004e3cf94faf}
+    ClassNameForDebug  = 'Smoke_Fumi60mm'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ~/SmokePositionModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorSmoke_Depiction
+            (
+                Radius  = 20 * 26 * 2.83
+                Height  = 20 * 26 * 2.83
+                Density = 0.5
+            ))
+            DefaultVisibility  = True
+        ),
+        TSmokeModuleDescriptor
+        (
+            AltitudeGRU       = 20
+            TimeToLive     = 40
+            RadiusGRU         = 20
+            Terrain        = ~/ETerrainType/MediumSmoke
+        ),
+    ]
+)
+export Descriptor_Smoke_Fumi81mm is TEntityDescriptor
+(
+    World        = WorldIndices_Smokes
+    DescriptorId       = GUID:{af22ca6f-2562-479a-bcdf-eedab4359bdb}
+    ClassNameForDebug  = 'Smoke_Fumi81mm'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ~/SmokePositionModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorSmoke_Depiction
+            (
+                Radius  = 25 * 26 * 2.83
+                Height  = 25 * 26 * 2.83
+                Density = 0.5
+            ))
+            DefaultVisibility  = True
+        ),
+        TSmokeModuleDescriptor
+        (
+            AltitudeGRU       = 25
+            TimeToLive     = 50
+            RadiusGRU         = 25
+            Terrain        = ~/ETerrainType/MediumSmoke
+        ),
+    ]
+)
+export Descriptor_Smoke_Fumi_smoke_grenade is TEntityDescriptor
+(
+    World        = WorldIndices_Smokes
+    DescriptorId       = GUID:{624a3481-61a2-400f-8f85-0347c6be64bc}
+    ClassNameForDebug  = 'Smoke_Fumi_smoke_grenade'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ~/SmokePositionModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorSmoke_Depiction
+            (
+                Radius  = 20 * 26 * 2.83
+                Height  = 20 * 26 * 2.83
+                Density = 0.5
+            ))
+            DefaultVisibility  = True
+        ),
+        TSmokeModuleDescriptor
+        (
+            AltitudeGRU       = 20
+            TimeToLive     = 40
+            RadiusGRU         = 20
+            Terrain        = ~/ETerrainType/MediumSmoke
+        ),
+    ]
+)
+export Descriptor_Smoke_WPMoyen is TEntityDescriptor
+(
+    World        = WorldIndices_Smokes
+    DescriptorId       = GUID:{949b283b-2bc7-424c-a115-49417f57842a}
+    ClassNameForDebug  = 'Smoke_FumiNapalm_WP'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ~/SmokePositionModuleDescriptor,
+		TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorSmoke_Depiction
+            (
+                Radius  = 15 * 26 * 2.83
+                Height  = 15 * 26 * 2.83
+                Density = 0.5
+            ))
+            DefaultVisibility  = True
+        ),
+        TSmokeModuleDescriptor
+        (
+            AltitudeGRU       = 45
+            TimeToLive     = 60
+            RadiusGRU         = 15
+            Terrain        = ~/ETerrainType/MediumSmoke
+        ),
+    ]
+)
+export Descriptor_Smoke_WPLeger is TEntityDescriptor
+(
+    World        = WorldIndices_Smokes
+    DescriptorId       = GUID:{94a281ba-453b-46e0-bde6-950db557e0da}
+    ClassNameForDebug  = 'Smoke_FumiNapalmleger_WP'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ~/SmokePositionModuleDescriptor,
+		TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorSmoke_Depiction
+            (
+                Radius  = 10 * 26 * 2.83
+                Height  = 10 * 26 * 2.83
+                Density = 0.5
+            ))
+            DefaultVisibility  = True
+        ),
+        TSmokeModuleDescriptor
+        (
+            AltitudeGRU       = 30
+            TimeToLive     = 60
+            RadiusGRU         = 10
+            Terrain        = ~/ETerrainType/MediumSmoke
+        ),
+    ]
+)
+export Descriptor_Smoke_WPLourd is TEntityDescriptor
+(
+    World        = WorldIndices_Smokes
+    DescriptorId       = GUID:{b4ffe021-e8ed-4749-b7c3-3e2a8d38d62a}
+    ClassNameForDebug  = 'Smoke_FumiNapalmlourd_WP'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ~/SmokePositionModuleDescriptor,
+		TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorSmoke_Depiction
+            (
+                Radius  = 20 * 26 * 2.83
+                Height  = 20 * 26 * 2.83
+                Density = 0.5
+            ))
+            DefaultVisibility  = True
+        ),
+        TSmokeModuleDescriptor
+        (
+            AltitudeGRU       = 60
+            TimeToLive     = 60
+            RadiusGRU         = 20
+            Terrain        = ~/ETerrainType/MediumSmoke
+        ),
+    ]
+)
+export Descriptor_Smoke_FumiIncendie is TEntityDescriptor
+(
+    World        = WorldIndices_Smokes
+    DescriptorId       = GUID:{56dbd528-b47c-41c8-a36b-9c5ad964b8b3}
+    ClassNameForDebug  = 'Smoke_FumiIncendie'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ~/SmokePositionModuleDescriptor,
+		TSmokeModuleDescriptor
+        (
+            AltitudeGRU       = 15
+            TimeToLive     = 300
+            RadiusGRU         = 5
+            Terrain        = ~/ETerrainType/MediumSmoke
+        ),
+    ]
+)
+export Descriptor_Smoke_WPFumiIncendie is TEntityDescriptor
+(
+    World        = WorldIndices_Smokes
+    DescriptorId       = GUID:{2642d428-b475-41c5-536b-9c53d964b833}
+    ClassNameForDebug  = 'Smoke_WPFumiIncendie'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ~/SmokePositionModuleDescriptor,
+		TSmokeModuleDescriptor
+        (
+            AltitudeGRU       = 15
+            TimeToLive     = 60
+            RadiusGRU         = 5
+            Terrain        = ~/ETerrainType/MediumSmoke
+        ),
+    ]
+)
+export Descriptor_Smoke_FumiNapalm is TEntityDescriptor
+(
+    World        = WorldIndices_Smokes
+    DescriptorId       = GUID:{949b283b-2bc7-424c-a115-49417f578420}
+    ClassNameForDebug  = 'Smoke_FumiNapalm'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ~/SmokePositionModuleDescriptor,
+        TSmokeModuleDescriptor
+        (
+            AltitudeGRU       = 45
+            TimeToLive     = 300
+            RadiusGRU         = 10
+            Terrain        = ~/ETerrainType/MediumSmoke
+        ),
+    ]
+)
+export Descriptor_Smoke_FumiNapalmleger is TEntityDescriptor
+(
+    World        = WorldIndices_Smokes
+    DescriptorId       = GUID:{94a281ba-453b-46e0-bde6-950db557e0d4}
+    ClassNameForDebug  = 'Smoke_FumiNapalmleger'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ~/SmokePositionModuleDescriptor,
+        TSmokeModuleDescriptor
+        (
+            AltitudeGRU       = 30
+            TimeToLive     = 300
+            RadiusGRU         = 10
+            Terrain        = ~/ETerrainType/MediumSmoke
+        ),
+    ]
+)
+export Descriptor_Smoke_FumiNapalmlourd is TEntityDescriptor
+(
+    World        = WorldIndices_Smokes
+    DescriptorId       = GUID:{b4ffe021-e8ed-4749-b7c3-3e2a8d38d623}
+    ClassNameForDebug  = 'Smoke_FumiNapalmlourd'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ~/SmokePositionModuleDescriptor,
+        TSmokeModuleDescriptor
+        (
+            AltitudeGRU       = 60
+            TimeToLive     = 300
+            RadiusGRU         = 20
+            Terrain        = ~/ETerrainType/MediumSmoke
+        ),
+    ]
+)

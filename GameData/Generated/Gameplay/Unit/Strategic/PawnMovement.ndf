@@ -1,0 +1,51 @@
+// Ne pas éditer, ce fichier est généré par PawnMovementFileWriter
+
+
+export StrategicMovementDescriptor_aerial is TStrategicMovementModuleDescriptor
+(
+    MaxSpeed = 827.826240001732 //1209.44986092
+    NormalTerrainAPConsumptionModifier = 0.68446511653
+    SpeedReducerTerrainAPConsumptionModifier = 1.36893023308
+    RoadAPConsumptionModifier = 0.8
+    ConsumeAPOnMove = False
+)
+export StrategicMovementDescriptor_helico is TStrategicMovementModuleDescriptor
+(
+    MaxSpeed = 82.9231717489268 //121.150325627
+    NormalTerrainAPConsumptionModifier = 0.68446511653
+    SpeedReducerTerrainAPConsumptionModifier = 0.68446511653
+    RoadAPConsumptionModifier = 0.68446511653
+    ConsumeAPOnMove = True
+)
+export StrategicMovementDescriptor_helico_inf is TStrategicMovementModuleDescriptor
+(
+    MaxSpeed = 82.9231717489268 //121.150325627
+    NormalTerrainAPConsumptionModifier = 1.02669767481
+    SpeedReducerTerrainAPConsumptionModifier = 1.02669767481
+    RoadAPConsumptionModifier = 1.02669767481
+    ConsumeAPOnMove = True
+)
+export StrategicMovementDescriptor_howitzer is TStrategicMovementModuleDescriptor
+(
+    MaxSpeed = 198.640818201113 //290.213209412
+    NormalTerrainAPConsumptionModifier = 1.36893023308
+    SpeedReducerTerrainAPConsumptionModifier = 2.73786046615
+    RoadAPConsumptionModifier = 0.68446511653
+    ConsumeAPOnMove = True
+)
+export StrategicMovementDescriptor_mecanized is TStrategicMovementModuleDescriptor
+(
+    MaxSpeed = 82.9231717489268 //121.150325627
+    NormalTerrainAPConsumptionModifier = 1.36893023308
+    SpeedReducerTerrainAPConsumptionModifier = 2.73786046615
+    RoadAPConsumptionModifier = 0.68446511653
+    ConsumeAPOnMove = True
+)
+export StrategicMovementDescriptor_montagne is TStrategicMovementModuleDescriptor
+(
+    MaxSpeed = 82.9231717489268 //121.150325627
+    NormalTerrainAPConsumptionModifier = 1.36893023308
+    SpeedReducerTerrainAPConsumptionModifier = 1.36893023308
+    RoadAPConsumptionModifier = 0.68446511653
+    ConsumeAPOnMove = True
+)

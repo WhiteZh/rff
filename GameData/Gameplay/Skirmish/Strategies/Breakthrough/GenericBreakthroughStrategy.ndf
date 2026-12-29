@@ -1,0 +1,59 @@
+//-------------------------------------------------------------------------
+//----------------------------- STRATEGY ----------------------------------
+//-------------------------------------------------------------------------
+// Delegates to VeryHardStrategy behavior.
+// GenBT_Choose_Strategy and role conditions are kept for
+// AutoDeployBreakthroughStrategy compatibility.
+//-------------------------------------------------------------------------
+export GenericBreakthroughStrategy is TIAGeneralStrategy
+(
+    StrategyName = "GenBTAI"
+    FirstGenerator = ~/VHard_Choose_Strategy
+    TransitionList =
+    [
+        ~/VHard_Transition_StartToPhaseCommand,
+        ~/VHard_Transition_StartToGeneric,
+        ~/VHard_Transition_DeployToCommandPhase,
+        ~/VHard_Transition_CommandPhaseToLastHope,
+        ~/VHard_Transition_LastHopeToConsolidation,
+        ~/VHard_Transition_ConsolidationToLastHope,
+        ~/VHard_Transition_ConsolidationToDefensive,
+        ~/VHard_Transition_DefensiveToConsolidation,
+    ]
+)
+
+//-------------------------------------------------------------------------
+// Kept for AutoDeployBreakthroughStrategy compatibility
+//-------------------------------------------------------------------------
+export GenBT_Condition_GotoDefMod is TSequenceCondition_IsAttackingAlliance
+(
+    IsAttackingAlliance = false
+)
+
+export GenBT_Condition_GotoAtkMod is TSequenceCondition_Not
+(
+    Condition = ~/GenBT_Condition_GotoDefMod
+)
+
+export GenBT_Choose_Strategy is TSequenceGeneratorDescriptor
+(
+    GeneratorList = []
+)
+
+//new
+export GenBT_Transition_DefMod is TIAGeneralStrategyTransition
+(
+    Origine = GenBT_Choose_Strategy
+    Condition = GenBT_Condition_GotoDefMod
+    Destination = GenBTDef_Choose_Strategy
+)
+export GenBT_Transition_AtkMod is TIAGeneralStrategyTransition
+(
+    Origine = GenBT_Choose_Strategy
+    Condition = GenBT_Condition_GotoAtkMod
+    Destination = GenBTAtk_Choose_Strategy
+)
+
+//-------------------------------------------------------------------------
+//------------------------------ PHASES -----------------------------------
+//-------------------------------------------------------------------------

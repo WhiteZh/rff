@@ -1,0 +1,58 @@
+WargameArmoryConstantes is TWargameArmoryTunableConstante
+(
+    // /!\ MERCI DE RESPECTER L'ORDRE ALPHABETIQUE !
+    // Par catégories puis par constante.
+
+    // Facteur utilisé pour la transformation des Plating et APValue pour l'affichage en mm dans l'UI
+    PlatingAndApDisplayFactor = 1 //10 pour du mm
+
+    PaliersDAgiliteGRU = MAP
+    [
+        (1000, 'Value_6'),	//Exceptional
+        (1200, 'Value_5'),	//Very good	
+        (1400, 'Value_4'),	//Good		
+        (1600, 'Value_3'),	//Normal	
+        (1800, 'Value_2'),	//Mediocre
+        (2000, 'Value_1'),	//Bad
+    ]
+
+    PaliersDeDissimulation = MAP
+    [
+        (1.0, 'Value_1'),	//Bad
+        (2.0, 'Value_2'),	//Mediocre
+        (3.0, 'Value_3'),	//Normal
+        (4.0, 'Value_4'),	//Good
+        (5.0, 'Value_5'), 	//Very Good
+		(6.0, 'Value_6'), 	//Exceptional
+    ]
+
+	PaliersDOptiqueDAltitudeGRU = MAP
+	[
+		(1500, 'Value_1'),	//Bad
+		(3000, 'Value_2'),	//Mediocre
+		(4500, 'Value_3'),	//Normal
+		(6000, 'Value_4'),	//Good
+		(7500, 'Value_5'),	//Very Good
+		(9000, 'Value_6'),	//Exceptional
+	]
+
+	PaliersDOptiqueGRU = MAP
+	[
+		(1500, 'Value_1'),	//Bad
+		(3000, 'Value_2'),	//Mediocre
+		(4500, 'Value_3'),	//Normal
+		(6000, 'Value_4'),	//Good
+		(7500, 'Value_5'),	//Very Good
+		(9000, 'Value_6'),	//Exceptional
+	]
+
+    PaliersDeResilience = MAP
+    [
+        (4, 'Value_1'),		//Bad
+        (8, 'Value_2'),		//Mediocre
+        (12, 'Value_3'),	//Normal
+        (16, 'Value_4'),	//Good
+        (20, 'Value_5'),	//Very Good
+        (24, 'Value_6'),	//Exceptional
+    ]
+)

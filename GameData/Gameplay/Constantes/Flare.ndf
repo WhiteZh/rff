@@ -1,0 +1,12 @@
+TempsEntreLancementFlare_Avion is 0.4 //0.3 // 0.2 // 1, en seconde
+TempsBonusLancementFlareParArme_Avion is 0.1 // 0.2 en seconde
+TempsMinimalEntreLancementFlare_Avion is 0.2 // 0.2 // 0.05 en seconde
+DistanceActivationFlare_AvionGRU is 3500
+DistanceActivationFlare_AvionGRU_3 is 4000
+DistanceActivationFlare_AvionGRU_4 is 4500
+DistanceActivationFlare_AvionGRU_5 is 5000
+DistanceActivationFlare_AvionGRU_6 is 5500
+DistanceActivationFlare_AvionGRU_7 is 6000
+DistanceActivationFlare_AvionGRU_8 is 7500
+DistanceActivationFlare_AvionGRU_9 is 8000
+VitesseInitialFlare_Avion is 0

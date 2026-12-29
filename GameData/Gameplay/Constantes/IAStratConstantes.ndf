@@ -1,0 +1,823 @@
+
+// CONSTANTES POUR LE GAME DESIGN
+CommandZoneCustomWeighForIAStrat is 0xDEF
+
+IAStratConstantes is TIAStratConstantesDescriptor_Specific
+(
+    // AutoDeploy
+    AutoDeployNumberOfFrameWithoutProduction = 3 // nombre de frame sans production pour considérer qu'on a fini de déployer automatiquement
+
+    SeedForIAStrat = 0 //Mettre a 0 pour une seed changeante
+
+    //--------------- Comportement des unités ----------------------------------------//
+    CacherLesUnitesIdle = true
+    FollowUnitIfNoTarget = true
+
+
+
+    //--------------- Réglage de production ----------------------------------------//
+    CanRequestTransportProduction = false
+    CanSelectTransportUnits = false
+    ForceSelectCurrentTransporter = true
+    RayonDOccupationDansLaGeoDbProdution_ValeurMinGRU = 150
+    RayonDOccupationDansLaGeoDbProdution_ValeurMaxGRU = 300
+    ForbiddenTagsByMission = MAP
+    [
+        (EMacroActionMissionType/Attack, []),
+        (EMacroActionMissionType/Defense, []),
+        (EMacroActionMissionType/Reco, ['InfmapCommander']),
+        (EMacroActionMissionType/Supply, ['InfmapCommander']),
+        (EMacroActionMissionType/AirStrike, ['InfmapCommander']),
+        (EMacroActionMissionType/AirReco, ['InfmapCommander']),
+
+        (EMacroActionMissionType/CorridorArtillery, []),
+        (EMacroActionMissionType/CorridorAttack, []),
+        (EMacroActionMissionType/CorridorDefense, []),
+        (EMacroActionMissionType/CorridorDynamicDefense, []),
+        (EMacroActionMissionType/ObjectiveAttack, []),
+        (EMacroActionMissionType/CaptureCommandZone, ['Avion', 'Artillerie_CMD']), //Ne surtout pas ajouter InfmapCommander
+        (EMacroActionMissionType/ProduceBuilding, ['Avion', 'InfmapCommander']),
+    ]
+
+    MinUnitWeightToReserveCorridor = 0.0
+    UnitTagAndWeightToReserveCorridor = MAP
+    [
+		( "Artillerie", 	2.0),
+		( "AA_radar", 		2.0),
+        //new
+        ( "Infanterie", 1.0 ),
+        ( "Char", 0.5 ),
+    ]
+
+    //--------------- Connaissance des zones ----------------------------------------//
+
+    ZoneKnowledgeDuration = 300 // Durée pendant laquelle une zone reste connue après reco
+    CommandZoneWeight = ~/CommandZoneCustomWeighForIAStrat // Numero donné aux zones générées automatiquement autours des zones objectif.
+
+    //--------------- Transport ----------------------------------------//
+    MinDistanceToRequireTransportGRU = 100 //un peu plus de 3.5KM in game
+    MaxDistanceToAcceptTransportRequestGRU = 10000 //un peu plus de 10KM in game
+    ForbidToLoadNewUnits = false // Ce paramètre a true empêche de charger une unité qu'on ne transporte pas à la base (applicable aux transports qui spawnent préchargés)
+
+    //--------------- Lancement de l'IA et choix de couloir ----------------------------------//
+    //Delay maximum avant le demarrage de l'IA, pour placement du flare permettant au joueur de jouer là ou il veut (secondes)
+    IAStartDelay = 15.0
+
+    //Les coeffs sont calculé pour le modificateur de menace
+    //La formule est la suivante : Coeff/Moyenne_Des_Stats_Resistances
+    //Moyenne_Des_Stats_Resistances ayant pour arguments :
+    //Si l'unité est dans un district : GetHEDamageTakenMultiplier + GetBulletDamageTakenMultiplier + GetClusterDamageTakenMultiplier
+    //                                  + GetBombDamageTakenMultiplier + GetArtilleryDamageTakenMultiplier + GetRocketDamageTakenMultiplier
+    //Si l'unité n'est pas dans un terrain et qu'elle est un vehicule : GetDamageModifierAPVehicle + GetDamageModifierHEVehicle
+    //Si l'unité n'est pas dans un terrain et qu'elle est a pied  : GetDamageModifierBulletInfantry + GetDamageModifierHEInfantry
+    //--------------- Calcul de la puissance d'unités ----------------------------------------//
+    UnitPowerInformationData = ~/UnitPowerInformation
+
+    //--------------- Calcul de la dangerosité ------------------------------------//
+    ShouldConsiderAPBounceAsDangerous = false // Détermine si on considère une unité dangereuse même si elle ne peut pas pénétrer le blindage
+    ShouldConsiderPierceAsDangerous = false // Permet d'ajouter un bonus en fonction de la probabilité de pénétration
+    APPierceDangerousness = 0 //2.0
+
+    //--------------- Gun Threat ----------------------------------------------//
+    //Cette variable sert a definir le nombre de tick que reste la menace ajoute par les tirs d'une artillerie
+    ArtilleryStrikeThreatLifeTime = 10
+	
+    //--------------- Mission de defense ! ----------------------------------------//
+    DistanceToSeekDistrictForUnitInDefenseGRU = 1000
+    DistanceToSeekDefenseUnitForUnitInDefenseGRU = 1000
+    DistanceToSeekForestForUnitInDefenseGRU = 1000
+    DistanceToSeekPolygonCenterForUnitInDefenseGRU = 1200
+
+    MaxNumberOfStackingUnits = 3
+
+    DefenseMacroActionFleePowerRatio = 0.01
+
+    //--------------- Points de défense -------------------------------------------//
+
+    //Defense Position
+    OrderedDefensePointTypeToUnitTag =
+    [
+        (EDefensePointType/NearCover, ["Helo", "AA_radar_long", "Artillerie", "Jammer", "Vehicule_Logistique"]),
+        (EDefensePointType/Hidden, []),
+        (EDefensePointType/HardCover, ["Infanterie"]),
+        (EDefensePointType/All, ["InfmapCommander"]),
+    ]
+
+    // Bonus appliqués aux points de défense par défaut
+    // Surchargeable par tag et par mission
+    // Ordre de priorité des bonus : Tag > Mission > Défaut
+    DefaultDefensePointScoringFeature = TDefensePointScoringFeature(
+        DefensePointScoringValue = MAP
+        [
+            (EDefensePointScoringFeature/AltitudeCoeff, 2.0),                       // Bonus dépendant de l'altitude min et max sur la carte et appliqué sur toute la carte
+
+            (EDefensePointScoringFeature/DistanceBonus, 1.0),                       // | Entre 0 et DistanceMargin => Bonus de DistanceBonus
+            (EDefensePointScoringFeature/DistanceMarginGRU, 500),                   // | Entre DistanceMargin et DistanceDecayLength => Diminution progressive du bonus jusqu'à 0
+            (EDefensePointScoringFeature/DistanceDecayLengthGRU, 1000.0),           // | Après DistanceDecayLength => Malus progressif
+            (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+
+            (EDefensePointScoringFeature/DistrictCoeff, 6.0),                       // | Bonus appliqués en fonction de la présence d'un quartier ou d'un terrain
+            (EDefensePointScoringFeature/ForetDenseCoeff, 1.5),                    // | Seul le bonus le plus prioritaire est appliqué si plusieurs bonus sont applicables
+            (EDefensePointScoringFeature/ForetLightCoeff, 3.0),                     // | Ordre de priorité : District > Foret Dense > Foret Legere
+
+            (EDefensePointScoringFeature/IsObjectifCoeff, 2.0),                     // Bonus si la case contient un objectif
+            (EDefensePointScoringFeature/MalusDefaultDefensePoint, 2.0),           // Malus si la case a été prise à défaut d'autres possibilités
+        ]
+        DefensePointPositioning = EDefensePointPositioningType/Offensive)
+
+    // Surchage des bonus de points de défense en fonction des tags d'unité
+    TaggedDefensePointScoringFeature =
+    [
+		(['Artillerie_Courte_Portee'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, -10.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 1500),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 3000),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, -10.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.0),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 2.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 0.0),
+                ]
+                DefensePointPositioning = EDefensePointPositioningType/Defensive)
+        ),
+        (['Artillerie_Longue_Portee'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, -10.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 3000),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 6000),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, -10.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.0),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 2.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 0.0),
+                ]
+                DefensePointPositioning = EDefensePointPositioningType/Defensive)
+        ),
+		(['Artillerie_MLRS'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, -10.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 2250),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 4500),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, -10.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.0),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 2.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 0.0),
+                ]
+                DefensePointPositioning = EDefensePointPositioningType/Defensive)
+        ),
+		(['Sniper'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 4.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 750),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 1500),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, 3.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.5),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 3.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 2.0),
+                ]
+				DefensePointPositioning = EDefensePointPositioningType/Offensive)
+        ),
+		(['Infanterie_Reco'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 4.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 500),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 1500),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, 3.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.5),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 3.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 2.0),
+                ]
+				DefensePointPositioning = EDefensePointPositioningType/Offensive)
+        ),
+		(['Infanterie_Spec_Attaque'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 1.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 500),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 1500),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, 12.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 3.0),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 3.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 2.0),
+                ]
+				DefensePointPositioning = EDefensePointPositioningType/Offensive)
+        ),
+		(['Infanterie_AT'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 3.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 250),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 500),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, 9.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.5),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 3.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 2.0),
+                ]
+				DefensePointPositioning = EDefensePointPositioningType/Offensive)
+        ),
+		(['Infanterie_AA'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 4.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 500),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 1500),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, 6.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.5),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 3.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 2.0),
+                ]
+				DefensePointPositioning = EDefensePointPositioningType/Offensive)
+        ),
+		(['Infanterie_Standard'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 2.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 500),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 1500),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, 6.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.5),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 3.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 2.0),
+                ]
+				DefensePointPositioning = EDefensePointPositioningType/Offensive)
+        ),
+		(['Infanterie_Spec_Defense'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 3.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 500),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 1500),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, 9.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.5),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 3.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 2.0),
+                ]
+				DefensePointPositioning = EDefensePointPositioningType/Offensive)
+        ),
+        (['ChasseurDeChar_canon_AT'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 2.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 500),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 1000),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, -10.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.5),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 3.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 2.0),
+                ]
+				DefensePointPositioning = EDefensePointPositioningType/Offensive)
+        ),
+        (['ChasseurDeChar'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 2.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 1000),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 2000),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, -10.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.5),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 3.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 2.0),
+                ]
+                DefensePointPositioning = EDefensePointPositioningType/Offensive)
+        ),
+		(['Jammer'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 2.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 1000),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 2000),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, -10.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.5),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 3.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 2.0),
+                ]
+                DefensePointPositioning = EDefensePointPositioningType/Defensive)
+        ),
+		(['AA_radar_long'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 8.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 2250),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 4500),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, -10.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.0),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 3.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 0.0),
+                ]
+				DefensePointPositioning = EDefensePointPositioningType/Defensive)
+        ),
+		(['Air_Radar'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 8.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 1500),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 4000),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, -10.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.0),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 3.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 0.0),
+                ]
+                DefensePointPositioning = EDefensePointPositioningType/Defensive)
+        ),
+		(['Canon_AA_Standard'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 6.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 750),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 2500),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, -10.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.0),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 3.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 0.0),
+                ]
+                DefensePointPositioning = EDefensePointPositioningType/Defensive)
+        ),
+		(['Canon_AA_Porte'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 6.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 750),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 2500),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, -10.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.0),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 3.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 0.0),
+                ]
+				DefensePointPositioning = EDefensePointPositioningType/Defensive)
+        ),
+		(['Canon_AA_DCA_Heavy'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 6.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 1000),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 2500),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, -10.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.0),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 3.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 0.0),
+                ]
+				DefensePointPositioning = EDefensePointPositioningType/Defensive)
+        ),
+		(['Canon_AA_DCA'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 3.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 1500),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 3000),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, -10.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.0),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 3.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 0.0),
+                ]
+				DefensePointPositioning = EDefensePointPositioningType/Defensive)
+        ),
+		(['Vehicule_Reco'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 2.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 1000),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 2000),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, -10.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.5),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 3.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 2.0),
+                ]
+                DefensePointPositioning = EDefensePointPositioningType/Offensive)
+        ),
+        (['Char_Standard'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 2.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 1000),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 2000),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, -10.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.5),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 3.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 2.0),
+                ]
+                DefensePointPositioning = EDefensePointPositioningType/Offensive)
+        ),
+        (['Char_Reco'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 2.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 1000),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 2000),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, -10.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.5),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 3.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 2.0),
+                ]
+                DefensePointPositioning = EDefensePointPositioningType/Offensive)
+        ),
+        (['Char_Eng'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 2.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 1000),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 2000),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, -10.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.5),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 3.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 2.0),
+                ]
+                DefensePointPositioning = EDefensePointPositioningType/Offensive)
+        ),
+		(['Vehicule_Transport_Arme'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 2.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 500),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 1000),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, -10.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 1.5),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 3.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 2.0),
+                ]
+                DefensePointPositioning = EDefensePointPositioningType/Offensive)
+        ),
+		(['Helo_Sniper'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 4.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 2500),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 5000),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, 0.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 0.0),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 0.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 0.0),
+                ]
+				DefensePointPositioning = EDefensePointPositioningType/Defensive)
+        ),
+		(['Helo_AT'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 3.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 2000),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 4000),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, 0.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 0.0),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 0.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 0.0),
+                ]
+				DefensePointPositioning = EDefensePointPositioningType/Defensive)
+        ),
+		(['Helo_AA'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 3.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 2000),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 4000),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, 0.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 0.0),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 0.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 0.0),
+                ]
+				DefensePointPositioning = EDefensePointPositioningType/Defensive)
+        ),
+		(['Helo_Gunship'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 2.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 1500),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 3000),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, 0.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 0.0),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 0.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 0.0),
+                ]
+				DefensePointPositioning = EDefensePointPositioningType/Defensive)
+        ),
+		(['Helo_Transport_Arme'],
+            TDefensePointScoringFeature(
+                DefensePointScoringValue = MAP [
+					(EDefensePointScoringFeature/AltitudeCoeff, 1.0),
+                    (EDefensePointScoringFeature/DistanceBonus, 1.0),
+                    (EDefensePointScoringFeature/DistanceMarginGRU, 1000),
+                    (EDefensePointScoringFeature/DistanceDecayLengthGRU, 2000),
+                    (EDefensePointScoringFeature/DistanceDecayCoeff, 0.5),
+                    (EDefensePointScoringFeature/DistrictCoeff, 0.0),
+                    (EDefensePointScoringFeature/ForetDenseCoeff, 0.0),
+                    (EDefensePointScoringFeature/ForetLightCoeff, 0.0),
+                    (EDefensePointScoringFeature/IsObjectifCoeff, 0.0),
+                ]
+				DefensePointPositioning = EDefensePointPositioningType/Defensive)
+        ),
+    ]
+
+    /////////////////////////////
+    // Reglage des MoveGrouped //
+    /////////////////////////////
+    // Ces réglages sont disponible dans les ajustables (et overridés par les sauvegardes d'ajustables)
+    // Calcul de la validation du checkpoint en fonction de la vitesse du groupe
+    AnticipationDelay = 10 // Le temps d'anticipation du calcul
+    OffAnticipationDistanceCoef = 0.5 // L'offset ajouté au résultat (en taille de case)
+    MinAnticipationDistanceCoef = 1.0 // La distance d'anticipation minimale (en taille de case) : Une case minimum sinon on peut ne pas valider dans les cas limites
+    MaxAnticipationDistanceCoef = 2.0 // La distance d'anticipation maximale (en taille de case)
+    // Autre
+    MergeGroupDistInPolygon = 1.0 // Les groupes de move sont mergés à X cases de distance
+    AddToGroupDistInPolygon = 1.0 // On ajoute quelqu'un au groupe à X cases de distance
+    DistToValidateRegroupPointInPolygon = 1.0 // Distance à laquelle toutes les unités du groupe doivent être pour valider le regroupement
+    /////////////////////////////
+
+    //--------------- TacticalPath ----------------------------------------//
+    NumberOfDangerousIndiceAlwaysIgnoredForTacticalPathInCover = 1  // X | Dans le TacticalPathInCover, nombre de cases dangereuses à éviter :
+    SecondsToIgnoreDangerousIndiceForTacticalPathInCover = 10.0     // Y | (X + (1 toutes les Y secondes)) * (Z si on est en Blitzkireg)
+    BlitzkriegMultiplierForTacticalPathInCover = 4.0                // Z |
+
+    //--------------- Regroup Point ---------------------------------------//
+    NumberOfDangerousIndicesToIgnoreForRegroupPoint = 6
+
+
+    //---------------------------------------------------------------------------------//
+    //---------------------------------------------------------------------------------//
+    //---------------------- Spécifiques MODERN WARFARE -------------------------------//
+    //---------------------------------------------------------------------------------//
+    //---------------------------------------------------------------------------------//
+
+    DistanceToRetreatForFleeGRU = 300
+    TimeToWaitAfterFleeToGoBackToOriginalPositionInSeconds = 10
+    TimeSinceLastShotReceivedForFlee = 30
+
+    //---------------------------------------------------------------------------------//
+    //---------------------------------------------------------------------------------//
+    //---------------------- Spécifiques MODERN WARFARE -------------------------------//
+    //---------------------------------------------------------------------------------//
+    //---------------------------------------------------------------------------------//
+
+    //StateMachine Retreat No Ammo
+    UpdateRetreatPointInterval = 15.0
+    NumberTicksForIdle = 5.0
+    MinSupplyStock = 5.0
+    MinLifeRatioForRetreat = 0.4
+    MinFuelRatioForRetreat = 0.1
+
+    //Smart Order Custom Zone Filler
+    ZoneFillerType = TCircleZoneFiller(Radius = 3)
+
+    DefaultInMapArtilleryAmount = 10
+    DefaultOutMapArtilleryAmount = 5
+
+    DefaultTransportTags = [
+        "Vehicule_Transport_Arme",
+        "Vehicule_Transport",
+        "Helo_Transport",
+        "Helo_Transport_Arme",
+    ]
+
+    CommanderTagSet = ["InfmapCommander"]
+    // constante de l'idle des helico
+    HelicoSafeCollisionPlanesOrderByTag =
+    [
+        ("AllUnits", [TCollisionPlane/NearGround, TCollisionPlane/LowAltitude, TCollisionPlane/Ground]),
+    ]
+
+    IAStratPathCostCacheFilePath = "CurrentScenarioData:/out/IAStrat_PathCache.ndfbin"
+    IAStratDistanceFromNotDefendedCommandZoneGRU = 500 //Un peu plus que la taille de 1 zone IAStrat
+    HysteresisDistanceForCommandUnitAlreadyAssignToCommandZoneGRU = 250
+
+    //first moveOutRatio / second CaptureRatio
+    CapturableCommandZoneMoveOutAndCapturePowerRatioForAIDifficulty = MAP
+    [
+        //Fallback AnyDifficulty doit toujours être présent
+        (EDeploymentMode/NotSpecified, MAP[
+            (EIADifficulty/AnyDifficulty, (0.1, 0.15)),
+            (EIADifficulty/TresFacile, (0.1,  0.15)),         // On ne prend pas de risque, mais on perd aussi en réactivitée
+            (EIADifficulty/Facile, (0.1, 0.15)),
+            (EIADifficulty/Normal, (0.1, 0.1)),
+            (EIADifficulty/Difficile, (0.1, 0.1)),
+            (EIADifficulty/TresDifficile, (0.1, 0.1)),     // On prend plus de risque a partir de very hard
+            (EIADifficulty/PlusDifficile, (0.1, 0.1)),
+        ]),
+
+        (EDeploymentMode/Breakthrough, MAP[
+            (EIADifficulty/AnyDifficulty, (-10.0, 1.0)), //On ne sort jamais, on capture si on a au moins autant de force
+        ]),
+    ]
+
+    MinimumScoreRatioForStayInCommandZonePerIADifficulty = MAP
+    [
+        (EDeploymentMode/NotSpecified, MAP[
+                (EIADifficulty/AnyDifficulty, 0.8),
+				(EIADifficulty/TresFacile, 0.8),         // On ne prend pas de risque, mais on perd aussi en réactivitée
+				(EIADifficulty/Facile, 0.8),
+                (EIADifficulty/Normal, 0.8),
+                (EIADifficulty/Difficile, 0.8),     // On prend plus de risque a partir de hard
+                (EIADifficulty/TresDifficile, 0.8),
+                (EIADifficulty/PlusDifficile, 0.8),
+        ]),
+
+        (EDeploymentMode/Breakthrough, MAP[
+            (EIADifficulty/AnyDifficulty, 0.8), //On ne sort jamais
+        ]),
+    ]
+
+    ProductionCapturableRadiusCheckMultiplier = 2.0
+
+    IAStratPathCacheCostPathfindType = ~/IAStratPathCacheCostConstante/IAStratPathCacheCostPathfindType
+
+    DeployOffRoadUnitsTags = ["Helo", "FOB", "Artillerie_Longue_Portee", "AA_radar_long",]
+    MinSpeedForSearchZone = 1000.0 //On cherche les unités se déplacant rapidement pour fouiller une zone
+    //new
+    MinDistanceFromLastShootPositionInSquare = 3
+)
+
+//--------------------------------------------------------------------------------------//
+// Pour se prémunir d'assert sur la taille de la classe de constante RTTI               //
+//--------------------------------------------------------------------------------------//
+UnitPowerInformation is TUnitPowerInformationConstante
+(
+    UnitPowerDistrictCoeff = 3
+    UnitPowerTerrainCoeff = 1.1
+    UnitPowerBuildingMultiplier = 0.01
+    UnitPowerUnarmedOrPinnedMultiplier = 0.2
+)
+
+//--------------------------------------------------------------------------------------//
+//                                                                                      //
+//                                                                                      //
+//                                                                                      //
+//                                                                                      //
+//--------------------------------------------------------------------------------------//
+
+AirstrikeConstantes is TIAStratAirstrikeConstantes
+(
+    UseAirstrikeDefenseSystem = true
+    DefenseAirstrikeSettings = [
+        (["Avion_Chasseur"], 9),
+    ]
+
+    UseAirStrikeOpportunisticAttack = true
+    OpportunisticSingleTargetAirstrikeSettings = [
+        (["Avion_AT"], 7),
+		(["Avion_LGB"], 6),
+        (["Avion_SEAD"], 8),
+		(["Avion_Rocket"], 5),
+    ]
+    OpportunisticTargetInGroupAirstrikeSettings = [
+        (["Avion_Bombardier"], 2),
+		(["Avion_Bombardier_Vehicule"], 4),
+		(["Avion_LGB"], 5),
+        (["Avion_Napalm"], 1),
+		(["Avion_Thermo"], 3),
+    ]
+    TargetPowerForOpportunisticSingleTargetAirStrike = 50
+    TargetPowerForOpportunisticTargetInGroupAirStrike = 60
+    RadiusForOpportunisticTargetInGroupAirStrikeGRU = 300 //120m in game
+    MinNbrOfTargetsForOpportunisticTargetInGroupAirStrike = 2
+
+    // Les avions avec des limitations sur leurs cibles sont renseignés ici. Ceux qui n'en ont pas non.
+    // Ex: les avions AT ne peuvent attaquer que les blindés
+    StrikeLimitations = [
+        ("Avion_AT", ["Vehicule", "Vehicule_Logistique", "Char", "ChasseurDeChar_Standard", "Vehicule_Appui", "Vehicule_Transport_Arme", "Vehicule_CMD", "Vehicule_Reco", "Canon_AA_Porte", "Canon_AA_Standard", "Artillerie_SP"]),
+        ("Avion_SEAD", ["AA_radar"]),
+        ("Avion_Napalm", ["Vehicule", "Vehicule_Logistique", "Infanterie", "ChasseurDeChar", "Char", "ChasseurDeChar", "Vehicule_Appui", "Vehicule_Transport_Arme", "Vehicule_CMD", "Vehicule_Reco", "Canon_AA", "Artillerie"]),
+        ("Avion_Chasseur", ["Helo", "Avion"]),
+        ("Avion_Bombardier", ["Vehicule", "Vehicule_Logistique", "Infanterie", "ChasseurDeChar", "Char", "Vehicule_Appui", "Vehicule_Transport_Arme", "Vehicule_CMD", "Vehicule_Reco", "Canon_AA", "Artillerie"]),
+		("Avion_Bombardier_Vehicule", ["Vehicule", "Vehicule_Logistique", "ChasseurDeChar_Standard", "Char", "Vehicule_Appui", "Vehicule_Transport_Arme", "Vehicule_CMD", "Vehicule_Reco", "Canon_AA_Porte", "Canon_AA_Standard", "Artillerie_SP"]),
+        //new
+        ("Avion_Bombardier_Infanterie", ["Infanterie", "ChasseurDeChar_Standard"]),
+        ("Avion_Rocket", ["Vehicule", "Vehicule_Logistique", "Infanterie", "ChasseurDeChar", "Char", "Vehicule_Appui", "Vehicule_Transport_Arme", "Vehicule_CMD", "Vehicule_Reco", "Canon_AA", "Artillerie"]),
+		("Avion_LGB", ["Vehicule", "Vehicule_Logistique", "Infanterie", "ChasseurDeChar", "Char", "Vehicule_Appui", "Vehicule_Transport_Arme", "Vehicule_CMD", "Vehicule_Reco", "Canon_AA", "Artillerie"]),
+		("Avion_Thermo", ["Infanterie", "Canon_AA_DCA", "Canon_AA_DCA_Heavy", "Unite_transportable"]),
+    ]
+
+    AirplaneWaitForDecisionTime = 1
+    ThreatOutOfCorridorDevaluationValue = 50.0 //Le prix d'un tank
+)
+
+//--------------------------------------------------------------------------------------//
+//                                                                                      //
+//                                                                                      //
+//                                                                                      //
+//                                                                                      //
+//--------------------------------------------------------------------------------------//
+
+ArtilleryStrikeConstantes is TIAStratArtilleryStrikeConstantes
+(
+    ArtilleryStrikeThreatBonusPerTags =  // Multiplicateur appliqué lors du calcul de la menace d'unité. On applique le premier bonus qui match les tags de notre unité (1 par défaut)
+    [
+                (["Canon_AA"], 4.0),
+				(["ChasseurDeChar"], 4.0),
+                (["Infanterie_Spec_Defense"], 4.0),
+				(["Infanterie_AT"], 4.0),
+				(["Infanterie_AA"], 4.0),
+                (["Infanterie"], 3.0),
+				(["Commandant",], 3.0),
+				(["isGSR",], 3.0),
+				(["Sigint",], 6.0),
+				(["COC",], 6.0),
+				(["Air_Radar",], 6.0),
+                (["Artillerie"], 7.0),
+                (["Vehicule_Logistique"], 4.0),
+                (["Vehicule"], 1.0),
+				(["Vehicule_Transport_Arme"], 1.5),
+                (["Char"], 2.0),
+                (["Helo"], 0.5),
+    ]
+
+    ArtilleryRangeRatioPosition = 0.5     // Distance souhaitée à la zone de combat, par rapport la portée de l'unité
+    ArtilleryRangeRatioToleranceNear = 0.3 // Tolérance soustraite au ratio pour conserver une position un peu plus proche de la zone de combat
+    ArtilleryRangeRatioToleranceFar = 0.3   // Tolérance ajoutée au ratio pour conserver une position un peu plus loin de la zone de combat
+)
+
+//--------------------------------------------------------------------------------------//
+//                                                                                      //
+//                                                                                      //
+//                                                                                      //
+//                                                                                      //
+//--------------------------------------------------------------------------------------//
+
+VisionConstantes is TIAStratVisionConstantes
+(
+    //--------------- Réglage de la connaissance des unités non visibles -------------//
+
+    VisionParametersByDifficulty = MAP
+    [
+        (EIADifficulty/TresFacile, ~/IAStratVisionShootDetectionInfiniteMemory),
+        (EIADifficulty/Facile, ~/IAStratVisionShootDetectionInfiniteMemory),
+        (EIADifficulty/Normal, ~/IAStratVisionShootDetectionInfiniteMemory),
+        (EIADifficulty/Difficile, ~/IAStratVisionShootDetectionInfiniteMemory),
+        (EIADifficulty/TresDifficile, ~/IAStratVisionShootDetectionInfiniteMemory),
+        (EIADifficulty/PlusDifficile, ~/IAStratVisionShootDetectionInfiniteMemory),
+        (EIADifficulty/AnyDifficulty, ~/IAStratVisionShootDetectionInfiniteMemory),
+    ]
+
+    //--------------- Test de vision ----------------------------------------------//
+    VisionTestDefenseRatio = 0.33    // Plusieurs tests avec un ratio dégressif (à 100%, 75% et 50%)
+    VisionTestHideUnitRatio = 0.66
+)
+
+//--------------------------------------------------------------------------------------//
+//                                                                                      //
+//                                                                                      //
+//                                                                                      //
+//                                                                                      //
+//--------------------------------------------------------------------------------------//
+
+MapSlicingConstantes is TMapSlicingConstantes
+(
+    MaxNbUnitsPerPolygon = 15
+
+    ForestTerrainTypes = [~/ETerrainType/ForetLegere]
+)

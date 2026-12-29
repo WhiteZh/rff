@@ -1,0 +1,568 @@
+//-------------------------------------------------------------------------
+//----------------------------- STRATEGY ----------------------------------
+//-------------------------------------------------------------------------
+export VeryHardStrategy is TIAGeneralStrategy
+(
+    StrategyName = "VHardAI"
+    FirstGenerator = VHard_Choose_Strategy
+    TransitionList =
+    [
+        VHard_Transition_StartToPhaseCommand,
+        VHard_Transition_StartToGeneric,
+        VHard_Transition_DeployToCommandPhase,
+        VHard_Transition_CommandPhaseToLastHope,
+        VHard_Transition_LastHopeToConsolidation,
+        VHard_Transition_ConsolidationToLastHope,
+        VHard_Transition_ConsolidationToDefensive,
+        VHard_Transition_DefensiveToConsolidation,
+    ]
+)
+
+//-------------------------------------------------------------------------
+//---------------------------- CONDITIONS ---------------------------------
+//-------------------------------------------------------------------------
+export VHard_Condition_GotoGeneric is TSequenceCondition_True
+(
+)
+//-------------------------------------------------------------------------
+export VHard_Condition_CommandPhase is TSequenceCondition_Phase
+(
+    PhaseType = ~/TGamePhase/Command
+)
+//-------------------------------------------------------------------------
+export VHard_Condition_OpponentWinning is Template_SequenceConditionOpponentHasScoreHigher
+(
+    ScorePointType = ~/TScorePointType/ZonePoint
+    RatioValue = 0.50
+)
+//-------------------------------------------------------------------------
+// The opponent must remain above 33% of zone score to block the defensive
+// posture. On three equal zones, one fully owned enemy zone scores one third
+// and therefore remains above this practical 0.33 threshold.
+export VHard_Condition_OpponentAboveDefensiveThreshold is Template_SequenceConditionOpponentHasScoreHigher
+(
+    ScorePointType = ~/TScorePointType/ZonePoint
+    RatioValue = 0.33
+)
+export VHard_Condition_AIRecovered is TSequenceCondition_Not
+(
+    Condition = ~/VHard_Condition_OpponentWinning
+)
+export VHard_Condition_DefensivePostureAllowed is TSequenceCondition_Not
+(
+    Condition = ~/VHard_Condition_OpponentAboveDefensiveThreshold
+)
+//-------------------------------------------------------------------------
+//--------------------------- TRANSITIONS ---------------------------------
+//-------------------------------------------------------------------------
+export VHard_Transition_StartToPhaseCommand is TIAGeneralStrategyTransition
+(
+    Origine = VHard_Choose_Strategy
+    Condition = VHard_Condition_CommandPhase
+    Destination = VHard_Phase_Command
+)
+export VHard_Transition_StartToGeneric is TIAGeneralStrategyTransition
+(
+    Origine = VHard_Choose_Strategy
+    Condition = VHard_Condition_GotoGeneric
+    Destination = VHard_Phase_Deploiement
+)
+//-------------------------------------------------------------------------
+export VHard_Transition_DeployToCommandPhase is TIAGeneralStrategyTransition
+(
+    Origine = VHard_Phase_Deploiement
+    Condition = VHard_Condition_CommandPhase
+    Destination = VHard_Phase_Command
+)
+//-------------------------------------------------------------------------
+export VHard_Transition_CommandPhaseToLastHope is TIAGeneralStrategyTransition
+(
+    Origine = VHard_Phase_Command
+    Condition = VHard_Condition_OpponentWinning
+    Destination = VHard_Phase_LastHope
+)
+//-------------------------------------------------------------------------
+export VHard_Transition_LastHopeToConsolidation is TIAGeneralStrategyTransition
+(
+    Origine = VHard_Phase_LastHope
+    Condition = VHard_Condition_AIRecovered
+    Destination = VHard_Phase_Consolidation
+)
+//-------------------------------------------------------------------------
+export VHard_Transition_ConsolidationToLastHope is TIAGeneralStrategyTransition
+(
+    Origine = VHard_Phase_Consolidation
+    Condition = VHard_Condition_OpponentWinning
+    Destination = VHard_Phase_LastHope
+)
+//-------------------------------------------------------------------------
+export VHard_Transition_ConsolidationToDefensive is TIAGeneralStrategyTransition
+(
+    Origine = VHard_Phase_Consolidation
+    Condition = VHard_Condition_DefensivePostureAllowed
+    Destination = VHard_Phase_Defensive
+)
+//-------------------------------------------------------------------------
+export VHard_Transition_DefensiveToConsolidation is TIAGeneralStrategyTransition
+(
+    Origine = VHard_Phase_Defensive
+    Condition = VHard_Condition_OpponentAboveDefensiveThreshold
+    Destination = VHard_Phase_Consolidation
+)
+
+//-------------------------------------------------------------------------
+//------------------------------ PHASES -----------------------------------
+//-------------------------------------------------------------------------
+export VHard_Choose_Strategy is TSequenceGeneratorDescriptor
+(
+    // Fake phase qui permet juste d'orienter la strategie dans la direction voulue
+    GeneratorList =
+    [
+        ~/Supply_Skirmish,
+    ]
+)
+//-------------------------------------------------------------------------
+
+export VHard_Phase_Deploiement is TSequenceGeneratorDescriptor
+(
+    GeneratorList =
+    [
+        ~/VHard_CaptureHalfObjectives_Opening,
+        ~/Supply_Skirmish,
+        ~/Airstrike_AirReco,
+        ~/VHard_Reco_Helo_Deployment,
+        ~/FOB_Skirmish,
+        ~/FOB_Skirmish,
+        ~/FOB_Skirmish,
+        ~/Airstrike_AA,
+        ~/Defense_Corridor_AA_Mobile,
+        ~/Attack_Deployment_Corridor_Supported,
+        ~/Attack_Deployment_Objectives,
+        ~/Supply_Skirmish,
+        ~/Supply_Skirmish,
+        ~/Attack_Deployment_Objectives,
+        ~/Artillery_Deployment_LongRange,
+        ~/VHard_Defense_Owned_Objective_AA,
+        ~/Attack_Command_Late_Supported,
+        ~/Attack_Deployment_Filler,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/Supply_Skirmish,
+        ~/Attack_Deployment_Corridor_Supported,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/Attack_Deployment_Corridor,
+        ~/Attack_Deployment_Corridor,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/Attack_Deployment_Corridor,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/CaptureOneObjectif,
+        ~/VHard_Defense_Owned_Objective_AA_Fixed,
+    ]
+    ScalingGeneratorList =
+    [
+        ~/Supply_Skirmish,
+        ~/Supply_Skirmish_Autogen,
+        ~/VHard_Reco_Helo_Corridor_Autogen,
+        ~/VHard_Defense_Owned_Objective_AA_LongRange_Autogen,
+        ~/Attack_Command_Late_Autogen,
+        ~/Attack_Deployment_Objectives_Autogen,
+        ~/Attack_Deployment_Corridor_Supported_Autogen,
+        ~/VHard_Defense_Owned_Objective_Ground_Autogen,
+        ~/Attack_Deployment_Corridor_Autogen,
+        ~/Supply_Skirmish,
+        ~/VHard_Defense_Owned_Objective_Ground_Autogen,
+        ~/Attack_Deployment_Corridor_Autogen,
+        ~/VHard_Defense_Corridor_Helo_Expensive_Autogen,
+        ~/Attack_Deployment_Corridor_Autogen,
+        ~/Supply_Skirmish,
+        ~/Attack_Deployment_Objectives_Allied_Autogen,
+        ~/VHard_Defense_Owned_Objective_AA_Fixed_Autogen,
+        ~/Defense_Corridor_FireSupport_Experimental,
+    ]
+)
+
+export VHard_Phase_Command is TSequenceGeneratorDescriptor
+(
+    GeneratorList =
+    [
+        ~/VHard_Defense_Owned_Objective_AA_LongRange,
+        ~/VHard_CaptureHalfObjectives_Opening,
+        ~/Artillery_Deployment_LongRange,
+        ~/Airstrike_AirReco_SEAD,
+        ~/Airstrike_SEAD,
+        ~/Airstrike_LGB,
+        ~/Airstrike_Assault,
+        ~/Airstrike_Offense,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/VHard_Reco_Helo_Deployment,
+        ~/VHard_Reco_Helo_Corridor,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/Supply_Skirmish,
+        ~/Artillery_Support,
+        ~/Artillery_Sniper,
+        ~/Artillery_Expensive,
+        ~/Supply_Skirmish,
+        ~/Supply_Skirmish,
+        ~/Defense_Objectif,
+        ~/Airstrike_AA,
+        ~/Defense_Corridor_AA_Mobile,
+        ~/CaptureOneObjectif,
+        ~/Defense_Corridor_FireSupport_Experimental,
+        ~/Defense_Corridor_FireSupport_Experimental_Autogen,
+        ~/VHard_Defense_Owned_Objective_AA,
+        ~/Attack_Deployment_Corridor_Supported,
+        ~/Artillery_Support,
+        ~/Artillery_Sniper,
+        ~/Artillery_Expensive,
+        ~/Attack_Deployment_Objectives,
+        ~/Attack_Deployment_Corridor,
+        ~/Defense_Corridor_Helo,
+        ~/Supply_Skirmish,
+        ~/Attack_Deployment_Filler,
+        ~/Supply_Skirmish,
+        ~/Attack_Command_Early_Supported,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/Attack_Command_Filler,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/Supply_Skirmish,
+        ~/Attack_Command_Objectives,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/CaptureOneObjectif,
+        ~/Supply_Skirmish,
+        ~/VHard_Defense_Owned_Objective_AA_Fixed,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/VHard_Defense_Owned_Objective_AA,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/Attack_Command_Mid_Supported,
+        ~/Attack_Command_Mid,
+        ~/Supply_Skirmish_Allied,
+        ~/Attack_Command_Late_Supported,
+        ~/CaptureOneObjectif,
+        ~/CaptureOneObjectifForAlliance,
+        ~/Attack_Command_Flank,
+        ~/Artillery_Expensive,
+    ]
+    ScalingGeneratorList =
+    [
+        ~/VHard_Defense_Owned_Objective_AA_LongRange_Autogen,
+        ~/Airstrike_SEAD_Autogen,
+        ~/Airstrike_Assault_Autogen,
+        ~/VHard_Defense_Owned_Objective_Ground_Autogen,
+        ~/Attack_Command_Late_Autogen,
+        ~/Attack_Deployment_Objectives_Autogen,
+        ~/Supply_Skirmish,
+        ~/Supply_Skirmish_Autogen,
+        ~/Attack_Deployment_Corridor_Supported_Autogen,
+        ~/Attack_Deployment_Corridor_Autogen,
+        ~/Artillery_TriggerHappy_Autogen,
+        ~/Artillery_Support_Autogen,
+        ~/Artillery_Sniper_Autogen,
+        ~/Artillery_Expensive_Autogen,
+        ~/Attack_Deployment_Objectives_Allied_Autogen,
+        ~/Attack_Command_Objectives_Autogen,
+        ~/Defense_Corridor_FireSupport_Experimental_Autogen,
+        ~/VHard_Reco_Helo_Corridor_Autogen,
+        ~/VHard_Defense_Corridor_Helo_Expensive_Autogen,
+        ~/VHard_Defense_Owned_Objective_AA_Fixed_Autogen,
+        ~/Airstrike_AA_Autogen,
+        ~/Artillery_TriggerHappy_Autogen,
+        ~/Artillery_Support_Autogen,
+        ~/Artillery_Sniper_Autogen,
+        ~/Artillery_Expensive_Autogen,
+        ~/Attack_Command_Early_Autogen,
+        ~/Attack_Command_Mid_Autogen,
+        ~/VHard_Defense_Owned_Objective_Ground_Autogen,
+        ~/Supply_Skirmish,
+        ~/VHard_Defense_Owned_Objective_Ground_Autogen,
+        ~/Supply_Skirmish,
+        ~/Attack_Command_Mid_Autogen,
+        ~/Attack_Command_Flank_Autogen,
+    ]
+)
+
+export VHard_Phase_Consolidation is TSequenceGeneratorDescriptor
+(
+    GeneratorList =
+    [
+        ~/VHard_Reco_Helo_Corridor,
+        ~/Artillery_Support,
+        ~/Artillery_Sniper,
+        ~/Artillery_Expensive,
+        ~/VHard_Defense_Owned_Objective_AA_LongRange,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/Supply_Skirmish,
+        ~/Supply_Skirmish,
+        ~/Supply_Skirmish,
+        ~/Attack_Command_Early_Supported,
+        ~/CaptureOneObjectif,
+        ~/Defense_Objectif,
+        ~/Attack_Command_Filler,
+        ~/Attack_Command_Objectives,
+        ~/Defense_Corridor_FireSupport_Experimental,
+        ~/Artillery_Support,
+        ~/Artillery_Sniper,
+        ~/Artillery_Expensive,
+        ~/Defense_Corridor_FireSupport_Experimental_Autogen,
+        ~/Attack_Command_Mid_Supported,
+        ~/Attack_Command_Mid,
+        ~/Defense_Corridor_Helo,
+        ~/Supply_Skirmish,
+        ~/Supply_Skirmish,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/VHard_Defense_Owned_Objective_AA,
+        ~/Supply_Skirmish,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/Attack_Command_Late_Supported,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/Supply_Skirmish,
+        ~/CaptureOneObjectif,
+        ~/Airstrike_AirReco_SEAD,
+        ~/Airstrike_SEAD,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/Airstrike_AA,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/Airstrike_LGB,
+        ~/Airstrike_Assault,
+        ~/Supply_Skirmish_Allied,
+        ~/Airstrike_Offense,
+        ~/CaptureOneObjectif,
+        ~/CaptureOneObjectifForAlliance,
+        ~/Attack_Command_Flank,
+        ~/Artillery_Expensive,
+    ]
+    ScalingGeneratorList =
+    [
+        ~/Supply_Skirmish,
+        ~/Supply_Skirmish_Autogen,
+        ~/Attack_Command_Objectives_Autogen,
+        ~/Artillery_TriggerHappy_Autogen,
+        ~/Artillery_Support_Autogen,
+        ~/Artillery_Sniper_Autogen,
+        ~/Artillery_Expensive_Autogen,
+        ~/Attack_Command_Early_Autogen,
+        ~/Attack_Command_Mid_Autogen,
+        ~/VHard_Reco_Helo_Corridor_Autogen,
+        ~/Defense_Corridor_FireSupport_Experimental_Autogen,
+        ~/VHard_Defense_Owned_Objective_AA_LongRange_Autogen,
+        ~/VHard_Defense_Corridor_Helo_Expensive_Autogen,
+        ~/Attack_Command_Mid_Autogen,
+        ~/Artillery_TriggerHappy_Autogen,
+        ~/Artillery_Support_Autogen,
+        ~/Artillery_Sniper_Autogen,
+        ~/Artillery_Expensive_Autogen,
+        ~/Attack_Command_Late_Autogen,
+        ~/Airstrike_SEAD_Autogen,
+        ~/Airstrike_AA_Autogen,
+        ~/VHard_Defense_Owned_Objective_Ground_Autogen,
+        ~/Supply_Skirmish,
+        ~/VHard_Defense_Owned_Objective_Ground_Autogen,
+        ~/Supply_Skirmish,
+        ~/Airstrike_Assault_Autogen,
+        ~/Attack_Command_Flank_Autogen,
+    ]
+)
+
+export VHard_Phase_Defensive is TSequenceGeneratorDescriptor
+(
+    GeneratorList =
+    [
+        ~/VHard_Reco_Helo_Corridor,
+        ~/VHard_Defense_Owned_Objective_AA_LongRange,
+        ~/VHard_Defense_Owned_Objective_AA_LongRange,
+        ~/Artillery_TriggerHappy,
+        ~/Artillery_TriggerHappy,
+        ~/Artillery_Support,
+        ~/Artillery_Sniper,
+        ~/Artillery_Expensive,
+        ~/Attack_Defensive_Late_Supported,
+        ~/Attack_Defensive_Late_Supported,
+        ~/Defense_Corridor_Helo,
+        ~/Supply_Skirmish,
+        ~/Supply_Skirmish,
+        ~/Supply_Skirmish,
+        ~/Defense_Corridor_Helo,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/Artillery_Sniper,
+        ~/Artillery_Expensive,
+        ~/Artillery_Support,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/Defense_Objectif,
+        ~/VHard_Defense_Owned_Objective_AA,
+        ~/Defense_Corridor_FireSupport_Experimental,
+        ~/Defense_Corridor_FireSupport_Experimental_Autogen,
+        ~/VHard_Defense_Owned_Objective_AA,
+        ~/CaptureOneObjectif,
+        ~/Supply_Skirmish,
+        ~/Supply_Skirmish,
+        ~/VHard_Defense_Owned_Objective_AA,
+        ~/Attack_Defensive_Late_Supported,
+        ~/Attack_Defensive_Flank,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/Airstrike_AirReco,
+        ~/Defense_Objectif,
+        ~/Airstrike_SEAD,
+        ~/Airstrike_AA,
+        ~/Airstrike_LGB,
+        ~/Supply_Skirmish_Allied,
+        ~/Airstrike_Assault,
+        ~/CaptureOneObjectif,
+        ~/CaptureOneObjectifForAlliance,
+        ~/Airstrike_Offense,
+        ~/Artillery_Expensive,
+    ]
+    ScalingGeneratorList =
+    [
+        ~/Supply_Skirmish,
+        ~/Supply_Skirmish_Autogen,
+        ~/VHard_Defense_Owned_Objective_AA_LongRange_Autogen,
+        ~/VHard_Defense_Owned_Objective_AA_LongRange_Autogen,
+        ~/VHard_Defense_Owned_Objective_AA_Autogen,
+        ~/VHard_Defense_Owned_Objective_AA_Autogen,
+        ~/Rebs_Defense_Corridor_AA_Autogen,
+        ~/Rebs_Defense_Corridor_AA_Autogen,
+        ~/Artillery_Support_Autogen,
+        ~/Artillery_Sniper_Autogen,
+        ~/Artillery_Expensive_Autogen,
+        ~/Artillery_Support_Autogen,
+        ~/Artillery_Sniper_Autogen,
+        ~/Artillery_Expensive_Autogen,
+        ~/VHard_Defense_Corridor_Helo_Expensive_Autogen,
+        ~/VHard_Defense_Corridor_Helo_Expensive_Autogen,
+        ~/Attack_Defensive_Late_Autogen,
+        ~/VHard_Defense_Owned_Objective_Ground_Autogen,
+        ~/VHard_Defense_Owned_Objective_Ground_Autogen,
+        ~/VHard_Defense_Owned_Objective_Ground_Autogen,
+        ~/VHard_Reco_Helo_Corridor_Autogen,
+        ~/VHard_Defense_Owned_Objective_Ground_Autogen,
+        ~/Supply_Skirmish,
+        ~/Supply_Skirmish,
+        ~/Defense_Corridor_FireSupport_Experimental_Autogen,
+        ~/Airstrike_SEAD_Autogen,
+        ~/Airstrike_AA_Autogen,
+        ~/Attack_Defensive_Flank_Autogen,
+        ~/Artillery_TriggerHappy_Autogen,
+        ~/Artillery_TriggerHappy_Autogen,
+        ~/Artillery_Support_Autogen,
+        ~/Artillery_Sniper_Autogen,
+        ~/Artillery_Expensive_Autogen,
+    ]
+)
+
+export VHard_Phase_LastHope is TSequenceGeneratorDescriptor
+(
+    GeneratorList =
+    [
+        ~/Supply_Skirmish,
+        ~/VHard_Reco_Helo_Corridor,
+        ~/Supply_Skirmish,
+        ~/Supply_Skirmish,
+        ~/Artillery_TriggerHappy,
+        ~/Artillery_TriggerHappy,
+        ~/Artillery_Support,
+        ~/Artillery_Sniper,
+        ~/Artillery_Expensive,
+        ~/Attack_Command_Early_Supported,
+        ~/Attack_Command_Early_Supported,
+        ~/CaptureOneObjectif,
+        ~/CaptureOneObjectif,
+        ~/Attack_Command_Objectives,
+        ~/VHard_Defense_Owned_Objective_AA_LongRange,
+        ~/Defense_Corridor_FireSupport_Experimental,
+        ~/Attack_Command_Late_Supported,
+        ~/Defense_Corridor_FireSupport_Experimental_Autogen,
+        ~/Defense_Objectif,
+        ~/Attack_Command_Late_Supported,
+        ~/Supply_Skirmish,
+        ~/Attack_Command_Flank,
+        ~/Supply_Skirmish,
+        ~/VHard_Defense_Owned_Objective_Ground,
+        ~/VHard_Defense_Owned_Objective_AA,
+        ~/Airstrike_AirReco_SEAD,
+        ~/Airstrike_SEAD,
+        ~/CaptureOneObjectifForAlliance,
+        ~/Supply_Skirmish,
+        ~/Supply_Skirmish,
+        ~/Airstrike_AA,
+        ~/Airstrike_LGB,
+        ~/Defense_Corridor_Helo,
+        ~/Supply_Skirmish_Allied,
+        ~/Airstrike_Assault,
+        ~/Airstrike_Offense,
+    ]
+    ScalingGeneratorList =
+    [
+        ~/Supply_Skirmish,
+        ~/Supply_Skirmish_Autogen,
+        ~/VHard_Defense_Owned_Objective_AA_LongRange_Autogen,
+        ~/Artillery_TriggerHappy_Autogen,
+        ~/Artillery_TriggerHappy_Autogen,
+        ~/Attack_Command_Early_Autogen,
+        ~/Attack_Command_Early_Autogen,
+        ~/Attack_Command_Objectives_Autogen,
+        ~/Defense_Corridor_FireSupport_Experimental_Autogen,
+        ~/Artillery_Support_Autogen,
+        ~/Artillery_Sniper_Autogen,
+        ~/Artillery_Expensive_Autogen,
+        ~/Attack_Command_Late_Autogen,
+        ~/VHard_Reco_Helo_Corridor_Autogen,
+        ~/VHard_Defense_Owned_Objective_Ground_Autogen,
+        ~/Supply_Skirmish,
+        ~/Airstrike_SEAD_Autogen,
+        ~/Airstrike_AA_Autogen,
+        ~/VHard_Defense_Owned_Objective_Ground_Autogen,
+        ~/VHard_Defense_Corridor_Helo_Expensive_Autogen,
+        ~/Attack_Command_Late_Autogen,
+        ~/Supply_Skirmish,
+        ~/Attack_Command_Flank_Autogen,
+    ]
+)
+
+//new
+VeryHardScaling is
+[
+    ~/Supply_Skirmish_Autogen,
+    ~/Reco_Autogen,
+    ~/Attack_Objectives_Autogen,
+
+    ~/Attack_Main_Autogen,
+    ~/Attack_Helo_Autogen,
+    ~/Attack_Adaptive_Autogen,
+    ~/Attack_Adaptive_Autogen,
+    ~/Attack_Adaptive_Autogen,
+
+    ~/Airstrike_AirReco_Autogen,
+
+    ~/Defense_Corridor_Adaptive_Autogen,
+    ~/Defense_Corridor_Adaptive_Autogen,
+    ~/Defense_Corridor_AA_Autogen,
+
+    ~/Airstrike_Assault_Autogen,
+    ~/Airstrike_Offense_Autogen,
+    ~/Airstrike_AA_Autogen,
+
+    ~/Artillery_TriggerHappy_Autogen,
+
+    ~/Attack_Objectives_Allied_Autogen,
+]
+VeryHardScaling_Attack is
+[
+    ~/Reco_Autogen,
+    ~/Attack_Objectives_Autogen,
+
+    ~/Attack_Main_Autogen,
+    ~/Attack_Helo_Autogen,
+    ~/Attack_Adaptive_Autogen,
+    ~/Attack_Adaptive_Autogen,
+    ~/Attack_Adaptive_Autogen,
+
+    ~/Airstrike_Assault_Autogen,
+    ~/Airstrike_Offense_Autogen,
+
+    ~/Airstrike_AirReco_Autogen,
+    ~/Airstrike_AA_Autogen,
+
+    ~/Artillery_TriggerHappy_Autogen,
+]

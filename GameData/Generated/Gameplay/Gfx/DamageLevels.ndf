@@ -1,0 +1,1358 @@
+// Ne pas éditer, ce fichier est généré par DamageLevelsFileWriter
+
+
+export DamageLevelsPackDescriptor_Airplanes_packSupp is TDamageLevelsPackDescriptor
+(
+    DescriptorId = GUID:{96f0b695-5a0c-44c2-a260-373c33976cd1}
+    DamageLevelsDescriptors = [
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{aa486b35-ae8d-48d7-a975-ac7f60dec8cc}
+            Value = 0
+            LocalizationToken = "mrl_4"
+            MoralModifier = 60
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{eef206d0-1291-425c-91ac-ac45b7d248cc}
+            Value = 0.125
+            LocalizationToken = "mrl_4"
+            MoralModifier = 50
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_Aero_Engaged,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{f4c696d4-ac99-4a42-a8ba-a11bda3a5bcc}
+            Value = 0.25
+            LocalizationToken = "mrl_3"
+            MoralModifier = 40
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_Aero_Engaged_2,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{a113b342-0ea0-4c32-9a68-a10da73fefcc}
+            Value = 0.375
+            LocalizationToken = "mrl_3"
+            MoralModifier = 30
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_Aero_Stressed,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{cb6ae7a2-d3fe-482f-ad83-a493e138a6cc}
+            Value = 0.5
+            LocalizationToken = "mrl_2"
+            MoralModifier = 20
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_Aero_Suppressed,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{981c7dc1-4885-42be-a25b-a0e3145853tc}
+            Value = 0.625
+            LocalizationToken = "mrl_2"
+            MoralModifier = 10
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_Aero_Suppressed_2,
+            ]
+        ),
+		TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{923c7dc1-4885-42be-a25b-a0e36758a3lc}
+            Value = 0.75
+            LocalizationToken = "mrl_1"
+            MoralModifier = 0
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_Aero_Pinned,
+            ]
+        ),
+		TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{183c7dc1-4885-42be-a25b-a0e39758a3yc}
+            Value = 0.875
+            LocalizationToken = "mrl_1"
+            MoralModifier = -10
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_Aero_Cowering,
+				$/GFX/EffectCapacity/UnitEffect_evac_avion,
+            ]
+        ),
+    ]
+)
+export DamageLevelsPackDescriptor_ArtillerieInf_packSupp is TDamageLevelsPackDescriptor
+(
+    DescriptorId = GUID:{bbd98092-57b7-4907-b811-9634b47463be}
+    DamageLevelsDescriptors = [
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{e70d4688-ce19-4252-afe0-73c3c4708930}
+            Value = 0
+            LocalizationToken = "CALM"
+            AnimationType = ESoldierSuppressStatus/Operational
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{3ac7387f-9555-48ee-90c1-e1c27861ec0f}
+            Value = 0.125
+            LocalizationToken = "ENGAGED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_ArtInf_Engaged,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{8335aa01-f72e-4ba3-82e6-16b843d289c2}
+            Value = 0.25
+            LocalizationToken = "WORRIED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_ArtInf_Stressed,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{a2870b16-d67f-41a2-afa9-13eca4689b5e}
+            Value = 0.5
+            LocalizationToken = "STRESSED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_ArtInf_Suppressed,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{138bdea4-d28b-4136-9cf1-4ede51075ef5}
+            Value = 0.75
+            LocalizationToken = "SHAKEN"
+            AnimationType = ESoldierSuppressStatus/Pinned
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_ArtInf_Pinned,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{52150b31-c771-4c14-9c5a-2bfae5326fac}
+            Value = 0.875
+            LocalizationToken = "PINNED"
+            AnimationType = ESoldierSuppressStatus/Cowering
+            FeedbackOnSelf = "OnUnitPanicking"
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_ArtInf_Cowering,
+            ]
+        ),
+    ]
+)
+export DamageLevelsPackDescriptor_ArtyUnits_packSupp is TDamageLevelsPackDescriptor
+(
+    DescriptorId = GUID:{e682ec45-c730-4e4f-84a8-0b35443ff000}
+    DamageLevelsDescriptors = [
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{87629e3b-506a-43de-9209-1eba8b91a191}
+            Value = 0
+            LocalizationToken = "mrl_4"
+            AnimationType = ESoldierSuppressStatus/Operational
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_ArtyUnit_Cohesion_High,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{72ee05b3-14e3-4a7c-9a91-85b975c649ac}
+            Value = 0.125
+            LocalizationToken = "mrl_4"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_ArtyUnit_Cohesion_High,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{d3b1620c-3e57-4e10-80c1-1da79230c1ce}
+            Value = 0.25
+            LocalizationToken = "mrl_3"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_ArtyUnit_Cohesion_Normal,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{0936d0bd-3345-4531-9b9c-2d6967e9e923}
+            Value = 0.5
+            LocalizationToken = "mrl_2"
+            AnimationType = ESoldierSuppressStatus/Pinned
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_ArtyUnit_Cohesion_Mediocre,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{4b089a4a-be8c-41b6-ad15-21bf7a254b31}
+            Value = 0.75
+            LocalizationToken = "mrl_1"
+            AnimationType = ESoldierSuppressStatus/Pinned
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_ArtyUnit_Cohesion_Low,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{c1bead6d-525a-4967-b93b-9b54abb8b43a}
+            Value = 0.875
+            LocalizationToken = "mrl_1"
+            AnimationType = ESoldierSuppressStatus/Cowering
+            FeedbackOnSelf = "OnUnitPanicking"
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_ArtyUnit_Cohesion_Low,
+                $/GFX/EffectCapacity/UnitEffect_Baisse_Dangerosite,
+            ]
+        ),
+    ]
+)
+export DamageLevelsPackDescriptor_Bombardier_Cluster_packSupp is TDamageLevelsPackDescriptor
+(
+    DescriptorId = GUID:{95770a77-5cb1-4e64-9495-cfa50be74330}
+    DamageLevelsDescriptors = [
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{812661d2-2cbd-4a4d-a25b-6716667e5d5f}
+            Value = 0
+            LocalizationToken = "CALM"
+            AnimationType = ESoldierSuppressStatus/Operational
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{78804522-680e-4da8-965f-4f52bf447aa7}
+            Value = 0.125
+            LocalizationToken = "ENGAGED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{28b82e26-0213-4510-9b78-0cf8dfb7071c}
+            Value = 0.25
+            LocalizationToken = "WORRIED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{3ed8a14b-cb6a-4825-87e4-ee1fa8375131}
+            Value = 0.5
+            LocalizationToken = "STRESSED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{b6bf3d19-14fb-442e-9d10-803236c84088}
+            Value = 0.75
+            LocalizationToken = "SHAKEN"
+            AnimationType = ESoldierSuppressStatus/Pinned
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{9525d50b-e645-4574-b627-196e575bb8e0}
+            Value = 0.875
+            LocalizationToken = "PANICKED"
+            AnimationType = ESoldierSuppressStatus/Cowering
+            FeedbackOnSelf = "OnUnitPanicking"
+            EffectsPacks = [
+            ]
+        ),
+    ]
+)
+export DamageLevelsPackDescriptor_Bombardier_Leger_packSupp is TDamageLevelsPackDescriptor
+(
+    DescriptorId = GUID:{5a211ddb-634e-4681-85d1-9a0c6cbc8935}
+    DamageLevelsDescriptors = [
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{1c7b5dfe-ab68-4d44-b26e-63cf7ae0eb86}
+            Value = 0
+            LocalizationToken = "CALM"
+            AnimationType = ESoldierSuppressStatus/Operational
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{fd4db636-437c-45d9-8030-1be36ec81e94}
+            Value = 0.125
+            LocalizationToken = "ENGAGED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Dispersion_Bombes_plus25,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{a4d90806-72f3-4c82-8543-9595ecb285e8}
+            Value = 0.25
+            LocalizationToken = "WORRIED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Dispersion_Bombes_plus50,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{380cd252-a02a-4131-8261-3dd51907f260}
+            Value = 0.5
+            LocalizationToken = "STRESSED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Dispersion_Bombes_plus100,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{03318a41-99b4-4b6a-b201-1a4b3d60e47f}
+            Value = 0.75
+            LocalizationToken = "SHAKEN"
+            AnimationType = ESoldierSuppressStatus/Pinned
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Dispersion_Bombes_plus150,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{58a1ac5e-505c-43ae-9d09-bda5af21dead}
+            Value = 0.875
+            LocalizationToken = "PANICKED"
+            AnimationType = ESoldierSuppressStatus/Cowering
+            FeedbackOnSelf = "OnUnitPanicking"
+            EffectsPacks = [
+            ]
+        ),
+    ]
+)
+export DamageLevelsPackDescriptor_Bombardier_Lourd_packSupp is TDamageLevelsPackDescriptor
+(
+    DescriptorId = GUID:{55681cc9-af7f-4ace-a516-35e4b1995ced}
+    DamageLevelsDescriptors = [
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{490eb44e-e1c0-44b5-8809-b3237714f24b}
+            Value = 0
+            LocalizationToken = "CALM"
+            AnimationType = ESoldierSuppressStatus/Operational
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{4e7ed361-1b99-4440-8010-8abe6ac10e16}
+            Value = 0.125
+            LocalizationToken = "ENGAGED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Dispersion_Bombes_plus100,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{6d693186-e1b2-4166-918c-eb6572a99591}
+            Value = 0.25
+            LocalizationToken = "WORRIED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Dispersion_Bombes_plus150,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{bf39f6a9-3efe-4e41-b277-3e7b07b050dc}
+            Value = 0.5
+            LocalizationToken = "STRESSED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Dispersion_Bombes_plus200,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{cb49f2e6-6e67-4e81-aa07-f9a31fc9885c}
+            Value = 0.75
+            LocalizationToken = "SHAKEN"
+            AnimationType = ESoldierSuppressStatus/Pinned
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Dispersion_Bombes_plus300,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{cf71b578-6250-445b-a7f2-6aaee414cdd4}
+            Value = 0.875
+            LocalizationToken = "PANICKED"
+            AnimationType = ESoldierSuppressStatus/Cowering
+            FeedbackOnSelf = "OnUnitPanicking"
+            EffectsPacks = [
+            ]
+        ),
+    ]
+)
+export DamageLevelsPackDescriptor_CanonAT_packSupp is TDamageLevelsPackDescriptor
+(
+    DescriptorId = GUID:{6035e583-c604-41d3-9cf3-fd05b404f97a}
+    DamageLevelsDescriptors = [
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{a517d88e-e43b-48c3-99b3-5c803cfd9021}
+            Value = 0
+            LocalizationToken = "CALM"
+            AnimationType = ESoldierSuppressStatus/Operational
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{6ad5898f-36db-4e73-abd9-2cc65cdbfb9a}
+            Value = 0.125
+            LocalizationToken = "ENGAGED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_CanonAT_Engaged,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{9900659b-a70e-470d-be12-7c37970a90ba}
+            Value = 0.25
+            LocalizationToken = "WORRIED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_CanonAT_Stressed,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{d8a6f780-3029-4968-a254-25f6f750e716}
+            Value = 0.5
+            LocalizationToken = "STRESSED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_CanonAT_Suppressed,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{e24ba949-c718-45e1-a122-b8bff5661fd4}
+            Value = 0.75
+            LocalizationToken = "SHAKEN"
+            AnimationType = ESoldierSuppressStatus/Pinned
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_CanonAT_Pinned,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{51463e56-bd3c-48aa-ba83-266e24ce3df1}
+            Value = 0.875
+            LocalizationToken = "PINNED"
+            AnimationType = ESoldierSuppressStatus/Cowering
+            FeedbackOnSelf = "OnUnitPanicking"
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_CanonAT_Cowering,
+            ]
+        ),
+    ]
+)
+export DamageLevelsPackDescriptor_Default_pack_paliers_suppression is TDamageLevelsPackDescriptor
+(
+    DescriptorId = GUID:{b701f707-92ff-4fe6-9c93-9b825f85a42c}
+    DamageLevelsDescriptors = [
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{1bbff4bf-f3a4-4a62-898a-536c441b1219}
+            Value = 0
+            LocalizationToken = "CALM"
+            AnimationType = ESoldierSuppressStatus/Operational
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{bdba440d-52b8-41ac-851a-c4b681b42421}
+            Value = 0.125
+            LocalizationToken = "ENGAGED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Nb_Places_Transport_0,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{d73e9761-a10b-4268-bdfb-786d2ddfe41b}
+            Value = 0.25
+            LocalizationToken = "WORRIED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Nb_Places_Transport_0,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{4dd2a742-8f4d-4c5b-9de4-b47de4256395}
+            Value = 0.5
+            LocalizationToken = "STRESSED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{1e61b074-2776-46ba-be5e-e4c34978ea13}
+            Value = 0.75
+            LocalizationToken = "SHAKEN"
+            AnimationType = ESoldierSuppressStatus/Pinned
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{88e97985-e380-482f-aece-903a1929f6ae}
+            Value = 0.875
+            LocalizationToken = "PANICKED"
+            AnimationType = ESoldierSuppressStatus/Cowering
+            EffectsPacks = [
+            ]
+        ),
+    ]
+)
+export DamageLevelsPackDescriptor_GroundUnits_packSupp is TDamageLevelsPackDescriptor
+(
+    DescriptorId = GUID:{e6812caa-2e57-4247-9583-3c2518472857}
+    DamageLevelsDescriptors = [
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{aa486b35-ae8d-48d7-a975-ec7f60dec8cc}
+            Value = 0
+            LocalizationToken = "mrl_4"
+            MoralModifier = 60
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{eef206d0-1291-425c-91ac-6c45b7d248cc}
+            Value = 0.125
+            LocalizationToken = "mrl_4"
+            MoralModifier = 50
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_Vehicle_Engaged,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{f4c696d4-ac99-4a42-a8ba-b11bda3a5bcc}
+            Value = 0.25
+            LocalizationToken = "mrl_3"
+            MoralModifier = 40
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_Vehicle_Engaged_2,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{a113b342-0ea0-4c32-9a68-410da73fefcc}
+            Value = 0.375
+            LocalizationToken = "mrl_3"
+            MoralModifier = 30
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_Vehicle_Stressed,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{cb6ae7a2-d3fe-482f-ad83-7493e138a6cc}
+            Value = 0.5
+            LocalizationToken = "mrl_2"
+            MoralModifier = 20
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_Vehicle_Suppressed,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{183c7dc1-4885-42be-a25b-70e31659a3tc}
+            Value = 0.625
+            LocalizationToken = "mrl_2"
+            MoralModifier = 10
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_Vehicle_Suppressed_2,
+            ]
+        ),
+		TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{973c7dc1-4885-42be-a25b-70e36758a3lc}
+            Value = 0.75
+            LocalizationToken = "mrl_1"
+            MoralModifier = 0
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_Vehicle_Pinned,
+            ]
+        ),
+		TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{989c7dc1-4885-42be-a25b-70e39758a3yc}
+            Value = 0.875
+            LocalizationToken = "mrl_1"
+            MoralModifier = -10
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_Vehicle_Cowering,
+            ]
+        ),
+    ]
+)
+export DamageLevelsPackDescriptor_Infanterie_packSupp is TDamageLevelsPackDescriptor
+(
+    DescriptorId = GUID:{cbc745d2-9548-4702-9db7-b2f47874d2d0}
+    DamageLevelsDescriptors = [
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{aa486b35-ae8d-48d7-a975-ec7f60dec89c}
+            Value = 0
+            LocalizationToken = "mrl_4"
+            MoralModifier = 60
+            AnimationType = ESoldierSuppressStatus/Operational
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{eef206d0-1291-425c-91ac-6c45b7d24801}
+            Value = 0.125
+            LocalizationToken = "mrl_4"
+            MoralModifier = 50
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Infanterie_Engaged,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{f4c696d4-ac99-4a42-a8ba-b11bda3a5bd7}
+            Value = 0.25
+            LocalizationToken = "mrl_3"
+            MoralModifier = 40
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Infanterie_Engaged_2,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{a113b342-0ea0-4c32-9a68-410da73fef61}
+            Value = 0.375
+            LocalizationToken = "mrl_3"
+            MoralModifier = 30
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Infanterie_Stressed,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{cb6ae7a2-d3fe-482f-ad83-7493e138a68e}
+            Value = 0.5
+            LocalizationToken = "mrl_2"
+            MoralModifier = 20
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Infanterie_Suppressed,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{983b7dc1-4885-42be-a25b-70e38758a320}
+            Value = 0.625
+            LocalizationToken = "mrl_2"
+            MoralModifier = 10
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Infanterie_Suppressed_2,
+            ]
+        ),
+		TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{123c7dc1-4885-42be-a25b-70e34758a3aa}
+            Value = 0.75
+            LocalizationToken = "mrl_1"
+            MoralModifier = 0
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Infanterie_Pinned,
+            ]
+        ),
+		TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{563c7dc1-4885-42be-a25b-70e32758a3bb}
+            Value = 0.875
+            LocalizationToken = "mrl_1"
+            MoralModifier = -10
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Infanterie_Cowering,
+            ]
+        ),
+    ]
+)
+export DamageLevelsPackDescriptor_Artillerie_packSupp is TDamageLevelsPackDescriptor
+(
+    DescriptorId = GUID:{cbc785d2-9598-4709-9db7-b2f49874d2d0}
+    DamageLevelsDescriptors = [
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{a4486b35-ae8d-48d4-a975-ec7460dec89c}
+            Value = 0
+            LocalizationToken = "mrl_4"
+            MoralModifier = 60
+            AnimationType = ESoldierSuppressStatus/Operational
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{eef204d0-1491-225c-92ac-6c45b3d24801}
+            Value = 0.125
+            LocalizationToken = "mrl_4"
+            MoralModifier = 50
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Artillerie_Engaged,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{f4c69634-ac29-4142-a81a-b112da3a5bd7}
+            Value = 0.25
+            LocalizationToken = "mrl_3"
+            MoralModifier = 40
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Artillerie_Engaged_2,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{a1134342-0e40-4432-9a48-414da23fef61}
+            Value = 0.375
+            LocalizationToken = "mrl_3"
+            MoralModifier = 30
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Artillerie_Stressed,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{cb5ae7a2-d5fe-452f-a583-7495e138a68e}
+            Value = 0.5
+            LocalizationToken = "mrl_2"
+            MoralModifier = 20
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Artillerie_Suppressed,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{98357dc1-4855-425e-225b-70e33758a320}
+            Value = 0.625
+            LocalizationToken = "mrl_2"
+            MoralModifier = 10
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Artillerie_Suppressed_2,
+            ]
+        ),
+		TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{125c7dc1-5885-45be-125b-20e34758a3aa}
+            Value = 0.75
+            LocalizationToken = "mrl_1"
+            MoralModifier = 0
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Artillerie_Pinned,
+            ]
+        ),
+		TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{523c7dc1-4285-12be-225b-10e32758a3bb}
+            Value = 0.875
+            LocalizationToken = "mrl_1"
+            MoralModifier = -10
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Artillerie_Cowering,
+            ]
+        ),
+    ]
+)
+export DamageLevelsPackDescriptor_Moral_packSupp is TDamageLevelsPackDescriptor
+(
+    DescriptorId = GUID:{b4247dc2-93e4-40b9-b4af-1dd4bed403d9}
+    DamageLevelsDescriptors = [
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{b7abce68-ead1-45b2-964f-487d32befbfe}
+            Value = 0
+            LocalizationToken = "moral1"
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{adb008d1-a07a-44c5-bc84-ea338871f748}
+            Value = 0.3
+            LocalizationToken = "STRESSED"
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{a3acb334-cd15-48ba-bfb1-6463e71e3e80}
+            Value = 0.6
+            LocalizationToken = "moral3"
+            FeedbackOnSelf = "OnUnitPanicking"
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{b752e53e-a4f2-43c6-93b5-522efc8c030f}
+            Value = 0.875
+            LocalizationToken = "moral3"
+            FeedbackOnSelf = "OnUnitPanicking"
+            EffectsPacks = [
+            ]
+        ),
+    ]
+)
+export DamageLevelsPackDescriptor_Multiroles_bombardier_packSupp is TDamageLevelsPackDescriptor
+(
+    DescriptorId = GUID:{5a700165-6ed1-4a55-9da0-e5178fcfb44c}
+    DamageLevelsDescriptors = [
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{bf5be2c2-c55b-4e15-b821-b46aecccbf90}
+            Value = 0
+            LocalizationToken = "CALM"
+            AnimationType = ESoldierSuppressStatus/Operational
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{c5e79446-9e78-4376-ac07-91c2e41bfb1c}
+            Value = 0.125
+            LocalizationToken = "ENGAGED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Dispersion_Bombes_plus150,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{eb5fda94-75ff-4fef-9cd4-74c6695c8c34}
+            Value = 0.25
+            LocalizationToken = "WORRIED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Dispersion_Bombes_plus200,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{5c936ef1-8ac3-4fcd-9add-6ec0ebca836d}
+            Value = 0.5
+            LocalizationToken = "STRESSED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Dispersion_Bombes_plus300,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{043dde12-d234-49e8-a5d7-04641b89e53f}
+            Value = 0.75
+            LocalizationToken = "SHAKEN"
+            AnimationType = ESoldierSuppressStatus/Pinned
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{4b7515e9-2364-47d3-8147-557f6a72c0c1}
+            Value = 0.875
+            LocalizationToken = "PANICKED"
+            AnimationType = ESoldierSuppressStatus/Cowering
+            FeedbackOnSelf = "OnUnitPanicking"
+            EffectsPacks = [
+            ]
+        ),
+    ]
+)
+export DamageLevelsPackDescriptor_Multiroles_packSupp is TDamageLevelsPackDescriptor
+(
+    DescriptorId = GUID:{e3a4a647-3424-4336-a5bf-7ba0744a0cfe}
+    DamageLevelsDescriptors = [
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{e83588e9-b3fb-4f3d-93a0-47cef30057d0}
+            Value = 0
+            LocalizationToken = "CALM"
+            AnimationType = ESoldierSuppressStatus/Operational
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{5e9ed3fd-5b53-4d56-87a7-2700faf1e526}
+            Value = 0.125
+            LocalizationToken = "ENGAGED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Dispersion_Bombes_plus25,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{cfdd3fdb-2ec9-4627-a76f-04deee6bdf78}
+            Value = 0.25
+            LocalizationToken = "WORRIED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Dispersion_Bombes_plus50,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{64f92ea5-1c98-4cae-988a-c620087a4e17}
+            Value = 0.5
+            LocalizationToken = "STRESSED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Dispersion_Bombes_plus100,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{7003439b-0fcb-4a3e-9b6a-8a42a5a209fb}
+            Value = 0.75
+            LocalizationToken = "SHAKEN"
+            AnimationType = ESoldierSuppressStatus/Pinned
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{df39fe45-369a-446b-aada-c6a9b21ef944}
+            Value = 0.875
+            LocalizationToken = "PANICKED"
+            AnimationType = ESoldierSuppressStatus/Cowering
+            FeedbackOnSelf = "OnUnitPanicking"
+            EffectsPacks = [
+            ]
+        ),
+    ]
+)
+export DamageLevelsPackDescriptor_New_Default_packSuppression is TDamageLevelsPackDescriptor
+(
+    DescriptorId = GUID:{e4c1ee59-c732-4b07-9194-df8183113e89}
+    DamageLevelsDescriptors = [
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{cbcf340d-7cd3-44ff-9508-fb68121cbda0}
+            Value = 0
+            LocalizationToken = "CALM"
+            AnimationType = ESoldierSuppressStatus/Operational
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{44bf1fb2-881f-4c17-8b24-5cd2f2f9dc3d}
+            Value = 0.25
+            LocalizationToken = "WORRIED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Default_Worried,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{ba0e5b15-a9f4-4868-9f4c-570d8046d623}
+            Value = 0.5
+            LocalizationToken = "STRESSED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Default_Stressed,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{d32c77af-848f-40f8-a98a-fde792ecca4c}
+            Value = 0.75
+            LocalizationToken = "PANICKED"
+            AnimationType = ESoldierSuppressStatus/Suppressed
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Default_Panicked,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{109d4918-1f5c-4d4a-b153-d22e8ea908dc}
+            Value = 0.875
+            LocalizationToken = "PINNED"
+            AnimationType = ESoldierSuppressStatus/Cowering
+            EffectsPacks = [
+                $/GFX/EffectCapacity/UnitEffect_Infanterie_Cowering,
+            ]
+        ),
+    ]
+)
+export DamageLevelsPackDescriptor_helo_packSupp is TDamageLevelsPackDescriptor
+(
+    DescriptorId = GUID:{ba0a7f2b-8d01-4d59-872b-ddd4e0bf3c10}
+    DamageLevelsDescriptors = [
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{aa486b35-ae8d-48d7-a975-eh7f60dec8cc}
+            Value = 0
+            LocalizationToken = "mrl_4"
+            MoralModifier = 60
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{eef206d0-1291-425c-91ac-6h45b7d248cc}
+            Value = 0.125
+            LocalizationToken = "mrl_4"
+            MoralModifier = 50
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_Aero_Engaged,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{f4c696d4-ac99-4a42-a8ba-bh1bda3a5bcc}
+            Value = 0.25
+            LocalizationToken = "mrl_3"
+            MoralModifier = 40
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_Aero_Engaged_2,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{a113b342-0ea0-4c32-9a68-4h0da73fefcc}
+            Value = 0.375
+            LocalizationToken = "mrl_3"
+            MoralModifier = 30
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_Aero_Stressed,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{cb6ae7a2-d3fe-482f-ad83-7h93e138a6cc}
+            Value = 0.5
+            LocalizationToken = "mrl_2"
+            MoralModifier = 20
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_Aero_Suppressed,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{893c7dc1-4885-42be-a25b-7he3175993tc}
+            Value = 0.625
+            LocalizationToken = "mrl_2"
+            MoralModifier = 10
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_Aero_Suppressed_2,
+            ]
+        ),
+		TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{903c7dc1-4885-42be-a25b-7he36758a3lc}
+            Value = 0.75
+            LocalizationToken = "mrl_1"
+            MoralModifier = 0
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_Aero_Pinned,
+            ]
+        ),
+		TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{113c7dc1-4885-42be-a25b-7he39758a3yc}
+            Value = 0.875
+            LocalizationToken = "mrl_1"
+            MoralModifier = -10
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_Aero_Cowering,
+            ]
+        ),
+    ]
+)
+
+export DamageLevelsPackDescriptor_Default_pack_paliers_degats_phy is TDamageLevelsPackDescriptor
+(
+    DescriptorId = GUID:{1eceabc4-2c92-41e8-9df2-eb11cc9a75b8}
+    DamageLevelsDescriptors = [
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{a2c36381-241f-4634-8b1b-0c0e1d9ccc30}
+            Value = 0.1
+            MoralModifier = -5
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{f67fabdc-f81a-467f-ab0b-1523273c54e8}
+            Value = 0.2
+            MoralModifier = -10
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{ab9d47f7-9b4e-4da9-b20e-bf502f011267}
+            Value = 0.3
+            MoralModifier = -15
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{0c8dfd47-e14d-419b-a92e-6a36b0eae4fb}
+            Value = 0.4
+            MoralModifier = -20
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{2eec674f-a069-4dd4-a66f-5add52bc9b70}
+            Value = 0.66
+            MoralModifier = -25
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{621a4963-da91-46cb-8c6d-27a95f868ec8}
+            Value = 0.5
+            MoralModifier = -30
+            EffectsPacks = [
+            ]
+        ),
+		TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{1b9d37f7-9b3e-4da9-b202-4f502f711267}
+            Value = 0.6
+            MoralModifier = -35
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{058df847-e14d-419b-a92e-6a35b0e7e467}
+            Value = 0.7
+            MoralModifier = -40
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{5e7c671f-a069-4dd4-a66f-5add577c9b70}
+            Value = 0.8
+            MoralModifier = -45
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{63154363-da91-42cb-8c6d-27a95f867ec8}
+            Value = 0.9
+            MoralModifier = -50
+            EffectsPacks = [
+            ]
+        ),
+    ]
+)
+export DamageLevelsPackDescriptor_Avion_pack_paliers_degats_phy is TDamageLevelsPackDescriptor
+(
+    DescriptorId = GUID:{13ceab34-2c92-41e8-9d32-eb11c29a75b8}
+    DamageLevelsDescriptors = [
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{92c56381-241f-4234-671b-0c931d9ccc37}
+            Value = 0.1
+            MoralModifier = -5
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{f77fab9c-f87a-467f-ab0b-1593273754e8}
+            Value = 0.2
+            MoralModifier = -10
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{a79d47f9-9749-4da9-b20e-bf579f011297}
+            Value = 0.3
+            MoralModifier = -15
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{0789fd47-e94d-4199-a92e-673690e7e4fb}
+            Value = 0.4
+            MoralModifier = -20
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{2e7c679f-a079-4dd4-a66f-9add527c9b70}
+            Value = 0.66
+            MoralModifier = -25
+            EffectsPacks = [
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{62174963-d991-467b-8c6d-27a95f878ec8}
+            Value = 0.5
+            MoralModifier = -30
+            EffectsPacks = [
+            ]
+        ),
+		TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{1b9d77f7-9b9e-4d79-b207-4f502f771267}
+            Value = 0.6
+            MoralModifier = -35
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_evac_avion,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{058df747-e14d-417b-a927-6a95b0e77467}
+            Value = 0.7
+            MoralModifier = -40
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_evac_avion,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{5e7c791f-a067-4dd4-a669-5add777c9770}
+            Value = 0.8
+            MoralModifier = -45
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_evac_avion,
+            ]
+        ),
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{63194763-da91-42cb-8c9d-27a97f967ec8}
+            Value = 0.9
+            MoralModifier = -50
+            EffectsPacks = [
+				$/GFX/EffectCapacity/UnitEffect_evac_avion,
+            ]
+        ),
+    ]
+)
+
+export DamageLevelsPackDescriptor_Default_pack_paliers_stun is TDamageLevelsPackDescriptor
+(
+    DescriptorId = GUID:{a15b3e65-ceba-4c2b-ad0b-b23a1439428e}
+    DamageLevelsDescriptors = [
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{61451544-2ab2-4d30-9522-461a0f8dcef7}
+            Value = 0
+            EffectsPacks = [
+            ]
+        ),
+    ]
+)
+export DamageLevelsPackDescriptor_Unit_packNoStun is TDamageLevelsPackDescriptor
+(
+    DescriptorId = GUID:{6605c12a-44c7-4c67-befc-aaea45d1cdee}
+    DamageLevelsDescriptors = [
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{94f96cd8-fac8-4f22-83c5-ab965ba74ff1}
+            Value = 0
+            EffectsPacks = [
+            ]
+        ),
+    ]
+)
+export DamageLevelsPackDescriptor_Unit_packStun is TDamageLevelsPackDescriptor
+(
+    DescriptorId = GUID:{6aa7c2a1-a2de-40e7-ad34-17f6fedf56da}
+    DamageLevelsDescriptors = [
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{545cdc9d-4892-4a44-9a1a-16efd979b270}
+            Value = 0.0
+            EffectsPacks = [
+            ]
+        ),
+    ]
+)
+export DamageLevelsPackDescriptor_Unit_packStun_Artillerie is TDamageLevelsPackDescriptor
+(
+    DescriptorId = GUID:{a6fa675a-6ef6-49e9-b797-e4e91481a78d}
+    DamageLevelsDescriptors = [
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{6c673f97-2f89-4eec-8d3b-ef630718e112}
+            Value = 0.0
+            EffectsPacks = [
+            ]
+        ),
+    ]
+)
+export DamageLevelsPackDescriptor_Unit_packStun_aa is TDamageLevelsPackDescriptor
+(
+    DescriptorId = GUID:{64218ca1-523a-4df2-bc3c-8398436e2b64}
+    DamageLevelsDescriptors = [
+        TDamageLevelDescriptor
+        (
+            DescriptorId = GUID:{fbb66f8f-f096-4a7e-b331-8bf3d46d37f2}
+            Value = 0.0
+            EffectsPacks = [
+            ]
+        ),
+    ]
+)

@@ -1,0 +1,233 @@
+// -------------------------------------------------------------------------------------------------
+// Infanterie
+// -------------------------------------------------------------------------------------------------
+
+// Ratio de régénération des points de suppressions suivant le temps passé depuis la dernière suppression reçue
+// Possibilité d'enlever/rajouter des lignes dans le tableau
+// la première valeur est le temps, la seconde les points régénérés
+Infanterie_SuppressDamagesRegenRatioList is
+[
+	[1,   1],
+    [10,   2],
+	[20,   3],
+    [30,   4],
+	[40,   5],
+	[50,   6],
+    [60,   7],
+	[70,   8],
+	[80,   9],
+    [90,   10],     
+]
+
+// Points de "stun" récupérés par seconde
+Infanterie_StunDamagesRegen is 9999
+
+// Dégâts de "stun" que l'unité doit atteindre pour être stunned (dégâts augmentant avec les dégâts de suppressions et regénérés avec StunDamagesRegen)
+Infanterie_MaxStunDamages is 9999
+
+Infanterie_MaxSuppressionDamages_2 is 1200
+
+Infanterie_MaxSuppressionDamages_3 is 1300
+
+Infanterie_MaxSuppressionDamages_4 is 1400
+
+Infanterie_MaxSuppressionDamages_5 is 1500
+
+Infanterie_MaxSuppressionDamages_6 is 1600
+
+Infanterie_MaxSuppressionDamages_7 is 1700
+
+Infanterie_MaxSuppressionDamages_8 is 1800
+
+Infanterie_MaxSuppressionDamages_9 is 1900
+
+Infanterie_MaxSuppressionDamages is 2000
+
+Infanterie_MaxSuppressionDamages_11 is 2100
+
+Infanterie_MaxSuppressionDamages_12 is 2200
+
+Infanterie_MaxSuppressionDamages_13 is 2300
+
+Infanterie_MaxSuppressionDamages_14 is 2400
+
+Infanterie_MaxSuppressionDamages_15 is 2500
+
+Infanterie_MaxSuppressionDamages_16 is 2600
+
+Infanterie_MaxSuppressionDamages_17 is 2700
+
+Infanterie_MaxSuppressionDamages_18 is 2800
+
+Infanterie_MaxSuppressionDamages_19 is 2900
+
+Infanterie_MaxSuppressionDamages_20 is 3000
+
+// -------------------------------------------------------------------------------------------------
+// GroundUnit
+// -------------------------------------------------------------------------------------------------
+
+// Ratio de régénération des points de suppressions suivant le temps passé depuis la dernière suppression reçue
+// Possibilité d'enlever/rajouter des lignes dans le tableau
+// la première valeur est le temps, la seconde les points régénérés
+GroundUnit_SuppressDamagesRegenRatioList is
+[
+	[1,   1],
+    [11,   2],
+	[21,   3],
+    [31,   4],
+	[41,   5],
+	[51,   6],
+    [61,   7],
+	[71,   8],
+	[81,   9],
+    [91,   10],    
+]
+
+// Points de "stun" récupérés par seconde
+GroundUnit_StunDamagesRegen is 9999
+
+// Dégâts de "stun" que l'unité doit atteindre pour être stunned (dégâts augmentant avec les dégâts de suppressions et regénérés avec StunDamagesRegen)
+GroundUnit_MaxStunDamages is 9999
+
+GroundUnit_MaxSuppressionDamages is 2000
+
+GroundUnit_MaxSuppressionDamages_2 is 2200
+
+GroundUnit_MaxSuppressionDamages_3 is 2400
+
+GroundUnit_MaxSuppressionDamages_4 is 2600
+
+GroundUnit_MaxSuppressionDamages_5 is 2800
+
+GroundUnit_MaxSuppressionDamages_6 is 3000
+
+GroundUnit_MaxSuppressionDamages_7 is 3200
+
+GroundUnit_MaxSuppressionDamages_8 is 3400
+
+GroundUnit_MaxSuppressionDamages_9 is 3600
+
+GroundUnit_MaxSuppressionDamages_10 is 3800
+
+GroundUnit_MaxSuppressionDamages_11 is 4000
+
+GroundUnit_MaxSuppressionDamages_12 is 4200
+
+GroundUnit_MaxSuppressionDamages_13 is 4400
+
+GroundUnit_MaxSuppressionDamages_14 is 4600
+
+GroundUnit_MaxSuppressionDamages_15 is 4800
+
+GroundUnit_MaxSuppressionDamages_16 is 5000
+
+GroundUnit_MaxSuppressionDamages_17 is 5200
+
+GroundUnit_MaxSuppressionDamages_18 is 5400
+
+GroundUnit_MaxSuppressionDamages_19 is 5600
+
+GroundUnit_MaxSuppressionDamages_20 is 5800
+
+GroundUnit_MaxSuppressionDamages_21 is 6000
+
+
+// -------------------------------------------------------------------------------------------------
+// Airplane
+// -------------------------------------------------------------------------------------------------
+
+// Ratio de régénération des points de suppressions suivant le temps passé depuis la dernière suppression reçue
+// Possibilité d'enlever/rajouter des lignes dans le tableau
+Airplane_SuppressDamagesRegenRatioList is
+[
+	[1,   1],
+    [2,   2],
+	[3,   3],
+    [4,   4],
+	[5,   5],
+	[6,   6],
+    [7,   7],
+	[8,   8],
+	[9,   9],
+    [10,   10],
+]
+
+// Points de "stun" récupérés par seconde
+Airplane_StunDamagesRegen is 9999
+
+// Dégâts de "stun" que l'unité doit atteindre pour être stunned (dégâts augmentant avec les dégâts de suppressions et regénérés avec StunDamagesRegen)
+Airplane_MaxStunDamages is 9999
+
+Airplane_MaxSuppressionDamages is 2000
+
+
+
+// -------------------------------------------------------------------------------------------------
+// Helico
+// -------------------------------------------------------------------------------------------------
+
+// Ratio de régénération des points de suppressions suivant le temps passé depuis la dernière suppression reçue
+// Possibilité d'enlever/rajouter des lignes dans le tableau
+Helico_SuppressDamagesRegenRatioList is
+[
+	[1,   1],
+    [6,   2],
+	[11,   3],
+    [16,   4],
+	[21,   5],
+	[26,   6],
+    [31,   7],
+	[36,   8],
+	[41,   9],
+    [46,   10],
+]
+
+// Points de "stun" récupérés par seconde
+Helico_StunDamagesRegen is 9999
+
+// Dégâts de "stun" que l'unité doit atteindre pour être stunned (dégâts augmentant avec les dégâts de suppressions et regénérés avec StunDamagesRegen)
+Helico_MaxStunDamages is 9999
+
+Helico_MaxSuppressionDamages is 2000
+
+
+
+// -------------------------------------------------------------------------------------------------
+// Building
+// -------------------------------------------------------------------------------------------------
+
+// Ratio de régénération des points de suppressions suivant le temps passé depuis la dernière suppression reçue
+// Possibilité d'enlever/rajouter des lignes dans le tableau
+Building_SuppressDamagesRegenRatioList is
+[
+    [20,     20],   
+]
+
+// Points de "stun" récupérés par seconde
+Building_StunDamagesRegen is 10
+
+// Dégâts de "stun" que l'unité doit atteindre pour être stunned (dégâts augmentant avec les dégâts de suppressions et regénérés avec StunDamagesRegen)
+Building_MaxStunDamages is 500
+
+Building_MaxSuppressionDamages is 0
+
+
+// -------------------------------------------------------------------------------------------------
+// Missile
+// -------------------------------------------------------------------------------------------------
+
+// Ratio de régénération des points de suppressions suivant le temps passé depuis la dernière suppression reçue
+// Possibilité d'enlever/rajouter des lignes dans le tableau
+Missile_SuppressDamagesRegenRatioList is
+[
+    [20,     20],    
+]
+
+// Points de "stun" récupérés par seconde
+Missile_StunDamagesRegen is 10
+
+// Dégâts de "stun" que l'unité doit atteindre pour être stunned (dégâts augmentant avec les dégâts de suppressions et regénérés avec StunDamagesRegen)
+Missile_MaxStunDamages is 1000
+
+Missile_MaxSuppressionDamages is 0

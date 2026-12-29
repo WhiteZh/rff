@@ -1,0 +1,7 @@
+
+IntroSubtitles is
+[
+    TBUCKTextVideoIntroOneSubtitleDescriptor(StartTimeInSeconds = 235),
+]
+
+CurrentVideoLogo is template_VideoLogo(VideoFile = 'GameData:/Assets/Videos/Logo/intro.webm' SubtitleComponent = template_VideoLogoSubtitles(Subtitles = ~/IntroSubtitles))

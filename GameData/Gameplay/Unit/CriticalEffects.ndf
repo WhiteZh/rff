@@ -1,0 +1,1315 @@
+export CriticalEffectModule_Vehicule_Arme             is TemplateCriticalEffectModule_GroundUnit()
+export CriticalEffectModule_Vehicule_ArmeSansTourelle is TemplateCriticalEffectModule_GroundUnit( PackEffetCritique = PackEffetCritique_VehiculeSansTourelle )
+export CriticalEffectModule_Vehicule_NonArme          is TemplateCriticalEffectModule_GroundUnit( PackEffetCritique = PackEffetCritique_VehiculeNonArme )
+export CriticalEffectModule_Helico_NonArme            is TemplateCriticalEffectModule_GroundUnit( PackEffetCritique = PackEffetCritique_HelicoNonArme )
+export CriticalEffectModule_Helico_Arme               is TemplateCriticalEffectModule_GroundUnit( PackEffetCritique = PackEffetCritique_HelicoArme )
+export CriticalEffectModule_Infanterie                is TemplateCriticalEffectModule_Infanterie()
+
+export CriticalEffectModule_Airplane is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,30)
+
+    EffectsOnFront =
+    [
+		CriticalEffect_HP_1(Roll = (1,1)),
+		CriticalEffect_HP_2(Roll = (2,2)),
+		CriticalEffect_HP_3(Roll = (3,3)),
+		CriticalEffect_HP_4(Roll = (4,4)),
+		CriticalEffect_HP_5(Roll = (5,5)),
+		CriticalEffect_HP_6(Roll = (6,6)),
+		CriticalEffect_HP_7(Roll = (7,7)),
+		CriticalEffect_HP_8(Roll = (8,8)),
+		CriticalEffect_HP_9(Roll = (9,9)),
+		CriticalEffect_HP_10(Roll = (10,10)),
+
+        AirplaneCriticalEffect_WingsDamaged(Roll = (1,2)),   //Wings damaged -> Loss 1 HP
+        AirplaneCriticalEffect_EngineOnFire(Roll = (3,4)),   //Engine on fire -> Death
+        AirplaneCriticalEffect_PropellerDamaged(Roll = (5,6)),   //Propeller damaged -> Loss 1 HP
+        AirplaneCriticalEffect_EngineDamaged(Roll = (7,8)),   //Engine damaged -> Loss 1 HP
+        AirplaneCriticalEffect_FloatCarburatorFailure(Roll = (9,10)),   //Float carburator failure -> lose control during 5s
+        AirplaneCriticalEffect_OilLeak(Roll = (11,12)),   //Oil leak -> Précision 0.5
+        AirplaneCriticalEffect_EngineOverheating(Roll = (13,14)),   //Engine Overheating -> Falling back
+        AirplaneCriticalEffect_EngineStalling(Roll = (15,16)),   //Engine stalling -> Falling back
+        AirplaneCriticalEffect_ElevatorDamaged(Roll = (17,18)),
+        AirplaneCriticalEffect_FuelTankLeaking(Roll = (19,20)),   //Fuel tank leaking -> Loss 1 HP
+        AirplaneCriticalEffect_RadiatorDamaged(Roll = (21,22)),   //Radiator damaged -> Loss 1 HP
+        AirplaneCriticalEffect_RadiatorOverheating(Roll = (23,24)),   //Radiator Overheating -> Falling back
+        AirplaneCriticalEffect_PilotInjured(Roll = (25,26)),   //Pilot injured -> Falling back
+        AirplaneCriticalEffect_PilotPanicked(Roll = (27,28)),   //Pilot panicked -> Falling back
+        AirplaneCriticalEffect_PilotUnconscious(Roll = (29,29)),   //Pilot unconscious  -> lose control during 5s
+        AirplaneCriticalEffect_WeaponsJammed(Roll = (30,30)),   //Weapons jammed -> No more shots
+    ]
+
+    EffectsOnSides =
+    [
+		CriticalEffect_HP_1(Roll = (1,1)),
+		CriticalEffect_HP_2(Roll = (2,2)),
+		CriticalEffect_HP_3(Roll = (3,3)),
+		CriticalEffect_HP_4(Roll = (4,4)),
+		CriticalEffect_HP_5(Roll = (5,5)),
+		CriticalEffect_HP_6(Roll = (6,6)),
+		CriticalEffect_HP_7(Roll = (7,7)),
+		CriticalEffect_HP_8(Roll = (8,8)),
+		CriticalEffect_HP_9(Roll = (9,9)),
+		CriticalEffect_HP_10(Roll = (10,10)),
+
+        AirplaneCriticalEffect_WingsDamaged(Roll = (1,2)),   //Wings damaged -> Loss 1 HP
+        AirplaneCriticalEffect_EngineOnFire(Roll = (3,4)),   //Engine on fire -> Death
+        AirplaneCriticalEffect_PropellerDamaged(Roll = (5,6)),   //Propeller damaged -> Loss 1 HP
+        AirplaneCriticalEffect_EngineDamaged(Roll = (7,8)),   //Engine damaged -> Loss 1 HP
+        AirplaneCriticalEffect_FloatCarburatorFailure(Roll = (9,10)),   //Float carburator failure -> lose control during 5s
+        AirplaneCriticalEffect_OilLeak(Roll = (11,12)),   //Oil leak -> Précision 0.5
+        AirplaneCriticalEffect_EngineOverheating(Roll = (13,14)),   //Engine Overheating -> Falling back
+        AirplaneCriticalEffect_EngineStalling(Roll = (15,16)),   //Engine stalling -> Falling back
+        AirplaneCriticalEffect_ElevatorDamaged(Roll = (17,18)),
+        AirplaneCriticalEffect_FuelTankLeaking(Roll = (19,20)),   //Fuel tank leaking -> Loss 1 HP
+        AirplaneCriticalEffect_RadiatorDamaged(Roll = (21,22)),   //Radiator damaged -> Loss 1 HP
+        AirplaneCriticalEffect_RadiatorOverheating(Roll = (23,24)),   //Radiator Overheating -> Falling back
+        AirplaneCriticalEffect_PilotInjured(Roll = (25,26)),   //Pilot injured -> Falling back
+        AirplaneCriticalEffect_PilotPanicked(Roll = (27,28)),   //Pilot panicked -> Falling back
+        AirplaneCriticalEffect_PilotUnconscious(Roll = (29,29)),   //Pilot unconscious  -> lose control during 5s
+        AirplaneCriticalEffect_WeaponsJammed(Roll = (30,30)),   //Weapons jammed -> No more shots
+    ]
+
+    EffectsOnRear =
+    [
+		CriticalEffect_HP_1(Roll = (1,1)),
+		CriticalEffect_HP_2(Roll = (2,2)),
+		CriticalEffect_HP_3(Roll = (3,3)),
+		CriticalEffect_HP_4(Roll = (4,4)),
+		CriticalEffect_HP_5(Roll = (5,5)),
+		CriticalEffect_HP_6(Roll = (6,6)),
+		CriticalEffect_HP_7(Roll = (7,7)),
+		CriticalEffect_HP_8(Roll = (8,8)),
+		CriticalEffect_HP_9(Roll = (9,9)),
+		CriticalEffect_HP_10(Roll = (10,10)),
+
+        AirplaneCriticalEffect_WingsDamaged(Roll = (1,2)),   //Wings damaged -> Loss 1 HP
+        AirplaneCriticalEffect_EngineOnFire(Roll = (3,4)),   //Engine on fire -> Death
+        AirplaneCriticalEffect_PropellerDamaged(Roll = (5,6)),   //Propeller damaged -> Loss 1 HP
+        AirplaneCriticalEffect_EngineDamaged(Roll = (7,8)),   //Engine damaged -> Loss 1 HP
+        AirplaneCriticalEffect_FloatCarburatorFailure(Roll = (9,10)),   //Float carburator failure -> lose control during 5s
+        AirplaneCriticalEffect_OilLeak(Roll = (11,12)),   //Oil leak -> Précision 0.5
+        AirplaneCriticalEffect_EngineOverheating(Roll = (13,14)),   //Engine Overheating -> Falling back
+        AirplaneCriticalEffect_EngineStalling(Roll = (15,16)),   //Engine stalling -> Falling back
+        AirplaneCriticalEffect_ElevatorDamaged(Roll = (17,18)),
+        AirplaneCriticalEffect_FuelTankLeaking(Roll = (19,20)),   //Fuel tank leaking -> Loss 1 HP
+        AirplaneCriticalEffect_RadiatorDamaged(Roll = (21,22)),   //Radiator damaged -> Loss 1 HP
+        AirplaneCriticalEffect_RadiatorOverheating(Roll = (23,24)),   //Radiator Overheating -> Falling back
+        AirplaneCriticalEffect_PilotInjured(Roll = (25,26)),   //Pilot injured -> Falling back
+        AirplaneCriticalEffect_PilotPanicked(Roll = (27,28)),   //Pilot panicked -> Falling back
+        AirplaneCriticalEffect_PilotUnconscious(Roll = (29,29)),   //Pilot unconscious  -> lose control during 5s
+        AirplaneCriticalEffect_WeaponsJammed(Roll = (30,30)),   //Weapons jammed -> No more shots
+    ]
+)
+
+private template TemplateCriticalEffectModule_GroundUnit
+[
+    PackEffetCritique = PackEffetCritique_VehiculeStandard,
+]
+is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,30)
+
+    EffectsOnFront = <PackEffetCritique>
+    EffectsOnSides = <PackEffetCritique>
+    EffectsOnRear = <PackEffetCritique>
+    EffectsOnTop = <PackEffetCritique>
+
+    PierceEffectsOnFront = <PackEffetCritique>
+    PierceEffectsOnSides = <PackEffetCritique>
+    PierceEffectsOnRear = <PackEffetCritique>
+    PierceEffectsOnTop = []
+)
+
+//-------------------------------------------------------------------------------------
+// Liste d'effets
+//-------------------------------------------------------------------------------------
+
+PackEffetCritique_VehiculeSansTourelle is
+[
+	CriticalEffect_HP_1(Roll = (1,1)),
+	CriticalEffect_HP_2(Roll = (2,2)),
+	CriticalEffect_HP_3(Roll = (3,3)),
+	CriticalEffect_HP_4(Roll = (4,4)),
+	CriticalEffect_HP_5(Roll = (5,5)),
+	CriticalEffect_HP_6(Roll = (6,6)),
+	CriticalEffect_HP_7(Roll = (7,7)),
+	CriticalEffect_HP_8(Roll = (8,8)),
+	CriticalEffect_HP_9(Roll = (9,9)),
+	CriticalEffect_HP_10(Roll = (10,10)),
+	
+    CriticalEffect_Incendiary(Roll = (11,12)),
+    CriticalEffect_EngineDamaged(Roll = (13,14)),
+    CriticalEffect_EngineDestroyed(Roll = (15,15)),
+    CriticalEffect_AmmoExplosion(Roll = (16,17)),
+    CriticalEffect_FuelExplosion(Roll = (18,19)),
+    CriticalEffect_CompReset(Roll = (20,21)),
+    CriticalEffect_BailedOut(Roll = (22,22)),
+    CriticalEffect_ArmourCracked (Roll = (23,24)),
+    CriticalEffect_Spalling(Roll = (25,26)),
+    CriticalEffect_TracksBroken(Roll = (27,28)),
+]
+
+PackEffetCritique_VehiculeStandard is
+[
+	CriticalEffect_HP_1(Roll = (1,1)),
+	CriticalEffect_HP_2(Roll = (2,2)),
+	CriticalEffect_HP_3(Roll = (3,3)),
+	CriticalEffect_HP_4(Roll = (4,4)),
+	CriticalEffect_HP_5(Roll = (5,5)),
+	CriticalEffect_HP_6(Roll = (6,6)),
+	CriticalEffect_HP_7(Roll = (7,7)),
+	CriticalEffect_HP_8(Roll = (8,8)),
+	CriticalEffect_HP_9(Roll = (9,9)),
+	CriticalEffect_HP_10(Roll = (10,10)),
+	
+    CriticalEffect_Incendiary(Roll = (11,12)),
+    CriticalEffect_EngineDamaged(Roll = (13,14)),
+    CriticalEffect_EngineDestroyed(Roll = (15,15)),
+    CriticalEffect_AmmoExplosion(Roll = (16,17)),
+    CriticalEffect_FuelExplosion(Roll = (18,19)),
+    CriticalEffect_CompReset(Roll = (20,21)),
+    CriticalEffect_BailedOut(Roll = (22,22)),
+    CriticalEffect_ArmourCracked (Roll = (23,24)),
+    CriticalEffect_Spalling(Roll = (25,26)),
+    CriticalEffect_TracksBroken(Roll = (27,28)),
+    CriticalEffect_TurretStuck(Roll = (29,30)),
+]
+
+PackEffetCritique_VehiculeNonArme is
+[
+	CriticalEffect_HP_1(Roll = (1,1)),
+	CriticalEffect_HP_2(Roll = (2,2)),
+	CriticalEffect_HP_3(Roll = (3,3)),
+	CriticalEffect_HP_4(Roll = (4,4)),
+	CriticalEffect_HP_5(Roll = (5,5)),
+	CriticalEffect_HP_6(Roll = (6,6)),
+	CriticalEffect_HP_7(Roll = (7,7)),
+	CriticalEffect_HP_8(Roll = (8,8)),
+	CriticalEffect_HP_9(Roll = (9,9)),
+	CriticalEffect_HP_10(Roll = (10,10)),
+	
+    CriticalEffect_Incendiary(Roll = (11,12)),
+    CriticalEffect_EngineDamaged(Roll = (13,14)),
+    CriticalEffect_EngineDestroyed(Roll = (15,15)),
+    CriticalEffect_FuelExplosion(Roll = (16,17)),
+    CriticalEffect_BailedOut(Roll = (18,18)),
+    CriticalEffect_Spalling(Roll = (19,20)),
+]
+
+PackEffetCritique_HelicoArme is
+[
+	CriticalEffect_HP_1(Roll = (1,1)),
+	CriticalEffect_HP_2(Roll = (2,2)),
+	CriticalEffect_HP_3(Roll = (3,3)),
+	CriticalEffect_HP_4(Roll = (4,4)),
+	CriticalEffect_HP_5(Roll = (5,5)),
+	CriticalEffect_HP_6(Roll = (6,6)),
+	CriticalEffect_HP_7(Roll = (7,7)),
+	CriticalEffect_HP_8(Roll = (8,8)),
+	CriticalEffect_HP_9(Roll = (9,9)),
+	CriticalEffect_HP_10(Roll = (10,10)),
+	
+    HelicoCriticalEffect_HUD(Roll = (11,11)),
+    HelicoCriticalEffect_CrewInjured(Roll = (12,12)),
+    HelicoCriticalEffect_MainRotorDamaged(Roll = (13,14)),
+    HelicoCriticalEffect_Turbine_Engine_Failure(Roll = (15,15)),
+    HelicoCriticalEffect_turbineOnFire(Roll = (16,16)),
+    HelicoCriticalEffect_FuelTankOnFire(Roll = (17,18)),
+    HelicoCriticalEffect_FuelTankLeaking(Roll = (18,18)),
+    HelicoCriticalEffect_Hydraulic_Fluid_Fire(Roll = (19,19)),
+    HelicoCriticalEffect_TailRotorDamaged(Roll = (20,20)),
+	HelicoCriticalEffect_WeaponsJammed(Roll = (21,21)),
+]
+
+PackEffetCritique_HelicoNonArme is
+[
+	CriticalEffect_HP_1(Roll = (1,1)),
+	CriticalEffect_HP_2(Roll = (2,2)),
+	CriticalEffect_HP_3(Roll = (3,3)),
+	CriticalEffect_HP_4(Roll = (4,4)),
+	CriticalEffect_HP_5(Roll = (5,5)),
+	CriticalEffect_HP_6(Roll = (6,6)),
+	CriticalEffect_HP_7(Roll = (7,7)),
+	CriticalEffect_HP_8(Roll = (8,8)),
+	CriticalEffect_HP_9(Roll = (9,9)),
+	CriticalEffect_HP_10(Roll = (10,10)),
+	
+    HelicoCriticalEffect_HUD(Roll = (11,11)),
+    HelicoCriticalEffect_CrewInjured(Roll = (12,12)),
+    HelicoCriticalEffect_MainRotorDamaged(Roll = (13,14)),
+    HelicoCriticalEffect_Turbine_Engine_Failure(Roll = (15,15)),
+    HelicoCriticalEffect_turbineOnFire(Roll = (16,16)),
+    HelicoCriticalEffect_FuelTankOnFire(Roll = (17,18)),
+    HelicoCriticalEffect_FuelTankLeaking(Roll = (18,18)),
+    HelicoCriticalEffect_Hydraulic_Fluid_Fire(Roll = (19,19)),
+    HelicoCriticalEffect_TailRotorDamaged(Roll = (20,20)),
+]
+
+private template TemplateCriticalEffectModule_Infanterie
+[
+    PackEffetCritique = PackEffetCritique_Infanterie,
+]
+
+is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,111)
+
+    EffectsOnFront = <PackEffetCritique>
+    EffectsOnSides = <PackEffetCritique>
+    EffectsOnRear = <PackEffetCritique>
+    EffectsOnTop = <PackEffetCritique>
+
+    PierceEffectsOnFront = <PackEffetCritique>
+    PierceEffectsOnSides = <PackEffetCritique>
+    PierceEffectsOnRear = <PackEffetCritique>
+    PierceEffectsOnTop = []
+)
+
+//-------------------------------------------------------------------------------------
+// Liste d'effets
+//-------------------------------------------------------------------------------------
+
+PackEffetCritique_Infanterie is
+[
+    CriticalEffect_HP_1(Roll = (1,100)),
+	CriticalEffect_HP_2(Roll = (101,110)),
+	CriticalEffect_HP_3(Roll = (111,111)),
+]
+
+CriticalEffect_AmmoExplosion_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC1'
+    HappeningKey = 'critical_ammo'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_2_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Ammo explosion -> degats 2PV
+template CriticalEffect_AmmoExplosion
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_AmmoExplosion_Desc
+)
+
+CriticalEffect_FuelExplosion_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC2'
+    HappeningKey = 'critical_fuel_explosion'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_4_PV
+    TimeOut = 5
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Fuel explosion -> -> perd 4PV
+template CriticalEffect_FuelExplosion
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_FuelExplosion_Desc
+)
+
+CriticalEffect_ArmourCracked_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC3'
+    HappeningKey = 'critical_hull_break'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_2_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Armour cracked -> mort, rupture de coque
+template CriticalEffect_ArmourCracked
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_ArmourCracked_Desc
+)
+
+CriticalEffect_BailedOut_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC5'
+    HappeningKey = 'critical_crew_dead'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Bailed_Out
+    TimeOut = -1
+    RepairCost = 100
+    Unique = true
+    DisplayOnDeath = false
+)
+// Bailed out
+template CriticalEffect_BailedOut
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_BailedOut_Desc
+)
+
+CriticalEffect_TransmissionDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC6'
+    HappeningKey = 'critical_engine_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Vitesse_50
+    TimeOut = -1
+    RepairCost = 50
+    Unique = true
+    DisplayOnDeath = false
+)
+// Transmission endommagée -> 50% vitesse
+template CriticalEffect_TransmissionDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_TransmissionDamaged_Desc
+)
+
+CriticalEffect_EngineDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC8'
+    HappeningKey = 'critical_engine_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Vitesse_50
+    TimeOut = -1
+    RepairCost = 50
+    Unique = true
+    DisplayOnDeath = false
+)
+// Moteur endommagée -> 50% vitesse
+template CriticalEffect_EngineDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_EngineDamaged_Desc
+)
+
+CriticalEffect_EngineDestroyed_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC9'
+    HappeningKey = 'critical_engine_destroyed'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Full_Stop
+    TimeOut = -1
+    RepairCost = 100
+    Unique = true
+    DisplayOnDeath = false
+)
+// Moteur pété -> Full stop
+template CriticalEffect_EngineDestroyed
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_EngineDestroyed_Desc
+)
+
+CriticalEffect_TracksBroken_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC10'
+    HappeningKey = 'critical_track_broke'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Chenille_Detruite
+    TimeOut = 60
+    RepairCost = -1
+    Unique = true
+    DisplayOnDeath = false
+)
+// Track broken -> no rotation
+template CriticalEffect_TracksBroken
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_TracksBroken_Desc
+)
+
+CriticalEffect_TurretStuck_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC13'
+    HappeningKey = 'critical_gun_turret_stuck'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Tourelle_Bloquee
+    TimeOut = 60
+    RepairCost = -1
+    Unique = true
+    DisplayOnDeath = false
+)
+// Turret stuck -> no rotation tourelle
+template CriticalEffect_TurretStuck
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_TurretStuck_Desc
+)
+
+CriticalEffect_Incendiary_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC20'
+    HappeningKey = 'critical_incendiary'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_3_PV
+    TimeOut = 5
+    RepairCost = -1
+    Unique = true
+    DisplayOnDeath = true
+)
+// Engine Incendiary -> perd 3PV
+template CriticalEffect_Incendiary
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_Incendiary_Desc
+)
+
+CriticalEffect_Spalling_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC21'
+    HappeningKey = 'critical_spalling'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_2_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = true
+    DisplayOnDeath = true
+)
+// Spalling -> perd 2PV
+template CriticalEffect_Spalling
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_Spalling_Desc
+)
+
+CriticalEffect_Bounce_Desc is TCriticalEffectDescriptor
+(
+    Token = 'BOUNCE1'
+    EffectsPack = nil
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// BOUNCE
+template CriticalEffect_Bounce
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_Bounce_Desc
+)
+
+CriticalEffect_CompReset_Desc is TCriticalEffectDescriptor
+(
+    Token = 'BOUNCE6'
+    HappeningKey = 'critical_compreset'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Visee_50
+    TimeOut = 30
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Computer reset -> Précision 0.5
+template CriticalEffect_CompReset
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_CompReset_Desc
+)
+
+
+// ****************************************************************************************************************************************
+// *** Critiques d'avions *****************************************************************************************************************
+// ****************************************************************************************************************************************
+
+AirplaneCriticalEffect_EngineOnFire_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC103'
+    HappeningKey = 'critical_engine_fire'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_2_PV
+    TimeOut = 5
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Engine on fire -> RTB
+template AirplaneCriticalEffect_EngineOnFire
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_EngineOnFire_Desc
+)
+
+AirplaneCriticalEffect_FuelTankOnFire_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC104'
+    HappeningKey = 'critical_tank_fire'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_2_PV
+    TimeOut = 5
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Fuel tank on fire -> RTB
+template AirplaneCriticalEffect_FuelTankOnFire
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_FuelTankOnFire_Desc
+)
+
+AirplaneCriticalEffect_PilotInjured_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC106'
+    HappeningKey = 'critical_pilot'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Visee_50
+    TimeOut = -1
+    RepairCost = 100
+    Unique = true
+    DisplayOnDeath = true
+)
+// Pilot injured -> Deroute
+template AirplaneCriticalEffect_PilotInjured
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_PilotInjured_Desc
+)
+
+AirplaneCriticalEffect_WeaponsJammed_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC107'
+    HappeningKey = 'computer_down'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Stop_Armes
+    TimeOut = -1
+    RepairCost = 100
+    Unique = true
+    DisplayOnDeath = false
+)
+// Firing calculator failure -> No more shots
+template AirplaneCriticalEffect_WeaponsJammed
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_WeaponsJammed_Desc
+)
+
+AirplaneCriticalEffect_PilotUnconscious_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC109'
+    HappeningKey = 'critical_pilot'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Deroute
+    TimeOut = 5
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Pilot unconscious -> lose control during 5s
+template AirplaneCriticalEffect_PilotUnconscious
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_PilotUnconscious_Desc
+)
+
+AirplaneCriticalEffect_EngineDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC111'
+    HappeningKey = 'critical_reactor_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Deroute
+    TimeOut = 5
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Engine damaged -> lose control during 5s
+template AirplaneCriticalEffect_EngineDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_EngineDamaged_Desc
+)
+
+AirplaneCriticalEffect_PilotPanicked_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC112'
+    HappeningKey = 'critical_pilot'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Deroute
+    TimeOut = 10
+    RepairCost = -1
+    Unique = true
+    DisplayOnDeath = true
+)
+// Pilot Panicked -> Deroute
+template AirplaneCriticalEffect_PilotPanicked
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_PilotPanicked_Desc
+)
+
+AirplaneCriticalEffect_OilLeak_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC114'
+    HappeningKey = 'critical_HUD'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Visee_50
+    TimeOut = -1
+    RepairCost = 100
+    Unique = false
+    DisplayOnDeath = false
+)
+// HUD failure -> Précision 0.5
+template AirplaneCriticalEffect_OilLeak
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_OilLeak_Desc
+)
+
+AirplaneCriticalEffect_PropellerDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC115'
+    HappeningKey = 'critical_tank_fire'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Hydraulic fluid fire -> Loss 1 HP
+template AirplaneCriticalEffect_PropellerDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_PropellerDamaged_Desc
+)
+
+AirplaneCriticalEffect_RadiatorDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC116'
+    HappeningKey = 'critical_reactor_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Air intake damaged -> Loss 1 HP
+template AirplaneCriticalEffect_RadiatorDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_RadiatorDamaged_Desc
+)
+
+AirplaneCriticalEffect_EngineOverheating_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC117'
+    HappeningKey = 'critical_reactor_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Deroute
+    TimeOut = 10
+    RepairCost = -1
+    Unique = true
+    DisplayOnDeath = false
+)
+// Engine Overheating -> Falling back
+template AirplaneCriticalEffect_EngineOverheating
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_EngineOverheating_Desc
+)
+
+AirplaneCriticalEffect_WingsDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC121'
+    HappeningKey = 'structural_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Wings damaged -> Loss 1 HP
+template AirplaneCriticalEffect_WingsDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_WingsDamaged_Desc
+)
+
+AirplaneCriticalEffect_EngineStalling_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC122'
+    HappeningKey = 'critical_reactor_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Deroute
+    TimeOut = 5
+    RepairCost = -1
+    Unique = true
+    DisplayOnDeath = false
+)
+// Engine stalling -> Falling back
+template AirplaneCriticalEffect_EngineStalling
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_EngineStalling_Desc
+)
+
+AirplaneCriticalEffect_FloatCarburatorFailure_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC123'
+    HappeningKey = 'critical_reactor_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Deroute
+    TimeOut = 5
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Turbine engine failure -> lose control during 5s
+template AirplaneCriticalEffect_FloatCarburatorFailure
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_FloatCarburatorFailure_Desc
+)
+
+AirplaneCriticalEffect_FuelTankLeaking_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC124'
+    HappeningKey = 'critical_leak'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Fuel tank leaking -> Loss 1 HP
+template AirplaneCriticalEffect_FuelTankLeaking
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_FuelTankLeaking_Desc
+)
+
+AirplaneCriticalEffect_AileronDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC125'
+    HappeningKey = 'structural_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Aileron damaged -> Loss 1 HP
+template AirplaneCriticalEffect_AileronDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_AileronDamaged_Desc
+)
+
+AirplaneCriticalEffect_RadiatorOverheating_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC126'
+    HappeningKey = 'critical_reactor_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Deroute
+    TimeOut = 10
+    RepairCost = -1
+    Unique = true
+    DisplayOnDeath = false
+)
+// Radiator Overheating -> Falling back
+template AirplaneCriticalEffect_RadiatorOverheating
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_RadiatorOverheating_Desc
+)
+
+AirplaneCriticalEffect_TailDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC127'
+    HappeningKey = 'structural_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Tail damaged -> Loss 1 HP
+template AirplaneCriticalEffect_TailDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_TailDamaged_Desc
+)
+
+AirplaneCriticalEffect_RudderDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC128'
+    HappeningKey = 'structural_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Rudder damaged -> Loss 1 HP
+template AirplaneCriticalEffect_RudderDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_RudderDamaged_Desc
+)
+
+AirplaneCriticalEffect_ElevatorDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC129'
+    HappeningKey = 'structural_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Elevator damaged -> Loss 1 HP
+template AirplaneCriticalEffect_ElevatorDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_ElevatorDamaged_Desc
+)
+
+// ****************************************************************************************************************************************
+// *** Critiques d'helicos *****************************************************************************************************************
+// ****************************************************************************************************************************************
+
+HelicoCriticalEffect_HUD_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC114'
+    HappeningKey = 'critical_HUD'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Visee_50
+    TimeOut = -1
+    RepairCost = 100
+    Unique = false
+    DisplayOnDeath = false
+)
+// HUD failure -> Précision 0.5
+template HelicoCriticalEffect_HUD
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/HelicoCriticalEffect_HUD_Desc
+)
+
+HelicoCriticalEffect_FuelTankLeaking_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC124'
+    HappeningKey = 'critical_helico_leak'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Fuel tank leaking -> Loss 1 HP
+template HelicoCriticalEffect_FuelTankLeaking
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/HelicoCriticalEffect_FuelTankLeaking_Desc
+)
+
+HelicoCriticalEffect_TailRotorDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC130'
+    HappeningKey = 'structural_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Tail rotor damaged -> Loss 1 HP
+template HelicoCriticalEffect_TailRotorDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/HelicoCriticalEffect_TailRotorDamaged_Desc
+)
+
+HelicoCriticalEffect_MainRotorDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC131'
+    HappeningKey = 'structural_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Main rotor damaged -> Loss 1 HP
+template HelicoCriticalEffect_MainRotorDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/HelicoCriticalEffect_MainRotorDamaged_Desc
+)
+
+HelicoCriticalEffect_Turbine_Engine_Failure_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC123'
+    HappeningKey = 'critical_reactor_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Turbine engine failure -> Loss 1 HP
+template HelicoCriticalEffect_Turbine_Engine_Failure
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/HelicoCriticalEffect_Turbine_Engine_Failure_Desc
+)
+
+HelicoCriticalEffect_turbineOnFire_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC132'
+    HappeningKey = 'critical_engine_fire'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_2_PV
+    TimeOut = 5
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// turbine on fire -> dmg
+template HelicoCriticalEffect_turbineOnFire
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/HelicoCriticalEffect_turbineOnFire_Desc
+)
+
+HelicoCriticalEffect_FuelTankOnFire_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC104'
+    HappeningKey = 'critical_tank_fire'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_2_PV
+    TimeOut = 5
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Fuel tank on fire -> dmg
+template HelicoCriticalEffect_FuelTankOnFire
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/HelicoCriticalEffect_FuelTankOnFire_Desc
+)
+
+
+HelicoCriticalEffect_CrewInjured_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC134'
+    HappeningKey = 'critical_pilot'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Visee_50
+    TimeOut = -1
+    RepairCost = 100
+    Unique = true
+    DisplayOnDeath = true
+)
+// Crew injured -> perte precision
+template HelicoCriticalEffect_CrewInjured
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/HelicoCriticalEffect_CrewInjured_Desc
+)
+
+HelicoCriticalEffect_WeaponsJammed_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC133'
+    HappeningKey = 'computer_down'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Stop_Armes
+    TimeOut = -1
+    RepairCost = 100
+    Unique = true
+    DisplayOnDeath = false
+)
+// Weapon system failure -> No more shots
+template HelicoCriticalEffect_WeaponsJammed
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/HelicoCriticalEffect_WeaponsJammed_Desc
+)
+
+HelicoCriticalEffect_Hydraulic_Fluid_Fire_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC115'
+    HappeningKey = 'critical_tank_fire'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Hydraulic fluid fire -> Loss 1 HP
+template HelicoCriticalEffect_Hydraulic_Fluid_Fire
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/HelicoCriticalEffect_Hydraulic_Fluid_Fire_Desc
+)
+
+// ****************************************************************************************************************************************
+// *** Critiques d' *****************************************************************************************************************
+// ****************************************************************************************************************************************
+
+CriticalEffect_HP_1_Desc is TCriticalEffectDescriptor
+(
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+template CriticalEffect_HP_1
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_HP_1_Desc
+)
+
+CriticalEffect_HP_2_Desc is TCriticalEffectDescriptor
+(
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_2_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+
+template CriticalEffect_HP_2
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_HP_2_Desc
+)
+CriticalEffect_HP_3_Desc is TCriticalEffectDescriptor
+(
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_3_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+template CriticalEffect_HP_3
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_HP_3_Desc
+)
+CriticalEffect_HP_4_Desc is TCriticalEffectDescriptor
+(
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_4_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+template CriticalEffect_HP_4
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_HP_4_Desc
+)
+CriticalEffect_HP_5_Desc is TCriticalEffectDescriptor
+(
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_5_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+template CriticalEffect_HP_5
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_HP_5_Desc
+)
+CriticalEffect_HP_6_Desc is TCriticalEffectDescriptor
+(
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_6_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+template CriticalEffect_HP_6
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_HP_6_Desc
+)
+CriticalEffect_HP_7_Desc is TCriticalEffectDescriptor
+(
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_7_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+template CriticalEffect_HP_7
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_HP_7_Desc
+)
+CriticalEffect_HP_8_Desc is TCriticalEffectDescriptor
+(
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_8_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+template CriticalEffect_HP_8
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_HP_8_Desc
+)
+CriticalEffect_HP_9_Desc is TCriticalEffectDescriptor
+(
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_9_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+template CriticalEffect_HP_9
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_HP_9_Desc
+)
+CriticalEffect_HP_10_Desc is TCriticalEffectDescriptor
+(
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_10_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+template CriticalEffect_HP_10
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_HP_10_Desc
+)
