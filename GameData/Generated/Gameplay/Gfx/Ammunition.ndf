@@ -11599,7 +11599,7 @@ Ammo_Canon_AP_120_mm_L11A5_Challenger is TAmmunitionDescriptor	//L23A1
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=18)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
