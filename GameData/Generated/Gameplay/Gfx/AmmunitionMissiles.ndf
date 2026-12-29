@@ -3627,7 +3627,7 @@ Ammo_AGM_9K121_Vikhr is TAmmunitionDescriptor //LBR
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=25)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=17)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen3'
     FxPower                           = EFXPower/UltraLourd
@@ -3699,7 +3699,7 @@ Ammo_AGM_9K121_Vikhr_x12 is TAmmunitionDescriptor //LBR
     //TraitsToken                       = [ 'semiAuto', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=25)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=17)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen3'
     FxPower                           = EFXPower/UltraLourd
@@ -3780,7 +3780,7 @@ Ammo_AGM_9K121_Vikhr_x16 is TAmmunitionDescriptor //LBR
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_AGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=25)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=17)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen3'
     FxPower                           = EFXPower/UltraLourd
@@ -3852,7 +3852,7 @@ Ammo_AGM_9K121_Vikhr_x16_avion is TAmmunitionDescriptor //LBR
     //TraitsToken                       = [ 'semiAuto', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_AGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=25)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=17)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen3'
     FxPower                           = EFXPower/UltraLourd
@@ -3933,7 +3933,7 @@ Ammo_AGM_9M114M_KokonM is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=22)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -4005,7 +4005,7 @@ Ammo_AGM_9M114M_KokonM_x16 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=22)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -4085,7 +4085,7 @@ Ammo_AGM_9M114M_KokonM_x2 is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=22)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -4157,7 +4157,7 @@ Ammo_AGM_9M114M_KokonM_x4 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=22)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -4237,7 +4237,7 @@ Ammo_AGM_9M114M_KokonM_x6 is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=22)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -4309,7 +4309,7 @@ Ammo_AGM_9M114M_KokonM_x8 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=22)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -4461,7 +4461,7 @@ Ammo_AGM_9M14_MalyutkaP_x4 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen1'
     FxPower                           = EFXPower/UltraLourd
@@ -4541,7 +4541,7 @@ Ammo_AGM_9M14_MalyutkaP_x6 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen1'
     FxPower                           = EFXPower/UltraLourd
@@ -4621,7 +4621,7 @@ Ammo_AGM_9M17P_FalangaP is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_AGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -4693,7 +4693,7 @@ Ammo_AGM_9M17P_FalangaP_x4 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'semiAuto', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -4773,7 +4773,7 @@ Ammo_ATGM_9M17P_FalangaP_x4 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'semiAuto', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -4845,7 +4845,7 @@ Ammo_AGM_9M17P_FalangaM_x4 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -5004,7 +5004,7 @@ Ammo_AGM_AGM114A_x16 is TAmmunitionDescriptor //SALH
     //TraitsToken                       = [ 'semiAuto', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen4'
     FxPower                           = EFXPower/UltraLourd
@@ -5085,7 +5085,7 @@ Ammo_AGM_AGM114A_x2_sol is TAmmunitionDescriptor //SALH
     //TraitsToken                       = [ 'semiAuto', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen4'
     FxPower                           = EFXPower/UltraLourd
@@ -5165,7 +5165,7 @@ Ammo_AGM_AGM114A_x4 is TAmmunitionDescriptor //SALH
     //TraitsToken                       = [ 'semiAuto', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen4'
     FxPower                           = EFXPower/UltraLourd
@@ -5246,7 +5246,7 @@ Ammo_AGM_AGM114A_x8 is TAmmunitionDescriptor //SALH
     //TraitsToken                       = [ 'semiAuto', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen4'
     FxPower                           = EFXPower/UltraLourd
@@ -5327,7 +5327,7 @@ Ammo_AGM_AGM114K_x4 is TAmmunitionDescriptor //SALH
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen4'
     FxPower                           = EFXPower/UltraLourd
@@ -5471,7 +5471,7 @@ Ammo_AGM_AGM114K_x8 is TAmmunitionDescriptor //SALH
     //TraitsToken                       = [ 'semiAuto', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen4'
     FxPower                           = EFXPower/UltraLourd
@@ -5543,7 +5543,7 @@ Ammo_AGM_AGM114K_x16 is TAmmunitionDescriptor //SALH
     //TraitsToken                       = [ 'semiAuto', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen4'
     FxPower                           = EFXPower/UltraLourd
@@ -5770,7 +5770,7 @@ Ammo_AGM_AGM65B_Maverick is TAmmunitionDescriptor	//TV
     //TraitsToken                       = [ 'F&F', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_AGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGros'
     FxPower                           = EFXPower/UltraLourd
@@ -5852,7 +5852,7 @@ Ammo_AGM_AGM65D_Maverick is TAmmunitionDescriptor	//IR
     //TraitsToken                       = [ 'F&F', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_AGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGros'
     FxPower                           = EFXPower/UltraLourd
@@ -6179,7 +6179,7 @@ Ammo_AGM_AJ_168_x2 is TAmmunitionDescriptor //TV
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_AGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGros'
     FxPower                           = EFXPower/UltraLourd
@@ -6422,7 +6422,7 @@ Ammo_AGM_AS11 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_AGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=19)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen1'
     FxPower                           = EFXPower/UltraLourd
@@ -6494,7 +6494,7 @@ Ammo_AGM_AS11_x2 is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_AGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=19)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen1'
     FxPower                           = EFXPower/UltraLourd
@@ -6566,7 +6566,7 @@ Ammo_AGM_AS11_x4 is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_AGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=19)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen1'
     FxPower                           = EFXPower/UltraLourd
@@ -7106,7 +7106,7 @@ Ammo_AGM_Hydra_70mm_APKWS_x19_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'RoquetteM261Hydras'
     FxPower                           = EFXPower/UltraLourd
@@ -7178,7 +7178,7 @@ Ammo_AGM_BGM71_TOW_x8 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -7258,7 +7258,7 @@ Ammo_AGM_BGM71C_FITOW_x8 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'OTA', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen2TopHEAT'
     FxPower                           = EFXPower/UltraLourd
@@ -7341,7 +7341,7 @@ Ammo_AGM_BGM71C_ITOW_x8 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -7421,7 +7421,7 @@ Ammo_AGM_BGM71D_TOW_2_x4 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -7501,7 +7501,7 @@ Ammo_AGM_BGM71D_TOW_2A_x4 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -7645,7 +7645,7 @@ Ammo_AGM_BGM71D_TOW_2_x8 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -7725,7 +7725,7 @@ Ammo_AGM_HOT1 is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=28)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=19)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -7797,7 +7797,7 @@ Ammo_AGM_HOT1_x4 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=28)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=19)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -7877,7 +7877,7 @@ Ammo_AGM_HOT1_x6 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=28)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=19)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -7957,7 +7957,7 @@ Ammo_AGM_HOT2 is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -8029,7 +8029,7 @@ Ammo_AGM_HOT2_x4 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -8181,7 +8181,7 @@ Ammo_AGM_HOT2_x6 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -8340,7 +8340,7 @@ Ammo_AGM_Kh23M is TAmmunitionDescriptor	//MCLOS
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_AGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGros'
     FxPower                           = EFXPower/UltraLourd
@@ -8421,7 +8421,7 @@ Ammo_AGM_Kh23M_helo is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_AGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGros'
     FxPower                           = EFXPower/UltraLourd
@@ -9292,7 +9292,7 @@ Ammo_AGM_Kh66 is TAmmunitionDescriptor //LBR
     //TraitsToken                       = [ 'semiAuto', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_AGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGros'
     FxPower                           = EFXPower/UltraLourd
@@ -9373,7 +9373,7 @@ Ammo_ATGM_SS11_TCA_x4 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=20)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen1'
     FxPower                           = EFXPower/UltraLourd
@@ -9445,7 +9445,7 @@ Ammo_ATGM_SS11_x4 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=20)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen1'
     FxPower                           = EFXPower/UltraLourd
@@ -9517,7 +9517,7 @@ Ammo_ATGM_9K111_Fagot is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -9589,7 +9589,7 @@ Ammo_ATGM_9K111M_Fagot_M is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=19)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -9669,7 +9669,7 @@ Ammo_ATGM_9k111M_Faktoriya is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=20)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -9741,7 +9741,7 @@ Ammo_ATGM_9K115_2_Metis_M is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'thermobaric', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=26)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=18)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -9885,7 +9885,7 @@ Ammo_ATGM_9K115_Metis_M is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -9965,7 +9965,7 @@ Ammo_ATGM_9K121_Vikhr is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=25)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=17)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen3'
     FxPower                           = EFXPower/UltraLourd
@@ -10037,7 +10037,7 @@ Ammo_ATGM_9M112_1_Kobra is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=20)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -10117,7 +10117,7 @@ Ammo_ATGM_9M113_Konkurs_BMP2 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=20)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -10197,7 +10197,7 @@ Ammo_ATGM_9K111M_Fagot_M_x5 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=19)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -10269,7 +10269,7 @@ Ammo_ATGM_9M113_Konkurs_x5 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=20)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -10349,7 +10349,7 @@ Ammo_ATGM_9M113_KonkursM is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=20)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -10429,7 +10429,7 @@ Ammo_ATGM_9M113_KonkursM_late is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=26)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=18)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -10509,7 +10509,7 @@ Ammo_ATGM_9M113_KonkursM_late_x5 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=26)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=18)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -10589,7 +10589,7 @@ Ammo_ATGM_9M114_Shturm_MTLB is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=18)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -10661,7 +10661,7 @@ Ammo_ATGM_9M114M_KokonM is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'thermobaric', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=22)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -10805,7 +10805,7 @@ Ammo_ATGM_9M117_Bastion is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=18)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen3'
     FxPower                           = EFXPower/UltraLourd
@@ -10885,7 +10885,7 @@ Ammo_ATGM_9M117M_Arkan is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=18)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen3'
     FxPower                           = EFXPower/UltraLourd
@@ -10957,7 +10957,7 @@ Ammo_ATGM_9M119M_Invar is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen3'
     FxPower                           = EFXPower/UltraLourd
@@ -11037,7 +11037,7 @@ Ammo_ATGM_9M119M_Refleks is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen3'
     FxPower                           = EFXPower/UltraLourd
@@ -11117,7 +11117,7 @@ Ammo_ATGM_9M119M_Svir is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=23)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=16)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen3'
     FxPower                           = EFXPower/UltraLourd
@@ -11197,7 +11197,7 @@ Ammo_AGM_9M114M_Ataka_x4 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=26)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=18)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen3'
     FxPower                           = EFXPower/UltraLourd
@@ -11277,7 +11277,7 @@ Ammo_AGM_9M114M_Ataka_x8 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=26)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=18)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen3'
     FxPower                           = EFXPower/UltraLourd
@@ -11357,7 +11357,7 @@ Ammo_ATGM_9M120_Ataka is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'TANDEM', 'thermobaric', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=26)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=18)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen3'
     FxPower                           = EFXPower/UltraLourd
@@ -11501,7 +11501,7 @@ Ammo_ATGM_9M128_Agona is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=22)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -11581,7 +11581,7 @@ Ammo_ATGM_9M133_Kornet is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'thermobaric', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -11725,7 +11725,7 @@ Ammo_ATGM_9M14_Malyutka2 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'thermobaric', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=26)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=18)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen1'
     FxPower                           = EFXPower/UltraLourd
@@ -11869,7 +11869,7 @@ Ammo_ATGM_9M14_Malyutka2_x6 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'thermobaric', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=26)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=18)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen1'
     FxPower                           = EFXPower/UltraLourd
@@ -12013,7 +12013,7 @@ Ammo_ATGM_9M14_MalyutkaP is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen1'
     FxPower                           = EFXPower/UltraLourd
@@ -12085,7 +12085,7 @@ Ammo_ATGM_9M14_MalyutkaP_x4 is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen1'
     FxPower                           = EFXPower/UltraLourd
@@ -12157,7 +12157,7 @@ Ammo_ATGM_9M14_MalyutkaP_x6 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen1'
     FxPower                           = EFXPower/UltraLourd
@@ -12237,7 +12237,7 @@ Ammo_ATGM_ADATS is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=23)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=16)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen4'
     FxPower                           = EFXPower/UltraLourd
@@ -12313,7 +12313,7 @@ Ammo_ATGM_AS11_x2 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=19)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen1'
     FxPower                           = EFXPower/UltraLourd
@@ -12393,7 +12393,7 @@ Ammo_ATGM_AS11_x4 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=19)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen1'
     FxPower                           = EFXPower/UltraLourd
@@ -12473,7 +12473,7 @@ Ammo_ATGM_BGM71_TOW is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -12553,7 +12553,7 @@ Ammo_ATGM_BGM71_TOW_x2 is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -12625,7 +12625,7 @@ Ammo_ATGM_BGM71_TOW_x4 is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -12697,7 +12697,7 @@ Ammo_ATGM_BGM71_TOW_x8 is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -12769,7 +12769,7 @@ Ammo_ATGM_BGM71C_FITOW is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'OTA', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen2TopHEAT'
     FxPower                           = EFXPower/UltraLourd
@@ -12844,7 +12844,7 @@ Ammo_ATGM_BGM71C_ITOW is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -12924,7 +12924,7 @@ Ammo_ATGM_BGM71C_ITOW_x2 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -13004,7 +13004,7 @@ Ammo_ATGM_BGM71C_ITOW_x4 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -13084,7 +13084,7 @@ Ammo_ATGM_BGM71C_ITOW_x8 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -13164,7 +13164,7 @@ Ammo_ATGM_BGM71D_TOW_2 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -13244,7 +13244,7 @@ Ammo_ATGM_BGM71D_TOW_2_x2 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -13324,7 +13324,7 @@ Ammo_ATGM_BGM71D_TOW_2_x4 is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -13396,7 +13396,7 @@ Ammo_ATGM_BGM71D_TOW_2_x8 is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -13468,7 +13468,7 @@ Ammo_ATGM_BGM71D_TOW_2A is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'TANDEM', 'HE', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -13620,7 +13620,7 @@ Ammo_ATGM_BGM71D_TOW_2A_x2 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'TANDEM', 'HE', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -13772,7 +13772,7 @@ Ammo_ATGM_Eryx is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -13852,7 +13852,7 @@ Ammo_ATGM_HOT1 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=28)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=19)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -13932,7 +13932,7 @@ Ammo_ATGM_HOT1_x4 is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=28)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=19)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -14004,7 +14004,7 @@ Ammo_ATGM_HOT1_x6 is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=28)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=19)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -14076,7 +14076,7 @@ Ammo_ATGM_HOT2 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=28)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=19)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -14220,7 +14220,7 @@ Ammo_ATGM_HOT2_x2 is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -14292,7 +14292,7 @@ Ammo_ATGM_HOT2_x3 is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -14364,7 +14364,7 @@ Ammo_ATGM_HOT2_x4 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', 'HE', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=30)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -14516,7 +14516,7 @@ Ammo_ATGM_MGM551C_Shillelagh is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=20)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -14596,7 +14596,7 @@ Ammo_ATGM_MILAN is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -14676,7 +14676,7 @@ Ammo_ATGM_MILAN_2 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -14756,7 +14756,7 @@ Ammo_ATGM_MILAN_2_x2 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -14836,7 +14836,7 @@ Ammo_ATGM_MILAN_2T is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -14908,7 +14908,7 @@ Ammo_ATGM_MILAN_3 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -14980,7 +14980,7 @@ Ammo_ATGM_Swingfire is TAmmunitionDescriptor
     //TraitsToken                       = 
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=28)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=19)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -15052,7 +15052,7 @@ Ammo_ATGM_Swingfire_x2 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=28)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=19)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -15132,7 +15132,7 @@ Ammo_ATGM_Swingfire_x4 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=28)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=19)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -15212,7 +15212,7 @@ Ammo_ATGM_Swingfire_x5 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=28)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=19)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -16446,7 +16446,7 @@ Ammo_FGM148_Javelin is TAmmunitionDescriptor
     //TraitsToken                       = [ 'F&F', 'OTA', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=23)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=16)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen2TopHEAT'
     FxPower                           = EFXPower/UltraLourd
@@ -16522,7 +16522,7 @@ Ammo_FGM148_Javelin_Bipied is TAmmunitionDescriptor
     //TraitsToken                       = [ 'F&F', 'OTA', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=23)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=16)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen2TopHEAT'
     FxPower                           = EFXPower/UltraLourd
@@ -16832,7 +16832,7 @@ Ammo_M47_DRAGON is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen1'
     FxPower                           = EFXPower/UltraLourd
@@ -16912,7 +16912,7 @@ Ammo_M47_DRAGON_3 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=20)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -16984,7 +16984,7 @@ Ammo_M47_DRAGON_3_Bipied is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=20)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen1'
     FxPower                           = EFXPower/UltraLourd
@@ -17056,7 +17056,7 @@ Ammo_M47_DRAGON_Bipied is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen1'
     FxPower                           = EFXPower/UltraLourd
@@ -17136,7 +17136,7 @@ Ammo_M47_DRAGON_II is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=20)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -22316,7 +22316,7 @@ Ammo_AGM_3M6_Shmel_x3 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=16)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -22393,7 +22393,7 @@ Ammo_AGM_AS12_x2 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'semiAuto', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_AGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=23)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=16)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGros'
     FxPower                           = EFXPower/UltraLourd
@@ -22471,7 +22471,7 @@ Ammo_AGM_BGM71D_TOW_2_x8_M65 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=25)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=17)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -22548,7 +22548,7 @@ Ammo_ATGM_9M14_MalyutkaP_IFV is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=16)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen1'
     FxPower                           = EFXPower/UltraLourd
@@ -22625,7 +22625,7 @@ Ammo_ATGM_MAPATS is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=23)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=16)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -22702,7 +22702,7 @@ Ammo_ATGM_MSS_12AC is TAmmunitionDescriptor
     //TraitsToken                       = [ 'manual', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=18)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -22779,7 +22779,7 @@ Ammo_GGM_Nimrod is TAmmunitionDescriptor
     //TraitsToken                       = [ 'semiAuto', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_AGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=24)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=17)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAATOR'
     FxPower                           = EFXPower/UltraLourd
@@ -23267,7 +23267,7 @@ Ammo_AGM_AS11_x2_air is TAmmunitionDescriptor
     DescriptorId                      = GUID:{be2a518c-af51-41b3-a398-17463d42b500}
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_AGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=19)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen1'
     FxPower                           = EFXPower/UltraLourd
@@ -23337,7 +23337,7 @@ Ammo_AGM_SS11_TCA_x4 is TAmmunitionDescriptor
     DescriptorId                      = GUID:{47a50d4c-651a-5817-b7b9-405a0c4a4f6d}
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=19)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen1'
     FxPower                           = EFXPower/UltraLourd
@@ -23406,7 +23406,7 @@ Ammo_AGM_SS11_x4 is TAmmunitionDescriptor
     DescriptorId                      = GUID:{dadf5ed3-73ca-5235-9d7c-1c20486a80fa}
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=19)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileAGMGen1'
     FxPower                           = EFXPower/UltraLourd
@@ -23475,7 +23475,7 @@ Ammo_ATGM_9K111M_Fagot_M_IFV is TAmmunitionDescriptor
     DescriptorId                      = GUID:{2477c330-9a52-4d16-bd29-284e94393699}
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=17)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=12)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -23544,7 +23544,7 @@ Ammo_ATGM_9M114M_Ataka_x12_autoload is TAmmunitionDescriptor
     DescriptorId                      = GUID:{b8be68a3-0052-42a9-8e05-4a889a8149bd}
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=25)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=17)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen3'
     FxPower                           = EFXPower/UltraLourd
@@ -23613,7 +23613,7 @@ Ammo_ATGM_9M114M_KokonM_x12_autoload is TAmmunitionDescriptor
     DescriptorId                      = GUID:{9c34f9ab-e1c4-4e02-ad24-4e702aeae772}
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=20)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen3'
     FxPower                           = EFXPower/UltraLourd
@@ -23682,7 +23682,7 @@ Ammo_ATGM_9M117_Bastion_IFV is TAmmunitionDescriptor
     DescriptorId                      = GUID:{ee69eb30-4206-4e71-b4db-d3e7dbd30d3c}
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=18)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen3'
     FxPower                           = EFXPower/UltraLourd
@@ -23751,7 +23751,7 @@ Ammo_ATGM_9M14_MalyutkaM1 is TAmmunitionDescriptor
     DescriptorId                      = GUID:{7cdd1a6e-26cd-4ca1-b1df-2bc89fcb54a0}
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=17)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=12)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen1'
     FxPower                           = EFXPower/UltraLourd
@@ -23820,7 +23820,7 @@ Ammo_ATGM_9M14_MalyutkaP_x2 is TAmmunitionDescriptor
     DescriptorId                      = GUID:{42e0b10a-5af7-43f7-b81b-2bad28cfd5e8}
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=16)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen1'
     FxPower                           = EFXPower/UltraLourd
@@ -23889,7 +23889,7 @@ Ammo_ATGM_BGM71C_ITOW_x2_IFV is TAmmunitionDescriptor
     DescriptorId                      = GUID:{6dd1d7a5-9f46-46b0-a4ca-05ea8eaf8f54}
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=20)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -23958,7 +23958,7 @@ Ammo_ATGM_BGM71D_TOW_2A_x2_IFV is TAmmunitionDescriptor
     DescriptorId                      = GUID:{87021fc8-65f7-5da3-854c-6cb2f76c5f28}
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=25)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=17)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -24027,7 +24027,7 @@ Ammo_ATGM_BGM71D_TOW_2_x2_IFV is TAmmunitionDescriptor
     DescriptorId                      = GUID:{b351d174-da50-4da2-83a2-6be4b17bdd56}
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=25)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=17)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -24096,7 +24096,7 @@ Ammo_ATGM_MILAN_2_IFV is TAmmunitionDescriptor
     DescriptorId                      = GUID:{66c30e7e-a657-4a04-9f9c-4ffc45904983}
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=24)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=17)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd
@@ -24165,7 +24165,7 @@ Ammo_ATGM_MILAN_IFV is TAmmunitionDescriptor
     DescriptorId                      = GUID:{f1156524-6a5e-4b2f-a428-dfbce61f2563}
     WeaponCursorType                  = Weapon_Cursor_GroundMissile
     MinMaxCategory                    = MinMax_ATGM
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=17)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=12)
     ProjectileType                    = EProjectileType/GuidedMissile
     ImpactHappening                   = 'MissileATGMGen2'
     FxPower                           = EFXPower/UltraLourd

@@ -11449,7 +11449,7 @@ Ammo_Canon_AP_120_mm_L11A5_Mk1_4 is TAmmunitionDescriptor //L31A7
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=12)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -12353,7 +12353,7 @@ Ammo_Canon_AP_120_mm_L52_M68_HEAT is TAmmunitionDescriptor //M830A1
     //TraitsToken                       = [ 'HE', 'KINETIC', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=20)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -14081,7 +14081,7 @@ Ammo_Canon_AP_100mm_D10T_early_HEAT is TAmmunitionDescriptor //3BK17M
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -14917,7 +14917,7 @@ Ammo_Canon_AP_105mm_L7_Centurion_5_2_HEAT is TAmmunitionDescriptor //DM12
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -15138,7 +15138,7 @@ Ammo_Canon_AP_122mm_D25T is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDST80'
     FxPower                           = EFXPower/Moyen
@@ -15360,7 +15360,7 @@ Ammo_Canon_AP_2A51_120mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -15436,7 +15436,7 @@ Ammo_Canon_AP_2A60_120mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -15512,7 +15512,7 @@ Ammo_Canon_AP_2B16_NONA_K_120mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -15734,7 +15734,7 @@ Ammo_Canon_AP_73_mm_2A28_Grom is TAmmunitionDescriptor
     //TraitsToken                       = [ 'autoloader', 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonMoyenAPPT76'
     FxPower                           = EFXPower/Moyen
@@ -15811,7 +15811,7 @@ Ammo_Canon_AP_73_mm_2A28_Grom_noAuto is TAmmunitionDescriptor
     //TraitsToken                       = [ 'autoloader', 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonMoyenAPPT76'
     FxPower                           = EFXPower/Moyen
@@ -16115,7 +16115,7 @@ Ammo_Canon_AP_76mm_D56T is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonMoyenAPPT76'
     FxPower                           = EFXPower/Moyen
@@ -16268,7 +16268,7 @@ Ammo_Canon_AP_HEAT_76mm_M1A1_SuperHellcat is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonMoyenAPPT76'
     FxPower                           = EFXPower/Moyen
@@ -16344,7 +16344,7 @@ Ammo_Canon_AP_76mm_L23A1 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonMoyenAPPT76'
     FxPower                           = EFXPower/Moyen
@@ -16420,7 +16420,7 @@ Ammo_Canon_AP_76mm_L5A1 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonMoyenAPPT76'
     FxPower                           = EFXPower/Moyen
@@ -16865,7 +16865,7 @@ Ammo_Canon_AP_85mm_D44 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonMoyenAPPT76'
     FxPower                           = EFXPower/Moyen
@@ -17241,7 +17241,7 @@ Ammo_Canon_AP_90_mm__F3 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'autoloader', 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonAPM48'
     FxPower                           = EFXPower/Moyen
@@ -17318,7 +17318,7 @@ Ammo_Canon_AP_90_mm_CATI is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=12)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonAPM48'
     FxPower                           = EFXPower/Moyen
@@ -17394,7 +17394,7 @@ Ammo_Canon_AP_90_mm_GIAT_F1 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=12)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonAPM48'
     FxPower                           = EFXPower/Moyen
@@ -17470,7 +17470,7 @@ Ammo_Canon_AP_90_mm_Caxias is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonAPM48'
     FxPower                           = EFXPower/Moyen
@@ -17547,7 +17547,7 @@ Ammo_Canon_AP_90_mm_D921 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonAPM48'
     FxPower                           = EFXPower/Moyen
@@ -17624,7 +17624,7 @@ Ammo_Canon_AP_90mm_EC90 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonAPM48'
     FxPower                           = EFXPower/Moyen
@@ -17701,7 +17701,7 @@ Ammo_Canon_AP_90mm_EC90_noLRF is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonAPM48'
     FxPower                           = EFXPower/Moyen
@@ -17856,7 +17856,7 @@ Ammo_Canon_AP_90mm_LFV2 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonAPM48'
     FxPower                           = EFXPower/Moyen
@@ -17932,7 +17932,7 @@ Ammo_Canon_AP_90mm_CN90_F2 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonAPM48'
     FxPower                           = EFXPower/Moyen
@@ -18392,7 +18392,7 @@ Ammo_Canon_AP_D22_152mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=12)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'ArtillerieM185155Mm'
     FxPower                           = EFXPower/Moyen
@@ -18468,7 +18468,7 @@ Ammo_Canon_AP_D30_122mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -18544,7 +18544,7 @@ Ammo_Canon_AP_D30_122mm_SP is TAmmunitionDescriptor
     //TraitsToken                       = [ "HE", "HEAT", ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -18613,7 +18613,7 @@ Ammo_Canon_AP_2A18_122mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -22756,7 +22756,7 @@ Ammo_Canon_HESH_142mm_AVRE is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=4)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=3)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosHESHERIDAN'
     FxPower                           = EFXPower/Moyen
@@ -26533,7 +26533,7 @@ Ammo_Canon_HEAT_105mm_L7_Centurion_AVRE is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -26609,7 +26609,7 @@ Ammo_Canon_HEAT_152mm_Sheridan is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=12)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosHESHERIDAN'
     FxPower                           = EFXPower/Moyen
@@ -26685,7 +26685,7 @@ Ammo_Canon_HEAT_73_mm_SPG9 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteRecoilessGun'
     FxPower                           = EFXPower/Moyen
@@ -26761,7 +26761,7 @@ Ammo_Canon_HEAT_73_mm_SPG9_TOWED is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteRecoilessGun'
     FxPower                           = EFXPower/Moyen
@@ -26837,7 +26837,7 @@ Ammo_Canon_HEAT_85mm_ASU is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonAPM48'
     FxPower                           = EFXPower/Moyen
@@ -26906,7 +26906,7 @@ Ammo_Canon_HESH_165mm_AVRE is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=4)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosHESHERIDAN'
     FxPower                           = EFXPower/Moyen
@@ -26975,7 +26975,7 @@ Ammo_Canon_HESH_165mm_AVRE_L9A1 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=4)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosHESHERIDAN'
     FxPower                           = EFXPower/Moyen
@@ -28333,7 +28333,7 @@ Ammo_DCA_1_canon_Bofors_40mm_L60_AP is TAmmunitionDescriptor
     //TraitsToken                       = [ 'FRAG', 'AP', ]
     WeaponCursorType                  = Weapon_Cursor_FastCanon
     MinMaxCategory                    = MinMax_DCA
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonPetit2A72APT'
     FxPower                           = EFXPower/Moyen
@@ -45105,7 +45105,7 @@ Ammo_Howz_Canon_2A18_122mm_Direct is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -45480,7 +45480,7 @@ Ammo_Howz_Canon_2A36_SP_152mm_Direct is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -47005,7 +47005,7 @@ Ammo_Howz_Canon_2A64_152mm_Direct is TAmmunitionDescriptor
     //TraitsToken                       = [ 'autoloader', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -47223,7 +47223,7 @@ Ammo_Howz_Canon_2A65_152mm_Direct is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -48204,7 +48204,7 @@ Ammo_Howz_Canon_A19_Howitzer_122mm_Direct is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -49281,7 +49281,7 @@ Ammo_Howz_Canon_D1_towed_152mm_Direct is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -49827,7 +49827,7 @@ Ammo_Howz_Canon_D20_towed_152mm_Direct is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -51049,7 +51049,7 @@ Ammo_Howz_Canon_DANA_SP_152mm_Direct is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -52207,7 +52207,7 @@ Ammo_Howz_Canon_GCT_Howitzer_155mm_Direct is TAmmunitionDescriptor
     //TraitsToken                       = [ 'autoloader', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -52443,7 +52443,7 @@ Ammo_Howz_Canon_R58_Reinosa_105mm_Direct is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A18122Mm'
     FxPower                           = EFXPower/Moyen
@@ -52830,7 +52830,7 @@ Ammo_Howz_Canon_L13A1_Howitzer_105mm_Direct is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A18122Mm'
     FxPower                           = EFXPower/Moyen
@@ -52986,7 +52986,7 @@ Ammo_Howz_Canon_QF_25pdr_87mm_Direct is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A18122Mm'
     FxPower                           = EFXPower/Moyen
@@ -53533,7 +53533,7 @@ Ammo_Howz_Canon_M101_105mm_Direct is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A18122Mm'
     FxPower                           = EFXPower/Moyen
@@ -53845,7 +53845,7 @@ Ammo_HowzAir_Canon_M2_105mm_Direct_AP_AC130 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A18122Mm'
     FxPower                           = EFXPower/Moyen
@@ -54154,7 +54154,7 @@ Ammo_Howz_Canon_M103_SP_105mm_Direct is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A18122Mm'
     FxPower                           = EFXPower/Moyen
@@ -54621,7 +54621,7 @@ Ammo_Howz_Canon_M114_39_Howitzer_155mm_Direct_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -54921,7 +54921,7 @@ Ammo_Howz_Canon_M114_Howitzer_155mm_Direct_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -55230,7 +55230,7 @@ Ammo_Howz_Canon_M118_105mm_Direct is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A18122Mm'
     FxPower                           = EFXPower/Moyen
@@ -57360,7 +57360,7 @@ Ammo_Howz_Canon_M30_Howitzer_122mm_Direct is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -58595,7 +58595,7 @@ Ammo_Howz_Canon_M56_105mm_Direct is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A18122Mm'
     FxPower                           = EFXPower/Moyen
@@ -58891,7 +58891,7 @@ Ammo_Howz_Canon_ML20S_152mm_Direct_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -59111,7 +59111,7 @@ Ammo_Howz_Canon_OB_M50_TF_105mm_Direct is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A18122Mm'
     FxPower                           = EFXPower/Moyen
@@ -59809,7 +59809,7 @@ Ammo_Howz_Canon_ZiS3_Howitzer_76mm_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'IND', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_CorrectedArtillery
     MinMaxCategory                    = MinMax_obusier
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=4)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=3)
     ProjectileType                    = EProjectileType/Artillerie
     ImpactHappening                   = 'CanonMoyenAPPT76'
     FxPower                           = EFXPower/Moyen
@@ -60043,7 +60043,7 @@ Ammo_MAS36_STRIM65 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_MachineGun
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -60119,7 +60119,7 @@ Ammo_FAMAS_AC58 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_MachineGun
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -60195,7 +60195,7 @@ Ammo_Lance_grenade_AC58_58mm_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_MachineGun
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -61169,7 +61169,7 @@ Ammo_Lance_grenade_APAV40_HEDP is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_MachineGun
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=4)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=3)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonPetitM230HEDP'
     FxPower                           = EFXPower/Moyen
@@ -61238,7 +61238,7 @@ Ammo_Lance_grenade_M31_66mm_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_MachineGun
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -61307,7 +61307,7 @@ Ammo_FAL_M60 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_MachineGun
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -61383,7 +61383,7 @@ Ammo_Lance_grenade_Energa_75mm_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_MachineGun
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -62718,7 +62718,7 @@ Ammo_Lance_grenade_M61_Type2_40mm_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_MachineGun
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=4)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -71048,7 +71048,7 @@ Ammo_Mortier_81mm_TOWED_CLU_Guided is TAmmunitionDescriptor
     //TraitsToken                       = [ 'CLGP', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_CorrectedArtillery
     MinMaxCategory                    = MinMax_Mortier
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=17)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=12)
     ProjectileType                    = EProjectileType/Artillerie
     ImpactHappening                   = 'CanonMoyenAPPT76'
     FxPower                           = EFXPower/Moyen
@@ -79653,7 +79653,7 @@ Ammo_RocketAir_122_JROF_L_122mm_x4_HEAT_avion is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteS13'
     FxPower                           = EFXPower/Moyen
@@ -79799,7 +79799,7 @@ Ammo_RocketAir_122_JROF_L_122mm_x4_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteS13'
     FxPower                           = EFXPower/Moyen
@@ -79937,7 +79937,7 @@ Ammo_RocketAir_122_JROF_L_122mm_x8_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteS13'
     FxPower                           = EFXPower/Moyen
@@ -80075,7 +80075,7 @@ Ammo_RocketAir_122_JROF_L_122mm_x18_avion_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteS13'
     FxPower                           = EFXPower/Moyen
@@ -80213,7 +80213,7 @@ Ammo_RocketAir_B8_80mm_x10_avion_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteM261Hydras'
     FxPower                           = EFXPower/Moyen
@@ -80359,7 +80359,7 @@ Ammo_RocketAir_B8_80mm_x20_BTR_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteM261Hydras'
     FxPower                           = EFXPower/Moyen
@@ -80505,7 +80505,7 @@ Ammo_RocketAir_B8_80mm_x20_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteM261Hydras'
     FxPower                           = EFXPower/Moyen
@@ -80651,7 +80651,7 @@ Ammo_RocketAir_B8_80mm_x24_BMAN_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteM261Hydras'
     FxPower                           = EFXPower/Moyen
@@ -80789,7 +80789,7 @@ Ammo_RocketAir_B8_80mm_x32_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteM261Hydras'
     FxPower                           = EFXPower/Moyen
@@ -80935,7 +80935,7 @@ Ammo_RocketAir_B8_80mm_x40_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteM261Hydras'
     FxPower                           = EFXPower/Moyen
@@ -81081,7 +81081,7 @@ Ammo_RocketAir_B8_80mm_x40_avion_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteM261Hydras'
     FxPower                           = EFXPower/Moyen
@@ -81219,7 +81219,7 @@ Ammo_RocketAir_CRV7_70mm_x38_avion_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteM261Hydras'
     FxPower                           = EFXPower/Moyen
@@ -81365,7 +81365,7 @@ Ammo_RocketAir_CRV7_70mm_x38_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteM261Hydras'
     FxPower                           = EFXPower/Moyen
@@ -81503,7 +81503,7 @@ Ammo_RocketAir_Grom_57mm_x16_avion_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=4)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteS5Light'
     FxPower                           = EFXPower/Moyen
@@ -81641,7 +81641,7 @@ Ammo_RocketAir_Grom_57mm_x32_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=4)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteS5Light'
     FxPower                           = EFXPower/Moyen
@@ -81941,7 +81941,7 @@ Ammo_RocketAir_Hydra_70mm_x14_avion_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteM261Hydras'
     FxPower                           = EFXPower/Moyen
@@ -82087,7 +82087,7 @@ Ammo_RocketAir_SBAT_70mm_x7_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteM261Hydras'
     FxPower                           = EFXPower/Moyen
@@ -82233,7 +82233,7 @@ Ammo_RocketAir_Hydra_70mm_x14_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteM261Hydras'
     FxPower                           = EFXPower/Moyen
@@ -82371,7 +82371,7 @@ Ammo_RocketAir_Hydra_70mm_x19_avion_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteM261Hydras'
     FxPower                           = EFXPower/Moyen
@@ -82517,7 +82517,7 @@ Ammo_RocketAir_Hydra_70mm_x19_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteM261Hydras'
     FxPower                           = EFXPower/Moyen
@@ -82663,7 +82663,7 @@ Ammo_RocketAir_Hydra_70mm_x38_avion_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteM261Hydras'
     FxPower                           = EFXPower/Moyen
@@ -82801,7 +82801,7 @@ Ammo_RocketAir_Hydra_70mm_x38_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteM261Hydras'
     FxPower                           = EFXPower/Moyen
@@ -82870,7 +82870,7 @@ Ammo_RocketAir_FFAR_70mm_x24_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteM261Hydras'
     FxPower                           = EFXPower/Moyen
@@ -83016,7 +83016,7 @@ Ammo_RocketAir_FFAR_70mm_x24_avion_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteM261Hydras'
     FxPower                           = EFXPower/Moyen
@@ -83385,7 +83385,7 @@ Ammo_RocketAir_S13_122mm_x10_avion_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteS13'
     FxPower                           = EFXPower/Moyen
@@ -83531,7 +83531,7 @@ Ammo_RocketAir_S13_122mm_x10_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteS13'
     FxPower                           = EFXPower/Moyen
@@ -83669,7 +83669,7 @@ Ammo_RocketAir_S13_122mm_x20_avion_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteS13'
     FxPower                           = EFXPower/Moyen
@@ -83815,7 +83815,7 @@ Ammo_RocketAir_S13_122mm_x20_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteS13'
     FxPower                           = EFXPower/Moyen
@@ -84321,7 +84321,7 @@ Ammo_RocketAir_S5_57mm_x16_BTR_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=4)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteS5'
     FxPower                           = EFXPower/Moyen
@@ -84459,7 +84459,7 @@ Ammo_RocketAir_S5_57mm_x32_avion_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=4)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteS5Light'
     FxPower                           = EFXPower/Moyen
@@ -84605,7 +84605,7 @@ Ammo_RocketAir_S5_57mm_x32_BTR_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=4)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteS5'
     FxPower                           = EFXPower/Moyen
@@ -84759,7 +84759,7 @@ Ammo_RocketAir_S5_57mm_x32_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=4)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteS5Light'
     FxPower                           = EFXPower/Moyen
@@ -84905,7 +84905,7 @@ Ammo_RocketAir_S5_57mm_x64_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=4)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteS5'
     FxPower                           = EFXPower/Moyen
@@ -85051,7 +85051,7 @@ Ammo_RocketAir_S5_57mm_x8_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=4)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteS5'
     FxPower                           = EFXPower/Moyen
@@ -85189,7 +85189,7 @@ Ammo_RocketAir_SNEB_68mm_x12_avion_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteSNEB'
     FxPower                           = EFXPower/Moyen
@@ -85335,7 +85335,7 @@ Ammo_RocketAir_SNEB_68mm_x12_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteSNEB'
     FxPower                           = EFXPower/Moyen
@@ -85473,7 +85473,7 @@ Ammo_RocketAir_SNEB_68mm_x18_avion_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteSNEBLight'
     FxPower                           = EFXPower/Moyen
@@ -85611,7 +85611,7 @@ Ammo_RocketAir_SNEB_68mm_x18_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteSNEBLight'
     FxPower                           = EFXPower/Moyen
@@ -85749,7 +85749,7 @@ Ammo_RocketAir_SNEB_68mm_x36_HEAT_avion is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteSNEBLight'
     FxPower                           = EFXPower/Moyen
@@ -85895,7 +85895,7 @@ Ammo_RocketAir_SNEB_68mm_x36_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteSNEBLight'
     FxPower                           = EFXPower/Moyen
@@ -86033,7 +86033,7 @@ Ammo_RocketAir_SNEB_68mm_x38_HEAT_avion is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteSNEBLight'
     FxPower                           = EFXPower/Moyen
@@ -86171,7 +86171,7 @@ Ammo_RocketAir_SNEB_68mm_x38_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteSNEBLight'
     FxPower                           = EFXPower/Moyen
@@ -86309,7 +86309,7 @@ Ammo_RocketAir_TBrandt_100mm_x8_avion_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=16)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -86447,7 +86447,7 @@ Ammo_RocketAir_Zuni_1272mm_x12_avion_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteS13'
     FxPower                           = EFXPower/Moyen
@@ -86516,7 +86516,7 @@ Ammo_RocketAir_SBAT_127mm_x8_avion_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteS13'
     FxPower                           = EFXPower/Moyen
@@ -86731,7 +86731,7 @@ Ammo_RocketAir_Zuni_1272mm_x8_avion_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteS13'
     FxPower                           = EFXPower/Moyen
@@ -86877,7 +86877,7 @@ Ammo_RocketAir_HVAR_127mm_x8_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteS13'
     FxPower                           = EFXPower/Moyen
@@ -87023,7 +87023,7 @@ Ammo_RocketAir_Zuni_1272mm_x8_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteS13'
     FxPower                           = EFXPower/Moyen
@@ -87162,7 +87162,7 @@ Ammo_RocketAir_B8_80mm_x24_BMAN_HEAT_indirect is TAmmunitionDescriptor
     //TraitsToken                       = [ 'IND', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_CorrectedArtillery
     MinMaxCategory                    = MinMax_MLRS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Artillerie
     ImpactHappening                   = 'RoquetteM261Hydras'
     FxPower                           = EFXPower/Moyen
@@ -91436,7 +91436,7 @@ Ammo_RocketInf_APILAS is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=23)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=16)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -91512,7 +91512,7 @@ Ammo_RocketInf_Armbrust is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -91588,7 +91588,7 @@ Ammo_RocketInf_AT4_83mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -91664,7 +91664,7 @@ Ammo_Canon_HEAT_75_mm_M20_TOWED is TAmmunitionDescriptor
     //TraitsToken                       = [ "HE", "HEAT", ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=4)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=3)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteRecoilessGun'
     FxPower                           = EFXPower/Moyen
@@ -91890,7 +91890,7 @@ Ammo_RocketInf_B10_RCL_82mm_HEAT_TOWED is TAmmunitionDescriptor
     //TraitsToken                       = [ "HE", "HEAT", ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteRecoilessGun'
     FxPower                           = EFXPower/Moyen
@@ -92042,7 +92042,7 @@ Ammo_RocketInf_B11_RCL_107mm_TOWED is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=12)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteRecoilessGun'
     FxPower                           = EFXPower/Moyen
@@ -92118,7 +92118,7 @@ Ammo_RocketInf_Blindicide_RL_100 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -92194,7 +92194,7 @@ Ammo_RocketInf_Blindicide_RL_83 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -92270,7 +92270,7 @@ Ammo_RocketInf_C90CR is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=17)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=12)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -92346,7 +92346,7 @@ Ammo_RocketInf_RAAWS is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=16)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteRecoilessGun'
     FxPower                           = EFXPower/Moyen
@@ -92417,7 +92417,7 @@ Ammo_RocketInf_Carl_Gustav is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteRecoilessGun'
     FxPower                           = EFXPower/Moyen
@@ -92715,7 +92715,7 @@ Ammo_RocketInf_LAW_80 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=23)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=16)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -92791,7 +92791,7 @@ Ammo_RocketInf_LRAC_73 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', 'FRAG', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -92938,7 +92938,7 @@ Ammo_RocketInf_LRAC_F1 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', 'FRAG', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -93161,7 +93161,7 @@ Ammo_RocketInf_M65 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', 'WP', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -93237,7 +93237,7 @@ Ammo_RocketInf_M1_Bazooka is TAmmunitionDescriptor
     //TraitsToken                       = [ "HE", "HEAT", ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=4)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=3)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -93313,7 +93313,7 @@ Ammo_RocketInf_M20_SuperBaz is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', 'WP', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -93531,7 +93531,7 @@ Ammo_RocketInf_M40A1_RCL_106mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteRecoilessGun'
     FxPower                           = EFXPower/Moyen
@@ -93966,7 +93966,7 @@ Ammo_RocketInf_M40A1_RCL_106mm_RFA is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', 'FRAG', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteRecoilessGun'
     FxPower                           = EFXPower/Moyen
@@ -94035,7 +94035,7 @@ Ammo_RocketInf_M40A1_RCL_106mm_TOWED is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteRecoilessGun'
     FxPower                           = EFXPower/Moyen
@@ -94111,7 +94111,7 @@ Ammo_RocketInf_M40A1_RCL_106mm_TOWED_RFA is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', 'FRAG', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteRecoilessGun'
     FxPower                           = EFXPower/Moyen
@@ -94180,7 +94180,7 @@ Ammo_RocketInf_M67_RCL_90mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteRecoilessGun'
     FxPower                           = EFXPower/Moyen
@@ -94409,7 +94409,7 @@ Ammo_RocketInf_M18_RCL_57mm_HEAT is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteRecoilessGun'
     FxPower                           = EFXPower/Moyen
@@ -94485,7 +94485,7 @@ Ammo_RocketInf_M72_LAW_66mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -94561,7 +94561,7 @@ Ammo_RocketInf_M72A1_LAW_66mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -94637,7 +94637,7 @@ Ammo_RocketInf_M72A5_LAW_66mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -94708,7 +94708,7 @@ Ammo_RocketInf_PzF_3 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=23)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=16)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -94855,7 +94855,7 @@ Ammo_RocketInf_PzF_44 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=12)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -94931,7 +94931,7 @@ Ammo_RocketInf_RPG16 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -95007,7 +95007,7 @@ Ammo_RocketInf_RPG18_64mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -95083,7 +95083,7 @@ Ammo_RocketInf_RPG2 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -95159,7 +95159,7 @@ Ammo_RocketInf_RPG22_72_5mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -95235,7 +95235,7 @@ Ammo_RocketInf_RPG26_72_5mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -95311,7 +95311,7 @@ Ammo_RocketInf_RPG27_105mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=20)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -95387,7 +95387,7 @@ Ammo_RocketInf_RPG29_105mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'thermobaric', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=25)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=17)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -95463,7 +95463,7 @@ Ammo_RocketInf_RPG29_RCL_105mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'thermobaric', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=25)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=17)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteRecoilessGun'
     FxPower                           = EFXPower/Moyen
@@ -95605,7 +95605,7 @@ Ammo_RocketInf_RPG75_68mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -95679,7 +95679,7 @@ Ammo_RocketInf_RPG76_Komar is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -95897,7 +95897,7 @@ Ammo_RocketInf_RPG7 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', 'FRAG', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -95973,7 +95973,7 @@ Ammo_RocketInf_RPG7VM is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', 'FRAG', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -96044,7 +96044,7 @@ Ammo_RocketInf_RPG7VS_73mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', 'FRAG', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -96115,7 +96115,7 @@ Ammo_RocketInf_RPG7VL is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', 'FRAG', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=16)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -96191,7 +96191,7 @@ Ammo_RocketInf_RPG7VR_64mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'thermobaric', 'TANDEM', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=25)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=17)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -96494,7 +96494,7 @@ Ammo_RocketInf_SMAW_RCL_83mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=20)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -96646,7 +96646,7 @@ Ammo_RocketInf_Tarasnice_T21_RCL_82mm_inf is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteRecoilessGun'
     FxPower                           = EFXPower/Moyen
@@ -96793,7 +96793,7 @@ Ammo_RocketInf_Tarasnice_T21_RCL_82mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteRecoilessGun'
     FxPower                           = EFXPower/Moyen
@@ -96945,7 +96945,7 @@ Ammo_RocketInf_Viper_70mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -97021,7 +97021,7 @@ Ammo_RocketInf_Vz59_82mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteRecoilessGun'
     FxPower                           = EFXPower/Moyen
@@ -97248,7 +97248,7 @@ Ammo_RocketInf_Vz59_82mm_TOWED is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteRecoilessGun'
     FxPower                           = EFXPower/Moyen
@@ -97324,7 +97324,7 @@ Ammo_RocketInf_WASP_58mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -97400,7 +97400,7 @@ Ammo_RocketInf_WOMBAT_RCL_120mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteRecoilessGun'
     FxPower                           = EFXPower/Moyen
@@ -97552,7 +97552,7 @@ Ammo_RocketInf_WOMBAT_RCL_120mm_towed is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteRecoilessGun'
     FxPower                           = EFXPower/Moyen
@@ -97759,7 +97759,7 @@ Ammo_RocketInf_WOMBAT_RCL_120mm_TOWED is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteRecoilessGun'
     FxPower                           = EFXPower/Moyen
@@ -102492,7 +102492,7 @@ Ammo_Canon_AP_105mm_CN_105_F1_ESP is TAmmunitionDescriptor
     DescriptorId                      = GUID:{4d0ca2ef-8e57-4f31-8f9e-668096292fef}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -103495,7 +103495,7 @@ Ammo_Canon_AP_76mm_L23A1_Cougar is TAmmunitionDescriptor
     DescriptorId                      = GUID:{15aa94db-ba81-4a3d-8074-a00d12bdc6f1}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonMoyenAPPT76'
     FxPower                           = EFXPower/Moyen
@@ -103695,7 +103695,7 @@ Ammo_Canon_AP_90_mm_F3_VEN is TAmmunitionDescriptor
     DescriptorId                      = GUID:{681fb74e-9586-40c5-a045-038e08879400}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=14)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonAPM48'
     FxPower                           = EFXPower/Moyen
@@ -107265,7 +107265,7 @@ Ammo_FAL_SuperEnerga is TAmmunitionDescriptor
     DescriptorId                      = GUID:{c5a28d27-bf31-4d73-9489-01cca9b8bfea}
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -107331,7 +107331,7 @@ Ammo_G3_Energa is TAmmunitionDescriptor
     DescriptorId                      = GUID:{4aafc29b-f461-4ab1-bca9-84ad03d2083e}
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=12)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -107397,7 +107397,7 @@ Ammo_GatlingAir_AP_Gsh_30_6_30mm is TAmmunitionDescriptor
     DescriptorId                      = GUID:{c4b393d5-397e-4027-97d3-52cd5872bf8e}
     WeaponCursorType                  = Weapon_Cursor_MachineGun
     MinMaxCategory                    = MinMax_Gatling
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=5)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=4)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'GAU8Gatling'
     FxPower                           = EFXPower/Moyen
@@ -108870,7 +108870,7 @@ Ammo_Howz_Canon_ML20S_towed_152mm_Direct_HEAT is TAmmunitionDescriptor
     DescriptorId                      = GUID:{aac6a484-fbc2-59ab-87c4-17dfa39cc5ec}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'ArtillerieM185155Mm'
     FxPower                           = EFXPower/Moyen
@@ -109916,7 +109916,7 @@ Ammo_RocketAir_Hydra_70mm_SMOKE_x7 is TAmmunitionDescriptor
     DescriptorId                      = GUID:{3e079a7f-d86f-48d8-8199-92a73115f2b6}
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A18122MmSmoke'
     FxPower                           = EFXPower/Moyen
@@ -110675,7 +110675,7 @@ Ammo_RocketArt_9F53_122mm_SMOKE_x50 is TAmmunitionDescriptor
     DescriptorId                      = GUID:{9a8c0d0b-f3d8-437d-8fff-e4a8dd9147af}
     WeaponCursorType                  = Weapon_Cursor_CorrectedArtillery
     MinMaxCategory                    = MinMax_MLRS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Artillerie
     ImpactHappening                   = 'Artillerie2A18122MmSmoke'
     FxPower                           = EFXPower/Moyen
@@ -110747,7 +110747,7 @@ Ammo_RocketArt_BKP_B812_90mm_SMOKE_x8 is TAmmunitionDescriptor
     DescriptorId                      = GUID:{ca825ce7-b0a7-5725-97bd-eb9a901520c1}
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteM261Hydras'
     FxPower                           = EFXPower/Moyen
@@ -110960,7 +110960,7 @@ Ammo_RocketInf_Carl_Gustav_SRAAW is TAmmunitionDescriptor
     DescriptorId                      = GUID:{616cb16d-f906-466c-9388-2a00c2f62937}
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=16)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -111095,7 +111095,7 @@ Ammo_RocketInf_M72_LAW_66mm_SRAAW is TAmmunitionDescriptor
     DescriptorId                      = GUID:{9a8d4766-dacc-4fb0-804d-2f2f4f3844c4}
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -111229,7 +111229,7 @@ Ammo_RocketInf_RPG29_RCL_105mm_TOWED is TAmmunitionDescriptor
     DescriptorId                      = GUID:{cae67f79-0b5d-4374-a778-de90e2a2f1cf}
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=21)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=15)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteRecoilessGun'
     FxPower                           = EFXPower/Moyen
@@ -111295,7 +111295,7 @@ Ammo_RocketInf_RPG7VS_85mm is TAmmunitionDescriptor
     DescriptorId                      = GUID:{34277d5e-7623-5cc8-b4a8-175ed398d8f0}
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=16)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteLAW'
     FxPower                           = EFXPower/Moyen
@@ -111361,7 +111361,7 @@ Ammo_RocketInf_Tarasnice_T21_82mm_inf is TAmmunitionDescriptor
     DescriptorId                      = GUID:{a57163ee-6f3b-4dd4-8ba4-36c70d9046c7}
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_LAW
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap_missile Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteRecoilessGun'
     FxPower                           = EFXPower/Moyen
