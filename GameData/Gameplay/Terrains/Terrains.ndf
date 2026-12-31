@@ -112,7 +112,7 @@ unnamed TGameplayTerrainsRegistration
 			DebugColor = RGBA[70, 252, 70, 255]
 			DissimulationModifierGroundAir = 800
 			DissimulationModifierGroundGround = 400
-			HeightInMeters = 9
+			HeightInMeters = 5.5
 			InflammabilityProbability = 0.5
 			ConcealmentBonus = 4
 			TerrainType = ~/ETerrainType/ForetLegere
