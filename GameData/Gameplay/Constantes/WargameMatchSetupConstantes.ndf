@@ -40,7 +40,7 @@ WargameMatchSetupConstantes is TWargameMatchSetupTunableConstante
     [
         (ECombatRule/NotSpecified,   0),
         (ECombatRule/Conquest,       100),
-        (ECombatRule/Destruction,    100),
+        (ECombatRule/Destruction,    15),
     ]
     DefaultIncomeMultiplierIndex    = 3 // normal
     //                  none   very_low   low      normal    high     very_high
@@ -49,7 +49,7 @@ WargameMatchSetupConstantes is TWargameMatchSetupTunableConstante
     [
         (ECombatRule/NotSpecified,   60.0),
         (ECombatRule/Conquest,       60.0),
-        (ECombatRule/Destruction,    60.0),
+        (ECombatRule/Destruction,    240.0),
     ]
 	TimeBeforeEarningCommandPointsStrategicBattleground = 60.0
 
@@ -69,7 +69,7 @@ WargameMatchSetupConstantes is TWargameMatchSetupTunableConstante
 
     // Multiplicateur de points de commandement gagnes par joueur par période de TimeBeforeEarningCommandPoints en mode conquete
     //                                   none  very_low    low   medium
-    IncomeMultiplierInDestructionMode = [  0,      0.5,   0.75,      1]
+    IncomeMultiplierInDestructionMode = [  0,      0.5 * 40,   0.75 * 40,      1 * 40]
 
 //------------------------ Constantes Lobby ---------------------------------------//
 
