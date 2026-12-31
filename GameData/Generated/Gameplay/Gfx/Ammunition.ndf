@@ -10388,7 +10388,7 @@ Ammo_Canon_AP_105mm_L7A3 is TAmmunitionDescriptor	//DM13
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=12)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -10465,7 +10465,7 @@ Ammo_Canon_AP_105mm_Rh105 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=12)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -10542,7 +10542,7 @@ Ammo_Canon_AP_105mm_L7A3_BE is TAmmunitionDescriptor	//DM13
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=12)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -10619,7 +10619,7 @@ Ammo_Canon_AP_105mm_L7A3_CAN is TAmmunitionDescriptor	//DM13
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=12)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -10688,7 +10688,7 @@ Ammo_Canon_AP_105mm_L7A3_Leo1A5 is TAmmunitionDescriptor	//DM23
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=13)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -10765,7 +10765,7 @@ Ammo_Canon_AP_105mm_L7A3_Leo1A4 is TAmmunitionDescriptor	//DM23
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=13)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -10842,7 +10842,7 @@ Ammo_Canon_AP_105mm_L7A3_M48 is TAmmunitionDescriptor	//M735
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=13)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -10919,7 +10919,7 @@ Ammo_Canon_AP_105mm_M68_M1 is TAmmunitionDescriptor	//M833
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=16)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=14)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -10996,7 +10996,7 @@ Ammo_Canon_AP_105mm_M68_M1IP is TAmmunitionDescriptor	//M900
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=18)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=16)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -11065,7 +11065,7 @@ Ammo_Canon_AP_105mm_M68_late is TAmmunitionDescriptor	//M774
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=13)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -11142,7 +11142,7 @@ Ammo_Canon_AP_115mm_U5TS_T62M is TAmmunitionDescriptor	//3BM21
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=13)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSU5TSDouille'
     FxPower                           = EFXPower/Moyen
@@ -11219,7 +11219,7 @@ Ammo_Canon_AP_115mm_U5TS_T62M_early is TAmmunitionDescriptor //3BM4
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=11)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=10)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSU5TSDouille'
     FxPower                           = EFXPower/Moyen
@@ -11296,7 +11296,7 @@ Ammo_Canon_AP_115mm_U5TS_T62M_mid is TAmmunitionDescriptor //3BM3
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=12)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSU5TSDouille'
     FxPower                           = EFXPower/Moyen
@@ -11373,7 +11373,7 @@ Ammo_Canon_AP_115mm_U5TS_T62M_HEAT is TAmmunitionDescriptor //3BK4
     //TraitsToken                       = [ 'HE', 'HEAT', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=13)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A60120MmHEAT'
     FxPower                           = EFXPower/Moyen
@@ -11523,7 +11523,7 @@ Ammo_Canon_AP_120mm_CN_120_F1 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'autoloader', 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=20)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=17)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -11599,7 +11599,7 @@ Ammo_Canon_AP_120_mm_L11A5_Challenger is TAmmunitionDescriptor	//L23A1
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=18)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=16)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -11676,7 +11676,7 @@ Ammo_Canon_AP_120_mm_L11A5_Challenger_DU is TAmmunitionDescriptor	//L26A1
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=18)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=16)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -11753,7 +11753,7 @@ Ammo_Canon_AP_120_mm_L30A1_Challenger is TAmmunitionDescriptor	//L27A1
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=21)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=18)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -11822,7 +11822,7 @@ Ammo_Canon_AP_120_mm_L11A5_Mk10 is TAmmunitionDescriptor	//L23A1
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=18)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=16)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -11899,7 +11899,7 @@ Ammo_Canon_AP_120_mm_L11A5_Mk6 is TAmmunitionDescriptor	//L15A5
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=12)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -11976,7 +11976,7 @@ Ammo_Canon_AP_120_mm_L11A5_Mk8 is TAmmunitionDescriptor	//L23A1
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=18)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=16)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -12045,7 +12045,7 @@ Ammo_Canon_AP_120_mm_L11A5_Mk9 is TAmmunitionDescriptor	//L23A1
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=18)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=16)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -12122,7 +12122,7 @@ Ammo_Canon_AP_120_mm_L44_late87 is TAmmunitionDescriptor //DM23
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=17)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=15)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -12199,7 +12199,7 @@ Ammo_Canon_AP_120_mm_L52_M68 is TAmmunitionDescriptor	//M829
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=21)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=18)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -12276,7 +12276,7 @@ Ammo_Canon_AP_120_mm_L52_M68_HA is TAmmunitionDescriptor //M829A1
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=23)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=20)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -12422,7 +12422,7 @@ Ammo_Canon_AP_120_mm_L52_M68_A2 is TAmmunitionDescriptor //M829A2
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=27)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=23)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -12491,7 +12491,7 @@ Ammo_Canon_AP_120mm_L44_late is TAmmunitionDescriptor	//DM33
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=19)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=17)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -12568,7 +12568,7 @@ Ammo_Canon_AP_120mm_L44_late_2A4 is TAmmunitionDescriptor	//DM43
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=21)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=18)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -12645,7 +12645,7 @@ Ammo_Canon_AP_125_mm_2A46 is TAmmunitionDescriptor	//3BM22
     //TraitsToken                       = [ 'autoloader', 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=16)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=14)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDST80'
     FxPower                           = EFXPower/Moyen
@@ -12721,7 +12721,7 @@ Ammo_Canon_AP_125_mm_2A46_T64A is TAmmunitionDescriptor		//3BM26
     //TraitsToken                       = [ 'autoloader', 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=18)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=16)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDST80'
     FxPower                           = EFXPower/Moyen
@@ -12797,7 +12797,7 @@ Ammo_Canon_AP_125_mm_2A46_T64B_very_late is TAmmunitionDescriptor	//3BM42
     //TraitsToken                       = [ 'autoloader', 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=21)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=18)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDST80'
     FxPower                           = EFXPower/Moyen
@@ -12873,7 +12873,7 @@ Ammo_Canon_AP_125_mm_2A46_T72M is TAmmunitionDescriptor	//3BM32
     //TraitsToken                       = [ 'autoloader', 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=20)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=17)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDST80'
     FxPower                           = EFXPower/Moyen
@@ -12949,7 +12949,7 @@ Ammo_Canon_AP_125_mm_2A46_T72M2 is TAmmunitionDescriptor	//3BM42
     //TraitsToken                       = [ 'autoloader', 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=21)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=18)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDST80'
     FxPower                           = EFXPower/Moyen
@@ -13025,7 +13025,7 @@ Ammo_Canon_AP_125_mm_2A46M is TAmmunitionDescriptor	//BM42
     //TraitsToken                       = [ 'autoloader', 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=21)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=18)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDST80'
     FxPower                           = EFXPower/Moyen
@@ -13101,7 +13101,7 @@ Ammo_Canon_AP_125_mm_2A46M_T80B is TAmmunitionDescriptor	//3BM42
     //TraitsToken                       = [ 'autoloader', 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=21)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=18)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDST80'
     FxPower                           = EFXPower/Moyen
@@ -13177,7 +13177,7 @@ Ammo_Canon_AP_125_mm_2A46M_late is TAmmunitionDescriptor	//3BM42
     //TraitsToken                       = [ 'autoloader', 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=21)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=18)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDST80'
     FxPower                           = EFXPower/Moyen
@@ -13253,7 +13253,7 @@ Ammo_Canon_AP_125_mm_2A46M_late_T80UM is TAmmunitionDescriptor	//3BM46
     //TraitsToken                       = [ 'autoloader', 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=24)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=21)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDST80'
     FxPower                           = EFXPower/Moyen
@@ -13322,7 +13322,7 @@ Ammo_Canon_AP_105mm_M68 is TAmmunitionDescriptor //m735
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=12)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -13399,7 +13399,7 @@ Ammo_Canon_AP_105mm_L7A3_Leo1V is TAmmunitionDescriptor		//DM13
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=12)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -13476,7 +13476,7 @@ Ammo_Canon_AP_125_mm_2A46_T64A_late is TAmmunitionDescriptor	//BM42
     //TraitsToken                       = [ 'autoloader', 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=21)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=18)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDST80'
     FxPower                           = EFXPower/Moyen
@@ -13552,7 +13552,7 @@ Ammo_Canon_AP_105mm_M68_M48A5 is TAmmunitionDescriptor //m735
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=12)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -13629,7 +13629,7 @@ Ammo_Canon_AP_105mm_M68_USMC_XM900 is TAmmunitionDescriptor   //M900
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=18)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=16)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -13706,7 +13706,7 @@ Ammo_Canon_AP_100mm_2A29_Rapira is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=13)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -13783,7 +13783,7 @@ Ammo_Canon_AP_100mm_2A19 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=13)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -13860,7 +13860,7 @@ Ammo_Canon_AP_100mm_2A29_Ruta is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=15)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=13)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -13929,7 +13929,7 @@ Ammo_Canon_AP_100mm_D10S is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=12)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -14004,7 +14004,7 @@ Ammo_Canon_AP_100mm_D10T_early is TAmmunitionDescriptor //BR-412D
     //TraitsToken                       = [ 'HE', 'AP', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=9)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=8)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -14157,7 +14157,7 @@ Ammo_Canon_AP_100mm_D10T_late is TAmmunitionDescriptor //3BM25
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=14)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=12)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -14234,7 +14234,7 @@ Ammo_Canon_AP_100mm_D10T_mid is TAmmunitionDescriptor //3BM8
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=12)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -14310,7 +14310,7 @@ Ammo_Canon_AP_105mm_CN105 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'autoloader', 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=14)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=12)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDST80'
     FxPower                           = EFXPower/Moyen
@@ -14379,7 +14379,7 @@ Ammo_Canon_AP_105mm_CN_105_F1 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=16)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=14)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -14455,7 +14455,7 @@ Ammo_Canon_AP_105mm_CN_105_F1_BRENNUS is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=18)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=16)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -14532,7 +14532,7 @@ Ammo_Canon_AP_105mm_CN_105_F1_late is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=18)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=16)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -14609,7 +14609,7 @@ Ammo_Canon_AP_105mm_F2_BK_MECA_L48 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=14)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=12)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -14686,7 +14686,7 @@ Ammo_Canon_AP_105mm_F2_BK_MECA_L48_late is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=14)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=12)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -14763,7 +14763,7 @@ Ammo_Canon_AP_105mm_L7_Centurion is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=12)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -14840,7 +14840,7 @@ Ammo_Canon_AP_105mm_L7_Centurion_5_2 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=13)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=12)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -14986,7 +14986,7 @@ Ammo_Canon_AP_115mm_2A21 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'autoloader', 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=14)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=12)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDST80'
     FxPower                           = EFXPower/Moyen
@@ -15063,7 +15063,7 @@ Ammo_Canon_AP_122mm_2A17 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'AP', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=11)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=10)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -15214,7 +15214,7 @@ Ammo_Canon_AP_125_mm_2A26_Wilk is TAmmunitionDescriptor
     //TraitsToken                       = [ 'autoloader', 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=16)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=14)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDST80'
     FxPower                           = EFXPower/Moyen
@@ -15283,7 +15283,7 @@ Ammo_Canon_AP_125mm_2A45_Sprut is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=21)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=18)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -15657,7 +15657,7 @@ Ammo_Canon_AP_57mm_ZiS2 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'AP', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=7)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonMoyenAPPT76'
     FxPower                           = EFXPower/Moyen
@@ -15887,7 +15887,7 @@ Ammo_Canon_AP_75mm_SA_50 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'autoloader', 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=11)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=10)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonAPM48'
     FxPower                           = EFXPower/Moyen
@@ -16496,7 +16496,7 @@ Ammo_Canon_AP_76mm_M32A1 is TAmmunitionDescriptor 	//M331A2
     //TraitsToken                       = [ 'HE', 'KINETIC', 'WP', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonMoyenAPPT76'
     FxPower                           = EFXPower/Moyen
@@ -16642,7 +16642,7 @@ Ammo_Canon_AP_QF_17pounder_76mm is TAmmunitionDescriptor //Shot Mk. 1 APDS
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonMoyenAPPT76'
     FxPower                           = EFXPower/Moyen
@@ -16796,7 +16796,7 @@ Ammo_Canon_AP_85mm_ASU is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'AP', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=9)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=8)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonAPM48'
     FxPower                           = EFXPower/Moyen
@@ -16942,7 +16942,7 @@ Ammo_Canon_AP_85mm_D48 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'AP', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonMoyenAPPT76'
     FxPower                           = EFXPower/Moyen
@@ -17019,7 +17019,7 @@ Ammo_Canon_AP_85mm_D48_ASU_85 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'AP', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=10)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=9)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonMoyenAPPT76'
     FxPower                           = EFXPower/Moyen
@@ -17088,7 +17088,7 @@ Ammo_Canon_AP_85mm_K52 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'AP', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=7)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonMoyenAPPT76'
     FxPower                           = EFXPower/Moyen
@@ -17778,7 +17778,7 @@ Ammo_Canon_AP_90mm_F4_BR3 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'AP', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=11)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=10)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonAPM48'
     FxPower                           = EFXPower/Moyen
@@ -18008,7 +18008,7 @@ Ammo_Canon_QF_20pounder_84mm_AP is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=14)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=12)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonMoyenAPPT76'
     FxPower                           = EFXPower/Moyen
@@ -18085,7 +18085,7 @@ Ammo_Canon_AP_90mm_CN90_F4 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=11)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=10)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonAPM48'
     FxPower                           = EFXPower/Moyen
@@ -18162,7 +18162,7 @@ Ammo_Canon_AP_90mm_KanJPz is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'AP', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=11)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=10)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonAPM48'
     FxPower                           = EFXPower/Moyen
@@ -18239,7 +18239,7 @@ Ammo_Canon_AP_90mm_M47 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'AP', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=11)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=10)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonAPM48'
     FxPower                           = EFXPower/Moyen
@@ -18315,7 +18315,7 @@ Ammo_Canon_AP_90mm_M48 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'AP', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=11)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=10)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonAPM48'
     FxPower                           = EFXPower/Moyen
@@ -18689,7 +18689,7 @@ Ammo_Canon_AP_KS19_100mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'AP', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_DCA
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=11)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=10)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -18766,7 +18766,7 @@ Ammo_Canon_AP_KS19_100mm_SP is TAmmunitionDescriptor
     //TraitsToken                       = [ "HE", "KINETIC", ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_DCA
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=11)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=10)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -18835,7 +18835,7 @@ Ammo_Canon_AP_KSM25_100mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'AP', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=11)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=10)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -18912,7 +18912,7 @@ Ammo_Canon_AP_M53_100mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'AP', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=9)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=8)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -26244,7 +26244,7 @@ Ammo_Canon_AP_KS30_130mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'autoloader', 'AP', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=9)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=8)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDST80'
     FxPower                           = EFXPower/Moyen
@@ -27688,7 +27688,7 @@ Ammo_AutocanonAir_Bofors_40mm_AP_AC130 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'FRAG', 'AP', ]
     WeaponCursorType                  = Weapon_Cursor_FastCanon
     MinMaxCategory                    = MinMax_DCA
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=7)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonPetit2A72APT'
     FxPower                           = EFXPower/Moyen
@@ -28049,7 +28049,7 @@ Ammo_DCA_1_canon_Bofors_40mm_AP is TAmmunitionDescriptor
     //TraitsToken                       = [ 'FRAG', 'AP', ]
     WeaponCursorType                  = Weapon_Cursor_FastCanon
     MinMaxCategory                    = MinMax_DCA
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=7)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonPetit2A72APT'
     FxPower                           = EFXPower/Moyen
@@ -28189,7 +28189,7 @@ Ammo_DCA_1_canon_Bofors_40mm_autoloader_AP is TAmmunitionDescriptor
     //TraitsToken                       = [ 'autoloader', 'FRAG', 'AP', ]
     WeaponCursorType                  = Weapon_Cursor_FastCanon
     MinMaxCategory                    = MinMax_DCA
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=7)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonPetit2A72APT'
     FxPower                           = EFXPower/Moyen
@@ -28552,7 +28552,7 @@ Ammo_DCA_1_canon_Bofors_57mm_AP is TAmmunitionDescriptor
     //TraitsToken                       = [ 'FRAG', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_FastCanon
     MinMaxCategory                    = MinMax_DCA
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonPetit2A72APT'
     FxPower                           = EFXPower/Moyen
@@ -29484,7 +29484,7 @@ Ammo_DCA_1_canon_S60_57mm_AP is TAmmunitionDescriptor
     //TraitsToken                       = [ 'AP', ]
     WeaponCursorType                  = Weapon_Cursor_FastCanon
     MinMaxCategory                    = MinMax_DCA
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonPetit2A72APT'
     FxPower                           = EFXPower/Moyen
@@ -29624,7 +29624,7 @@ Ammo_DCA_1_canon_S60_57mm_towed_AP is TAmmunitionDescriptor
     //TraitsToken                       = [ 'AP', ]
     WeaponCursorType                  = Weapon_Cursor_FastCanon
     MinMaxCategory                    = MinMax_DCA
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonPetit2A72APT'
     FxPower                           = EFXPower/Moyen
@@ -30056,7 +30056,7 @@ Ammo_DCA_1_canon_Vz57mm_AP is TAmmunitionDescriptor
     //TraitsToken                       = [ 'AP', ]
     WeaponCursorType                  = Weapon_Cursor_FastCanon
     MinMaxCategory                    = MinMax_DCA
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonPetit2A72APT'
     FxPower                           = EFXPower/Moyen
@@ -30630,7 +30630,7 @@ Ammo_DCA_2_canon_Bofors_40mm_AP is TAmmunitionDescriptor
     //TraitsToken                       = [ 'FRAG', 'AP', ]
     WeaponCursorType                  = Weapon_Cursor_FastCanon
     MinMaxCategory                    = MinMax_DCA
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=7)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonPetit2A72APT'
     FxPower                           = EFXPower/Moyen
@@ -30775,7 +30775,7 @@ Ammo_DCA_2_canon_Breda_Bofors_40mm_AP is TAmmunitionDescriptor
     //TraitsToken                       = [ 'FRAG', 'AP', 'autoloader', ]
     WeaponCursorType                  = Weapon_Cursor_FastCanon
     MinMaxCategory                    = MinMax_DCA
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=7)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=6)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonPetit2A72APT'
     FxPower                           = EFXPower/Moyen
@@ -33383,7 +33383,7 @@ Ammo_DCA_2_canons_S60_57mm_AP is TAmmunitionDescriptor
     //TraitsToken                       = [ 'FRAG', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_FastCanon
     MinMaxCategory                    = MinMax_DCA
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonPetit2A72APT'
     FxPower                           = EFXPower/Moyen
@@ -40475,7 +40475,7 @@ Ammo_GatlingAir_AP_GAU8_30mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'FRAG', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_MachineGun
     MinMaxCategory                    = MinMax_Gatling
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonPetit24A2APAIR'
     FxPower                           = EFXPower/Moyen
@@ -40551,7 +40551,7 @@ Ammo_GatlingAir_AP_Gsh_30_2_30mm_x2 is TAmmunitionDescriptor
     //TraitsToken                       = [ 'FRAG', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_MachineGun
     MinMaxCategory                    = MinMax_Gatling
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonPetit24A2APAIR'
     FxPower                           = EFXPower/Moyen
@@ -48913,7 +48913,7 @@ Ammo_Howz_Canon_BS3_towed_100mm_Direct_AP is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=17)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=15)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -75954,7 +75954,7 @@ Ammo_Pave_Claw_AP_30mm is TAmmunitionDescriptor
     //TraitsToken                       = [ 'HE', 'KINETIC', ]
     WeaponCursorType                  = Weapon_Cursor_MachineGun
     MinMaxCategory                    = MinMax_Gatling
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=8)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=7)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'GAU8Gatling'
     FxPower                           = EFXPower/Moyen
@@ -102291,7 +102291,7 @@ Ammo_Canon_AP_100mm_2A29R_Ruta is TAmmunitionDescriptor
     DescriptorId                      = GUID:{a7108231-eca0-48d9-b2e0-4806a37d38b4}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=31)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=27)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -102358,7 +102358,7 @@ Ammo_Canon_AP_100mm_D10T_Merida is TAmmunitionDescriptor
     DescriptorId                      = GUID:{0f4cdca5-bd17-49f8-b889-c14c0f498304}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=26)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=23)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -102425,7 +102425,7 @@ Ammo_Canon_AP_100mm_D10T_T55obr81 is TAmmunitionDescriptor
     DescriptorId                      = GUID:{8ced61d1-7137-4560-b6b8-9736d64fad65}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=26)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=23)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -102558,7 +102558,7 @@ Ammo_Canon_AP_105mm_CN_105_F1_ESP_EM1 is TAmmunitionDescriptor
     DescriptorId                      = GUID:{b95dfef5-fafa-4b4e-8648-d76d5df3fbec}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=29)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=25)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -102625,7 +102625,7 @@ Ammo_Canon_AP_105mm_CN_105_F1_VEN_late is TAmmunitionDescriptor
     DescriptorId                      = GUID:{ddec3ff4-41e9-4044-88ac-83f92f4bce03}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=29)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=25)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -102692,7 +102692,7 @@ Ammo_Canon_AP_105mm_CN_105_F1_late_EM2 is TAmmunitionDescriptor
     DescriptorId                      = GUID:{64eec497-753e-4b4c-820f-2c5ad2a7822e}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=29)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=25)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -102759,7 +102759,7 @@ Ammo_Canon_AP_105mm_L7A3_Leo1A1A2 is TAmmunitionDescriptor
     DescriptorId                      = GUID:{392a9116-887b-4622-a91c-ec5315972aff}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=28)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=24)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -102826,7 +102826,7 @@ Ammo_Canon_AP_105mm_L7A3_Leo1A5_BE is TAmmunitionDescriptor
     DescriptorId                      = GUID:{4d9a363b-50ae-455d-a93d-bf0bdede55ca}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=29)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=25)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -102893,7 +102893,7 @@ Ammo_Canon_AP_105mm_L7A3_M48A5E2 is TAmmunitionDescriptor
     DescriptorId                      = GUID:{c0b8bbe9-45b9-464a-9d91-19ae6ce5f16d}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=29)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=25)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -102960,7 +102960,7 @@ Ammo_Canon_AP_105mm_L7_Centurion_5_2_LateDK is TAmmunitionDescriptor
     DescriptorId                      = GUID:{be45f1b8-7c01-4bff-ae96-030aee96b64a}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=27)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=23)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -103028,7 +103028,7 @@ Ammo_Canon_AP_105mm_M68_M1_MOD is TAmmunitionDescriptor
     DescriptorId                      = GUID:{b2cb51dd-ac2d-4946-8221-4d5b2441a372}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=33)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=29)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -103095,7 +103095,7 @@ Ammo_Canon_AP_115mm_U5TS_T62M_APS is TAmmunitionDescriptor
     DescriptorId                      = GUID:{2e9e77a4-3d5a-46af-b015-943142e155e5}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=31)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=27)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSU5TSDouille'
     FxPower                           = EFXPower/Moyen
@@ -103162,7 +103162,7 @@ Ammo_Canon_AP_120_mm_L44_1A6 is TAmmunitionDescriptor
     DescriptorId                      = GUID:{e0900aa0-cab9-4b7f-bb7b-da6059b59295}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=32)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=28)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -103229,7 +103229,7 @@ Ammo_Canon_AP_120mm_L44_late_2A4D is TAmmunitionDescriptor
     DescriptorId                      = GUID:{52c0e75c-9ee7-42d2-af46-a3c67e826a61}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=33)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=29)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDSM1Abrams'
     FxPower                           = EFXPower/Moyen
@@ -103296,7 +103296,7 @@ Ammo_Canon_AP_125_mm_2A46M1 is TAmmunitionDescriptor
     DescriptorId                      = GUID:{d74a56c2-0868-43aa-8511-be1fae4d8066}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=31)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=27)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDST80'
     FxPower                           = EFXPower/Moyen
@@ -103362,7 +103362,7 @@ Ammo_Canon_AP_125_mm_2A46M_late_T80UD is TAmmunitionDescriptor
     DescriptorId                      = GUID:{1223b83d-2683-449e-9cf5-d4c03c448184}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=33)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=29)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonGrosAPFDST80'
     FxPower                           = EFXPower/Moyen
@@ -103428,7 +103428,7 @@ Ammo_Canon_AP_37mm_M6_Greyhound is TAmmunitionDescriptor
     DescriptorId                      = GUID:{a6869923-f80c-4e2c-bec6-230969095785}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=14)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=12)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonMoyenAPPT76'
     FxPower                           = EFXPower/Moyen
@@ -103561,7 +103561,7 @@ Ammo_Canon_AP_76mm_M32A1_Walker_late_APFSDS is TAmmunitionDescriptor
     DescriptorId                      = GUID:{924dcd0f-ba57-4f67-bd8b-2dc85bd9f112}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=26)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=23)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonAPM48'
     FxPower                           = EFXPower/Moyen
@@ -103628,7 +103628,7 @@ Ammo_Canon_AP_85mm_Vz52 is TAmmunitionDescriptor
     DescriptorId                      = GUID:{2c12e1a2-bfde-4d0a-bb28-39363751740a}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=24)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=21)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonMoyenAPPT76'
     FxPower                           = EFXPower/Moyen
@@ -103762,7 +103762,7 @@ Ammo_Canon_AP_90mm_KanJPz_late is TAmmunitionDescriptor
     DescriptorId                      = GUID:{d340df6c-3374-4062-b883-ddd48ca98692}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=24)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=21)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonAPM48'
     FxPower                           = EFXPower/Moyen
@@ -108595,7 +108595,7 @@ Ammo_Howz_Canon_M53_towed_100mm_Direct_AP is TAmmunitionDescriptor
     DescriptorId                      = GUID:{2b257c3e-1880-4115-b621-d1a37cbe8b50}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=26)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=23)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'Artillerie2A18122Mm'
     FxPower                           = EFXPower/Moyen
@@ -109709,7 +109709,7 @@ Ammo_RocketAir_CRV7_FAT_70mm_x19 is TAmmunitionDescriptor
     DescriptorId                      = GUID:{9edf4585-6929-4e68-b9a4-264e0c371ac1}
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=12)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteM261Hydras'
     FxPower                           = EFXPower/Moyen
@@ -109778,7 +109778,7 @@ Ammo_RocketAir_CRV7_FAT_70mm_x76 is TAmmunitionDescriptor
     DescriptorId                      = GUID:{7c52eb3e-eaa1-44a0-b067-f6dd7ab90f26}
     WeaponCursorType                  = Weapon_Cursor_UnguidedMissile
     MinMaxCategory                    = MinMax_Roquette_AS
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=12)
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=11)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'RoquetteM261Hydras'
     FxPower                           = EFXPower/Moyen
