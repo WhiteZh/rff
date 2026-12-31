@@ -160482,7 +160482,7 @@ export Descriptor_Unit_Challenger_1_Mk1_CMD_UK is TEntityDescriptor
             StunDamagesRegen = ~/GroundUnit_StunDamagesRegen
             BlindageProperties = TBlindageProperties
             (
-                ResistanceFront = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=16)
+                ResistanceFront = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=18)
                 ResistanceSides = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=5)
                 ResistanceRear = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=2)
                 ResistanceTop = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=2)
@@ -160731,7 +160731,7 @@ export Descriptor_Unit_Challenger_1_Mk1_UK is TEntityDescriptor
             StunDamagesRegen = ~/GroundUnit_StunDamagesRegen
             BlindageProperties = TBlindageProperties
             (
-                ResistanceFront = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=16)
+                ResistanceFront = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=18)
                 ResistanceSides = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=4)
                 ResistanceRear = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=2)
                 ResistanceTop = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=2)
@@ -160973,7 +160973,7 @@ export Descriptor_Unit_Challenger_1_Mk3_UK is TEntityDescriptor
             StunDamagesRegen = ~/GroundUnit_StunDamagesRegen
             BlindageProperties = TBlindageProperties
             (
-                ResistanceFront = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=17)
+                ResistanceFront = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=19)
                 ResistanceSides = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=5)
                 ResistanceRear = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=2)
                 ResistanceTop = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=2)
@@ -161216,7 +161216,7 @@ export Descriptor_Unit_Challenger_2_UK is TEntityDescriptor
             StunDamagesRegen = ~/GroundUnit_StunDamagesRegen
             BlindageProperties = TBlindageProperties
             (
-                ResistanceFront = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=20)
+                ResistanceFront = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=22)
                 ResistanceSides = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=4)
                 ResistanceRear = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=2)
                 ResistanceTop = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=2)
@@ -267793,7 +267793,7 @@ export Descriptor_Unit_FV4201_Chieftain_CMD_UK is TEntityDescriptor
             StunDamagesRegen = ~/GroundUnit_StunDamagesRegen
             BlindageProperties = TBlindageProperties
             (
-                ResistanceFront = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=12)
+                ResistanceFront = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=14)
                 ResistanceSides = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=3)
                 ResistanceRear = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=1)
                 ResistanceTop = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=2)
@@ -268044,7 +268044,7 @@ export Descriptor_Unit_FV4201_Chieftain_Mk11_CMD_UK is TEntityDescriptor
             StunDamagesRegen = ~/GroundUnit_StunDamagesRegen
             BlindageProperties = TBlindageProperties
             (
-                ResistanceFront = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=12)
+                ResistanceFront = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=14)
                 ResistanceSides = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=3)
                 ResistanceRear = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=1)
                 ResistanceTop = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=2)
@@ -268293,7 +268293,7 @@ export Descriptor_Unit_FV4201_Chieftain_Mk11_UK is TEntityDescriptor
             StunDamagesRegen = ~/GroundUnit_StunDamagesRegen
             BlindageProperties = TBlindageProperties
             (
-                ResistanceFront = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=12)
+                ResistanceFront = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=14)
                 ResistanceSides = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=3)
                 ResistanceRear = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=1)
                 ResistanceTop = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=2)
@@ -269259,7 +269259,7 @@ export Descriptor_Unit_FV4201_Chieftain_UK is TEntityDescriptor
             StunDamagesRegen = ~/GroundUnit_StunDamagesRegen
             BlindageProperties = TBlindageProperties
             (
-                ResistanceFront = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=12)
+                ResistanceFront = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=14)
                 ResistanceSides = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=3)
                 ResistanceRear = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=1)
                 ResistanceTop = TResistanceTypeRTTI(Family=ResistanceFamily_blindage Index=2)
