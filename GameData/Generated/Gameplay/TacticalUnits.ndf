@@ -21541,7 +21541,7 @@ export Descriptor_Unit_AEC_Militant_UK is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1000.0
+            SupplyCapacity     = 2000.0
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -32453,7 +32453,7 @@ export Descriptor_Unit_AIFV_B_Cargo_NL is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 200.0
+            SupplyCapacity     = 400.0
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -45670,7 +45670,7 @@ export Descriptor_Unit_Alvis_Stalwart_UK is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 500
+            SupplyCapacity     = 1000
             SupplyPriority     = 6
         ),
         ~/CapturableModuleDescriptor,
@@ -94059,7 +94059,7 @@ export Descriptor_Unit_BAV_485_Naval_supply_SOV is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 250.0
+            SupplyCapacity     = 500.0
             SupplyPriority     = 8
         ),
         ~/CapturableModuleDescriptor,
@@ -94576,7 +94576,7 @@ export Descriptor_Unit_BAV_485_Supply_POL is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 250.0
+            SupplyCapacity     = 500.0
             SupplyPriority     = 8
         ),
         ~/CapturableModuleDescriptor,
@@ -94820,7 +94820,7 @@ export Descriptor_Unit_BAV_485_Supply_TCH is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 250.0
+            SupplyCapacity     = 500.0
             SupplyPriority     = 8
         ),
         ~/CapturableModuleDescriptor,
@@ -95561,7 +95561,7 @@ export Descriptor_Unit_Bedford_MJ_4t_supply_DK is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 453
+            SupplyCapacity     = 906
             SupplyPriority     = 6
         ),
         ~/CapturableModuleDescriptor,
@@ -96353,7 +96353,7 @@ export Descriptor_Unit_Bedford_MJ_4t_UK is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 453
+            SupplyCapacity     = 906
             SupplyPriority     = 6
         ),
         ~/CapturableModuleDescriptor,
@@ -96602,7 +96602,7 @@ export Descriptor_Unit_Bedford_TM_6x6_supply_UK is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1626.0
+            SupplyCapacity     = 3252.0
             SupplyPriority     = 5
         ),
         ~/CapturableModuleDescriptor,
@@ -98160,7 +98160,7 @@ export Descriptor_Unit_Berliet_GBC_8KT_supply_FR is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 400.0
+            SupplyCapacity     = 800.0
             SupplyPriority     = 7
         ),
         ~/CapturableModuleDescriptor,
@@ -98689,7 +98689,7 @@ export Descriptor_Unit_Berliet_GBU_15_supply_FR is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1000.0
+            SupplyCapacity     = 2000.0
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -152350,7 +152350,7 @@ export Descriptor_Unit_C3464_supply_ESP is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 910
+            SupplyCapacity     = 1820
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -156570,7 +156570,7 @@ export Descriptor_Unit_CH46E_SeaKnight_supply_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 450.0
+            SupplyCapacity     = 900.0
             SupplyPriority     = 5
         ),
         ~/CapturableModuleDescriptor,
@@ -157674,7 +157674,7 @@ export Descriptor_Unit_CH47_Super_Chinook_ESP is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1200
+            SupplyCapacity     = 2400
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -157916,7 +157916,7 @@ export Descriptor_Unit_CH47_Super_Chinook_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1200
+            SupplyCapacity     = 2400
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -158159,7 +158159,7 @@ export Descriptor_Unit_CH47D_Chinook_CAN is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1200
+            SupplyCapacity     = 2400
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -158693,7 +158693,7 @@ export Descriptor_Unit_CH47D_Chinook_supply_UK is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1200
+            SupplyCapacity     = 2400
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -158936,7 +158936,7 @@ export Descriptor_Unit_CH53_Sea_Stallion_supply_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1350.0
+            SupplyCapacity     = 2700.0
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -159474,7 +159474,7 @@ export Descriptor_Unit_CH53G_RFA is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 600
+            SupplyCapacity     = 1200
             SupplyPriority     = 5
         ),
         ~/CapturableModuleDescriptor,
@@ -160007,7 +160007,7 @@ export Descriptor_Unit_CH54B_Tarhe_supply_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1134.0
+            SupplyCapacity     = 2268.0
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -170078,7 +170078,7 @@ export Descriptor_Unit_CUCV_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 145.0
+            SupplyCapacity     = 290.0
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -170587,7 +170587,7 @@ export Descriptor_Unit_DAF_YA_4400_supply_NL is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 500.0
+            SupplyCapacity     = 1000.0
             SupplyPriority     = 6
         ),
         ~/CapturableModuleDescriptor,
@@ -170838,7 +170838,7 @@ export Descriptor_Unit_DAF_YHZ_2300_NL is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1000.0
+            SupplyCapacity     = 2000.0
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -171372,7 +171372,7 @@ export Descriptor_Unit_DaimlerBenz_Typ1017_supply_RFA is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 595.0
+            SupplyCapacity     = 1190.0
             SupplyPriority     = 5
         ),
         ~/CapturableModuleDescriptor,
@@ -254612,7 +254612,7 @@ export Descriptor_Unit_Faun_Kraka_Log_RFA is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 75
+            SupplyCapacity     = 150
             SupplyPriority     = 10
         ),
         ~/CapturableModuleDescriptor,
@@ -271063,7 +271063,7 @@ export Descriptor_Unit_FV432_supply_UK is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 367.0
+            SupplyCapacity     = 734.0
             SupplyPriority     = 7
         ),
         ~/CapturableModuleDescriptor,
@@ -274805,7 +274805,7 @@ export Descriptor_Unit_Gama_Goat_supply_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 130
+            SupplyCapacity     = 260
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -276857,7 +276857,7 @@ export Descriptor_Unit_GAZ_53_supply_SOV is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 400.0
+            SupplyCapacity     = 800.0
             SupplyPriority     = 7
         ),
         ~/CapturableModuleDescriptor,
@@ -277628,7 +277628,7 @@ export Descriptor_Unit_GAZ_66_POL is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 200.0
+            SupplyCapacity     = 400.0
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -278656,7 +278656,7 @@ export Descriptor_Unit_GAZ_66_supply_SOV is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 200
+            SupplyCapacity     = 400
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -279725,7 +279725,7 @@ export Descriptor_Unit_GAZ_66B_supply_POL is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 200.0
+            SupplyCapacity     = 400.0
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -279982,7 +279982,7 @@ export Descriptor_Unit_GAZ_66B_supply_SOV is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 200.0
+            SupplyCapacity     = 400.0
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -306512,7 +306512,7 @@ export Descriptor_Unit_HEMTT_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 998
+            SupplyCapacity     = 1996
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -372497,7 +372497,7 @@ export Descriptor_Unit_Kalmar_supply_SOV is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 3000.0
+            SupplyCapacity     = 6000.0
             SupplyPriority     = 2
         ),
         ~/CapturableModuleDescriptor,
@@ -376394,7 +376394,7 @@ export Descriptor_Unit_KrAZ_255B_supply_DDR is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 750
+            SupplyCapacity     = 1500
             SupplyPriority     = 3
         ),
         ~/CapturableModuleDescriptor,
@@ -376646,7 +376646,7 @@ export Descriptor_Unit_KrAZ_255B_supply_POL is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 750.0
+            SupplyCapacity     = 1500.0
             SupplyPriority     = 3
         ),
         ~/CapturableModuleDescriptor,
@@ -376898,7 +376898,7 @@ export Descriptor_Unit_KrAZ_255B_supply_SOV is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 750
+            SupplyCapacity     = 1500
             SupplyPriority     = 3
         ),
         ~/CapturableModuleDescriptor,
@@ -387235,7 +387235,7 @@ export Descriptor_Unit_LARC_60_supply_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 2700.0
+            SupplyCapacity     = 5400.0
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -389993,7 +389993,7 @@ export Descriptor_Unit_LAV_L_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 200.0
+            SupplyCapacity     = 400.0
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -402191,7 +402191,7 @@ export Descriptor_Unit_LO_1800_supply_DDR is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 180.0
+            SupplyCapacity     = 360.0
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -402438,7 +402438,7 @@ export Descriptor_Unit_LO_1800_supply_POL is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 180.0
+            SupplyCapacity     = 360.0
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -409778,7 +409778,7 @@ export Descriptor_Unit_LUAZ_967M_supply_SOV is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 40
+            SupplyCapacity     = 80
             SupplyPriority     = 10
         ),
         ~/CapturableModuleDescriptor,
@@ -416914,7 +416914,7 @@ export Descriptor_Unit_M1025_Humvee_supply_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 113
+            SupplyCapacity     = 226
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -441905,7 +441905,7 @@ export Descriptor_Unit_M113A1G_supply_RFA is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 105
+            SupplyCapacity     = 210
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -442391,7 +442391,7 @@ export Descriptor_Unit_M113A2_supply_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 105
+            SupplyCapacity     = 210
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -456505,7 +456505,7 @@ export Descriptor_Unit_M274_Mule_supply_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 46
+            SupplyCapacity     = 92
             SupplyPriority     = 10
         ),
         ~/CapturableModuleDescriptor,
@@ -459360,7 +459360,7 @@ export Descriptor_Unit_M35_supply_CAN is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 230
+            SupplyCapacity     = 460
             SupplyPriority     = 8
         ),
         ~/CapturableModuleDescriptor,
@@ -459611,7 +459611,7 @@ export Descriptor_Unit_M35_supply_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 230
+            SupplyCapacity     = 460
             SupplyPriority     = 8
         ),
         ~/CapturableModuleDescriptor,
@@ -469038,7 +469038,7 @@ export Descriptor_Unit_M548A2_supply_CAN is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 540
+            SupplyCapacity     = 1080
             SupplyPriority     = 5
         ),
         ~/CapturableModuleDescriptor,
@@ -469288,7 +469288,7 @@ export Descriptor_Unit_M548A2_supply_ESP is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 540
+            SupplyCapacity     = 1080
             SupplyPriority     = 5
         ),
         ~/CapturableModuleDescriptor,
@@ -469538,7 +469538,7 @@ export Descriptor_Unit_M548A2_supply_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 540
+            SupplyCapacity     = 1080
             SupplyPriority     = 5
         ),
         ~/CapturableModuleDescriptor,
@@ -476984,7 +476984,7 @@ export Descriptor_Unit_M812_supply_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 910
+            SupplyCapacity     = 1820
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -478735,7 +478735,7 @@ export Descriptor_Unit_M992A2_supply_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 545.0
+            SupplyCapacity     = 1090.0
             SupplyPriority     = 5
         ),
         ~/CapturableModuleDescriptor,
@@ -481007,7 +481007,7 @@ export Descriptor_Unit_MAN_630_L2AE_supply_RFA is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 550.0
+            SupplyCapacity     = 1100.0
             SupplyPriority     = 5
         ),
         ~/CapturableModuleDescriptor,
@@ -481528,7 +481528,7 @@ export Descriptor_Unit_MAN_Kat_6x6_RFA is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 700
+            SupplyCapacity     = 1400
             SupplyPriority     = 4
         ),
         ~/CapturableModuleDescriptor,
@@ -481781,7 +481781,7 @@ export Descriptor_Unit_MAN_Kat_6x6_supply_CAN is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 700
+            SupplyCapacity     = 1400
             SupplyPriority     = 4
         ),
         ~/CapturableModuleDescriptor,
@@ -482550,7 +482550,7 @@ export Descriptor_Unit_MAN_Kat_8x8_supply_RFA is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1000.0
+            SupplyCapacity     = 2000.0
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -482802,7 +482802,7 @@ export Descriptor_Unit_MAN_Z311_BEL is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 700
+            SupplyCapacity     = 1400
             SupplyPriority     = 4
         ),
         ~/CapturableModuleDescriptor,
@@ -498815,7 +498815,7 @@ export Descriptor_Unit_MAZ_535A_supply_SOV is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 700.0
+            SupplyCapacity     = 1400.0
             SupplyPriority     = 3
         ),
         ~/CapturableModuleDescriptor,
@@ -500127,7 +500127,7 @@ export Descriptor_Unit_MD_Jupiter_supply_DK is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 700.0
+            SupplyCapacity     = 1400.0
             SupplyPriority     = 4
         ),
         ~/CapturableModuleDescriptor,
@@ -505001,7 +505001,7 @@ export Descriptor_Unit_Mi_14PS_supply_SOV is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 300.0
+            SupplyCapacity     = 600.0
             SupplyPriority     = 8
         ),
         ~/CapturableModuleDescriptor,
@@ -513118,7 +513118,7 @@ export Descriptor_Unit_Mi_26_SOV is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 2000
+            SupplyCapacity     = 4000
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -518453,7 +518453,7 @@ export Descriptor_Unit_Mi_6_POL is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 2000.0
+            SupplyCapacity     = 4000.0
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -518695,7 +518695,7 @@ export Descriptor_Unit_Mi_6_SOV is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 2000
+            SupplyCapacity     = 4000
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -518938,7 +518938,7 @@ export Descriptor_Unit_Mi_8_supply_DDR is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 400
+            SupplyCapacity     = 800
             SupplyPriority     = 7
         ),
         ~/CapturableModuleDescriptor,
@@ -519172,7 +519172,7 @@ export Descriptor_Unit_Mi_8_supply_POL is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 400.0
+            SupplyCapacity     = 800.0
             SupplyPriority     = 7
         ),
         ~/CapturableModuleDescriptor,
@@ -519406,7 +519406,7 @@ export Descriptor_Unit_Mi_8_supply_TCH is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 400
+            SupplyCapacity     = 800
             SupplyPriority     = 7
         ),
         ~/CapturableModuleDescriptor,
@@ -530021,7 +530021,7 @@ export Descriptor_Unit_Mi_8TZ_SOV is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 400
+            SupplyCapacity     = 800
             SupplyPriority     = 7
         ),
         ~/CapturableModuleDescriptor,
@@ -598145,7 +598145,7 @@ export Descriptor_Unit_MTLB_supply_DDR is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 200
+            SupplyCapacity     = 400
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -598395,7 +598395,7 @@ export Descriptor_Unit_MTLB_supply_POL is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 200
+            SupplyCapacity     = 400
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -598647,7 +598647,7 @@ export Descriptor_Unit_MTLB_supply_SOV is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 200
+            SupplyCapacity     = 400
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -615793,7 +615793,7 @@ export Descriptor_Unit_OT_62_TOPAS_2A_supply_TCH is TEntityDescriptor
 		TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 200.0
+            SupplyCapacity     = 400.0
             SupplyPriority     = 9
         ),
         TScannerConfigurationDescriptor
@@ -632933,7 +632933,7 @@ export Descriptor_Unit_Pegaso_3046_supply_ESP is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 350.0
+            SupplyCapacity     = 700.0
             SupplyPriority     = 7
         ),
         ~/CapturableModuleDescriptor,
@@ -633943,7 +633943,7 @@ export Descriptor_Unit_Pegaso_3055_supply_ESP is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 600.0
+            SupplyCapacity     = 1200.0
             SupplyPriority     = 4
         ),
         ~/CapturableModuleDescriptor,
@@ -634953,7 +634953,7 @@ export Descriptor_Unit_Praga_V3S_supply_TCH is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 550.0
+            SupplyCapacity     = 1100.0
             SupplyPriority     = 5
         ),
         ~/CapturableModuleDescriptor,
@@ -639960,7 +639960,7 @@ export Descriptor_Unit_PTS_2_Naval_supply_SOV is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1200
+            SupplyCapacity     = 2400
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -640202,7 +640202,7 @@ export Descriptor_Unit_PTS_2_supply_SOV is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1200.0
+            SupplyCapacity     = 2400.0
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -640764,7 +640764,7 @@ export Descriptor_Unit_PTS_M_supply_DDR is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1000
+            SupplyCapacity     = 2000
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -641005,7 +641005,7 @@ export Descriptor_Unit_PTS_M_supply_POL is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1000.0
+            SupplyCapacity     = 2000.0
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -641240,7 +641240,7 @@ export Descriptor_Unit_Puma_FR is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 250
+            SupplyCapacity     = 500
             SupplyPriority     = 8
         ),
         ~/CapturableModuleDescriptor,
@@ -642471,7 +642471,7 @@ export Descriptor_Unit_Puma_UK is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 250
+            SupplyCapacity     = 500
             SupplyPriority     = 8
         ),
         ~/CapturableModuleDescriptor,
@@ -680636,7 +680636,7 @@ export Descriptor_Unit_Rover_101FC_supply_UK is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 365
+            SupplyCapacity     = 730
             SupplyPriority     = 7
         ),
         ~/CapturableModuleDescriptor,
@@ -706513,7 +706513,7 @@ export Descriptor_Unit_SeaKing_Mk48_BEL is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 350.0
+            SupplyCapacity     = 700.0
             SupplyPriority     = 7
         ),
         ~/CapturableModuleDescriptor,
@@ -707003,7 +707003,7 @@ export Descriptor_Unit_SeaKing_S61_supply_DK is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 350.0
+            SupplyCapacity     = 700.0
             SupplyPriority     = 7
         ),
         ~/CapturableModuleDescriptor,
@@ -721480,7 +721480,7 @@ export Descriptor_Unit_Star_266_supply_POL is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 500.0
+            SupplyCapacity     = 1000.0
             SupplyPriority     = 6
         ),
         ~/CapturableModuleDescriptor,
@@ -744764,7 +744764,7 @@ export Descriptor_Unit_Supacat_ATMP_supply_UK is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 160.0
+            SupplyCapacity     = 320.0
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -775284,7 +775284,7 @@ export Descriptor_Unit_T805_supply_TCH is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 225.0
+            SupplyCapacity     = 450.0
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -778748,7 +778748,7 @@ export Descriptor_Unit_T813_DDR is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1180
+            SupplyCapacity     = 2360
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -779002,7 +779002,7 @@ export Descriptor_Unit_T813_TCH is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1180.0
+            SupplyCapacity     = 2360.0
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -779817,7 +779817,7 @@ export Descriptor_Unit_T815_supply_DDR is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1330.0
+            SupplyCapacity     = 2660.0
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -780071,7 +780071,7 @@ export Descriptor_Unit_T815_TCH is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1330.0
+            SupplyCapacity     = 2660.0
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -788876,7 +788876,7 @@ export Descriptor_Unit_TRM_10000_supply_FR is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1000
+            SupplyCapacity     = 2000
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -790115,7 +790115,7 @@ export Descriptor_Unit_TRM_2000_supply_FR is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 250
+            SupplyCapacity     = 500
             SupplyPriority     = 8
         ),
         ~/CapturableModuleDescriptor,
@@ -802627,7 +802627,7 @@ export Descriptor_Unit_UAZ_469_supply_Para_POL is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 80.0
+            SupplyCapacity     = 160.0
             SupplyPriority     = 10
         ),
         ~/CapturableModuleDescriptor,
@@ -802872,7 +802872,7 @@ export Descriptor_Unit_UAZ_469_supply_SOV is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 80
+            SupplyCapacity     = 160
             SupplyPriority     = 10
         ),
         ~/CapturableModuleDescriptor,
@@ -803106,7 +803106,7 @@ export Descriptor_Unit_UAZ_469_supply_VDV_SOV is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 80
+            SupplyCapacity     = 160
             SupplyPriority     = 10
         ),
         ~/CapturableModuleDescriptor,
@@ -804123,7 +804123,7 @@ export Descriptor_Unit_UAZ_469_Vysadkari_supply_para_TCH is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 80.0
+            SupplyCapacity     = 160.0
             SupplyPriority     = 10
         ),
         ~/CapturableModuleDescriptor,
@@ -804370,7 +804370,7 @@ export Descriptor_Unit_UAZ_469_Vysadkari_supply_TCH is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 80.0
+            SupplyCapacity     = 160.0
             SupplyPriority     = 10
         ),
         ~/CapturableModuleDescriptor,
@@ -805641,7 +805641,7 @@ export Descriptor_Unit_UH1D_Supply_RFA is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 176
+            SupplyCapacity     = 352
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -806870,7 +806870,7 @@ export Descriptor_Unit_UH1H_supply_ESP is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 176
+            SupplyCapacity     = 352
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -807104,7 +807104,7 @@ export Descriptor_Unit_UH1H_supply_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 176
+            SupplyCapacity     = 352
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -809426,7 +809426,7 @@ export Descriptor_Unit_UH60A_Supply_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 120
+            SupplyCapacity     = 240
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -809915,7 +809915,7 @@ export Descriptor_Unit_Unimog_S_404_RFA is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 400
+            SupplyCapacity     = 800
             SupplyPriority     = 7
         ),
         ~/CapturableModuleDescriptor,
@@ -810167,7 +810167,7 @@ export Descriptor_Unit_Unimog_supply_BEL is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 400
+            SupplyCapacity     = 800
             SupplyPriority     = 7
         ),
         ~/CapturableModuleDescriptor,
@@ -811489,7 +811489,7 @@ export Descriptor_Unit_Unimog_U1350L_supply_BEL is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 450.0
+            SupplyCapacity     = 900.0
             SupplyPriority     = 6
         ),
         ~/CapturableModuleDescriptor,
@@ -812227,7 +812227,7 @@ export Descriptor_Unit_Ural_4320_DDR is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 600
+            SupplyCapacity     = 1200
             SupplyPriority     = 5
         ),
         ~/CapturableModuleDescriptor,
@@ -812747,7 +812747,7 @@ export Descriptor_Unit_Ural_4320_SOV is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 600
+            SupplyCapacity     = 1200
             SupplyPriority     = 5
         ),
         ~/CapturableModuleDescriptor,
@@ -825059,7 +825059,7 @@ export Descriptor_Unit_VLRA_supply_FR is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 350
+            SupplyCapacity     = 700
             SupplyPriority     = 7
         ),
         ~/CapturableModuleDescriptor,
@@ -828890,7 +828890,7 @@ export Descriptor_Unit_Volvo_N10_supply_BEL is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 992
+            SupplyCapacity     = 1984
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -833805,7 +833805,7 @@ export Descriptor_Unit_W50_LA_A_supply_DDR is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 500
+            SupplyCapacity     = 1000
             SupplyPriority     = 5
         ),
         ~/CapturableModuleDescriptor,
@@ -835857,7 +835857,7 @@ export Descriptor_Unit_Westland_Wessex_supply_UK is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 181.0
+            SupplyCapacity     = 362.0
             SupplyPriority     = -1
         ),
         ~/CapturableModuleDescriptor,
@@ -839157,7 +839157,7 @@ export Descriptor_Unit_ZIL_131_supply_Naval_SOV is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 500.0
+            SupplyCapacity     = 1000.0
             SupplyPriority     = 6
         ),
         ~/CapturableModuleDescriptor,
@@ -839409,7 +839409,7 @@ export Descriptor_Unit_ZIL_131_supply_SOV is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 500.0
+            SupplyCapacity     = 1000.0
             SupplyPriority     = 6
         ),
         ~/CapturableModuleDescriptor,
@@ -840139,7 +840139,7 @@ export Descriptor_Unit_ZIL_135M_supply_SOV is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1050.0
+            SupplyCapacity     = 2100.0
             SupplyPriority     = 1
         ),
         ~/CapturableModuleDescriptor,
@@ -840389,7 +840389,7 @@ export Descriptor_Unit_ZIL_157_Supply_SOV is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 450
+            SupplyCapacity     = 900
             SupplyPriority     = 6
         ),
         ~/CapturableModuleDescriptor,
@@ -847126,7 +847126,7 @@ export Descriptor_Unit_AMX_13_mod56_supply_VEN is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 600.0
+            SupplyCapacity     = 1200.0
             SupplyPriority     = 10
         ),
         ~/CapturableModuleDescriptor,
@@ -867331,7 +867331,7 @@ export Descriptor_Unit_EE15_supply_BRZ is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1500.0
+            SupplyCapacity     = 3000.0
             SupplyPriority     = 5
         ),
         ~/CapturableModuleDescriptor,
@@ -867848,7 +867848,7 @@ export Descriptor_Unit_EE25_supply_VEN is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 750.0
+            SupplyCapacity     = 1500.0
             SupplyPriority     = 7
         ),
         ~/CapturableModuleDescriptor,
@@ -873022,7 +873022,7 @@ export Descriptor_Unit_F85_Rural_supply_BRZ is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 500.0
+            SupplyCapacity     = 1000.0
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -874038,7 +874038,7 @@ export Descriptor_Unit_GAZ_53_supply_CUB is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 500.0
+            SupplyCapacity     = 1000.0
             SupplyPriority     = 6
         ),
         ~/CapturableModuleDescriptor,
@@ -875885,7 +875885,7 @@ export Descriptor_Unit_Gama_Goat_supply_USMCR_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 500.0
+            SupplyCapacity     = 1000.0
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -885222,7 +885222,7 @@ export Descriptor_Unit_KrAZ_255B_supply_CUB is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 2000.0
+            SupplyCapacity     = 4000.0
             SupplyPriority     = 4
         ),
         ~/CapturableModuleDescriptor,
@@ -886557,7 +886557,7 @@ export Descriptor_Unit_LAV_L_USMCR_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 500.0
+            SupplyCapacity     = 1000.0
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -887275,7 +887275,7 @@ export Descriptor_Unit_LA_1111_supply_BRZ is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 2000.0
+            SupplyCapacity     = 4000.0
             SupplyPriority     = 4
         ),
         ~/CapturableModuleDescriptor,
@@ -887792,7 +887792,7 @@ export Descriptor_Unit_LCAC_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 10000.0
+            SupplyCapacity     = 20000.0
             SupplyPriority     = 2
         ),
         ~/CapturableModuleDescriptor,
@@ -894913,7 +894913,7 @@ export Descriptor_Unit_M35_supply_COL is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 750.0
+            SupplyCapacity     = 1500.0
             SupplyPriority     = 7
         ),
         ~/CapturableModuleDescriptor,
@@ -895150,7 +895150,7 @@ export Descriptor_Unit_M35_supply_VEN is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 750.0
+            SupplyCapacity     = 1500.0
             SupplyPriority     = 7
         ),
         ~/CapturableModuleDescriptor,
@@ -900477,7 +900477,7 @@ export Descriptor_Unit_M812_supply_USMCR_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1500.0
+            SupplyCapacity     = 3000.0
             SupplyPriority     = 5
         ),
         ~/CapturableModuleDescriptor,
@@ -901724,7 +901724,7 @@ export Descriptor_Unit_M925_supply_COL is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1500.0
+            SupplyCapacity     = 3000.0
             SupplyPriority     = 7
         ),
         ~/CapturableModuleDescriptor,
@@ -901962,7 +901962,7 @@ export Descriptor_Unit_M925_supply_USMCR_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1500.0
+            SupplyCapacity     = 3000.0
             SupplyPriority     = 7
         ),
         ~/CapturableModuleDescriptor,
@@ -904221,7 +904221,7 @@ export Descriptor_Unit_MB_1519_Mamute_supply_BRZ is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 3000.0
+            SupplyCapacity     = 6000.0
             SupplyPriority     = 7
         ),
         ~/CapturableModuleDescriptor,
@@ -929754,7 +929754,7 @@ export Descriptor_Unit_Steyr_MAN_20_280_supply_VEN is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 2000.0
+            SupplyCapacity     = 4000.0
             SupplyPriority     = 5
         ),
         ~/CapturableModuleDescriptor,
@@ -935405,7 +935405,7 @@ export Descriptor_Unit_ZiL_157_supply_CUB is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1500.0
+            SupplyCapacity     = 3000.0
             SupplyPriority     = 5
         ),
         ~/CapturableModuleDescriptor,
@@ -941080,7 +941080,7 @@ export Descriptor_Unit_Mi_8_supply_CUB is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1500.0
+            SupplyCapacity     = 3000.0
             SupplyPriority     = 4
         ),
         ~/CapturableModuleDescriptor,
@@ -942374,7 +942374,7 @@ export Descriptor_Unit_SeaKing_S61_supply_VEN is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1000.0
+            SupplyCapacity     = 2000.0
             SupplyPriority     = 5
         ),
         ~/CapturableModuleDescriptor,
@@ -942615,7 +942615,7 @@ export Descriptor_Unit_Super_Puma_supply_VEN is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 1000.0
+            SupplyCapacity     = 2000.0
             SupplyPriority     = 5
         ),
         ~/CapturableModuleDescriptor,
@@ -943082,7 +943082,7 @@ export Descriptor_Unit_UH1B_supply_COL is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 750.0
+            SupplyCapacity     = 1500.0
             SupplyPriority     = 6
         ),
         ~/CapturableModuleDescriptor,
@@ -965321,7 +965321,7 @@ export Descriptor_Unit_M116_Husky_supply_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 600.0
+            SupplyCapacity     = 1200.0
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
@@ -966019,7 +966019,7 @@ export Descriptor_Unit_M520_Goer_supply_US is TEntityDescriptor
         TSupplyModuleDescriptor
         (
             SupplyDescriptor   = $/GFX/Weapon/StandardSupply
-            SupplyCapacity     = 2000.0
+            SupplyCapacity     = 4000.0
             SupplyPriority     = 9
         ),
         ~/CapturableModuleDescriptor,
