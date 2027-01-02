@@ -21,11 +21,11 @@ export MountaineerTerrainSpeedFactors is TRTTIGameplayTerrainSpeedFactors
 export WheelVehicleTerrainSpeedFactors is TRTTIGameplayTerrainSpeedFactors
 (
     SpeedFactorPerTerrainType = MAP [
-        (~/ETerrainType/ForetDense, 0.12),
-        (~/ETerrainType/ForetLegere, 0.12),
+        (~/ETerrainType/ForetDense, 0.24),
+        (~/ETerrainType/ForetLegere, 0.24),
         (~/ETerrainType/PetitBatiment, 0),
         (~/ETerrainType/Batiment, 0),
-        (~/ETerrainType/Ruin, 0.18),
+        (~/ETerrainType/Ruin, 0.36),
         (~/ETerrainType/Rocher, 0),
         (~/ETerrainType/EauPeuProfonde, 0.36),
         (~/ETerrainType/EauProfonde, 0.36),
@@ -35,11 +35,11 @@ export WheelVehicleTerrainSpeedFactors is TRTTIGameplayTerrainSpeedFactors
 export TrackVehicleTerrainSpeedFactors is TRTTIGameplayTerrainSpeedFactors
 (
     SpeedFactorPerTerrainType = MAP [
-        (~/ETerrainType/ForetDense, 0.18),
-        (~/ETerrainType/ForetLegere, 0.18),
+        (~/ETerrainType/ForetDense, 0.36),
+        (~/ETerrainType/ForetLegere, 0.36),
         (~/ETerrainType/PetitBatiment, 0),
         (~/ETerrainType/Batiment, 0),
-        (~/ETerrainType/Ruin, 0.27),
+        (~/ETerrainType/Ruin, 0.54),
         (~/ETerrainType/Rocher, 0),
         (~/ETerrainType/EauPeuProfonde, 0.54),
         (~/ETerrainType/EauProfonde, 0.54),
