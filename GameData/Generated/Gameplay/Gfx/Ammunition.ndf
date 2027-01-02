@@ -10401,7 +10401,7 @@ Ammo_Canon_AP_105mm_L7A3 is TAmmunitionDescriptor	//DM13
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted                  = False
     RadiusSplashPhysicalDamagesGRU    = 1.05
-    PhysicalDamages                   = 2.033
+    PhysicalDamages                   = 2.64
     ShowDamageInUI                    = True
     RadiusSplashSuppressDamagesGRU    = 105
     SuppressDamages                   = 138.250846
@@ -10478,7 +10478,7 @@ Ammo_Canon_AP_105mm_Rh105 is TAmmunitionDescriptor
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted                  = False
     RadiusSplashPhysicalDamagesGRU    = 1.05
-    PhysicalDamages                   = 2.033
+    PhysicalDamages                   = 2.64
     ShowDamageInUI                    = True
     RadiusSplashSuppressDamagesGRU    = 105
     SuppressDamages                   = 138.250846
@@ -10555,7 +10555,7 @@ Ammo_Canon_AP_105mm_L7A3_BE is TAmmunitionDescriptor	//DM13
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted                  = False
     RadiusSplashPhysicalDamagesGRU    = 1.05
-    PhysicalDamages                   = 2.033
+    PhysicalDamages                   = 2.64
     ShowDamageInUI                    = True
     RadiusSplashSuppressDamagesGRU    = 105
     SuppressDamages                   = 138.250846
@@ -10632,7 +10632,7 @@ Ammo_Canon_AP_105mm_L7A3_CAN is TAmmunitionDescriptor	//DM13
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted                  = False
     RadiusSplashPhysicalDamagesGRU    = 1.05
-    PhysicalDamages                   = 2.033
+    PhysicalDamages                   = 2.64
     ShowDamageInUI                    = True
     RadiusSplashSuppressDamagesGRU    = 105
     SuppressDamages                   = 138.250846
@@ -10701,7 +10701,7 @@ Ammo_Canon_AP_105mm_L7A3_Leo1A5 is TAmmunitionDescriptor	//DM23
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted                  = False
     RadiusSplashPhysicalDamagesGRU    = 1.05
-    PhysicalDamages                   = 2.033
+    PhysicalDamages                   = 2.64
     ShowDamageInUI                    = True
     RadiusSplashSuppressDamagesGRU    = 105
     SuppressDamages                   = 138.250846
@@ -10778,7 +10778,7 @@ Ammo_Canon_AP_105mm_L7A3_Leo1A4 is TAmmunitionDescriptor	//DM23
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted                  = False
     RadiusSplashPhysicalDamagesGRU    = 1.05
-    PhysicalDamages                   = 2.033
+    PhysicalDamages                   = 2.64
     ShowDamageInUI                    = True
     RadiusSplashSuppressDamagesGRU    = 105
     SuppressDamages                   = 138.250846
@@ -10855,7 +10855,7 @@ Ammo_Canon_AP_105mm_L7A3_M48 is TAmmunitionDescriptor	//M735
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted                  = False
     RadiusSplashPhysicalDamagesGRU    = 1.05
-    PhysicalDamages                   = 2.033
+    PhysicalDamages                   = 2.64
     ShowDamageInUI                    = True
     RadiusSplashSuppressDamagesGRU    = 105
     SuppressDamages                   = 138.250846
@@ -10932,7 +10932,7 @@ Ammo_Canon_AP_105mm_M68_M1 is TAmmunitionDescriptor	//M833
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted                  = False
     RadiusSplashPhysicalDamagesGRU    = 1.05
-    PhysicalDamages                   = 2.033
+    PhysicalDamages                   = 2.64
     ShowDamageInUI                    = True
     RadiusSplashSuppressDamagesGRU    = 105
     SuppressDamages                   = 138.250846
@@ -11009,7 +11009,7 @@ Ammo_Canon_AP_105mm_M68_M1IP is TAmmunitionDescriptor	//M900
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted                  = False
     RadiusSplashPhysicalDamagesGRU    = 1.05
-    PhysicalDamages                   = 2.033
+    PhysicalDamages                   = 2.64
     ShowDamageInUI                    = True
     RadiusSplashSuppressDamagesGRU    = 105
     SuppressDamages                   = 138.250846
@@ -11078,7 +11078,7 @@ Ammo_Canon_AP_105mm_M68_late is TAmmunitionDescriptor	//M774
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted                  = False
     RadiusSplashPhysicalDamagesGRU    = 1.05
-    PhysicalDamages                   = 2.033
+    PhysicalDamages                   = 2.64
     ShowDamageInUI                    = True
     RadiusSplashSuppressDamagesGRU    = 105
     SuppressDamages                   = 138.250846
@@ -13335,7 +13335,7 @@ Ammo_Canon_AP_105mm_M68 is TAmmunitionDescriptor //m735
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted                  = False
     RadiusSplashPhysicalDamagesGRU    = 1.05
-    PhysicalDamages                   = 2.033
+    PhysicalDamages                   = 2.64
     ShowDamageInUI                    = True
     RadiusSplashSuppressDamagesGRU    = 105
     SuppressDamages                   = 138.250846
@@ -13412,7 +13412,7 @@ Ammo_Canon_AP_105mm_L7A3_Leo1V is TAmmunitionDescriptor		//DM13
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted                  = False
     RadiusSplashPhysicalDamagesGRU    = 1.05
-    PhysicalDamages                   = 2.033
+    PhysicalDamages                   = 2.64
     ShowDamageInUI                    = True
     RadiusSplashSuppressDamagesGRU    = 105
     SuppressDamages                   = 138.250846
@@ -13565,7 +13565,7 @@ Ammo_Canon_AP_105mm_M68_M48A5 is TAmmunitionDescriptor //m735
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted                  = False
     RadiusSplashPhysicalDamagesGRU    = 1.05
-    PhysicalDamages                   = 2.033
+    PhysicalDamages                   = 2.64
     ShowDamageInUI                    = True
     RadiusSplashSuppressDamagesGRU    = 105
     SuppressDamages                   = 138.250846
@@ -13642,7 +13642,7 @@ Ammo_Canon_AP_105mm_M68_USMC_XM900 is TAmmunitionDescriptor   //M900
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted                  = False
     RadiusSplashPhysicalDamagesGRU    = 1.05
-    PhysicalDamages                   = 2.033
+    PhysicalDamages                   = 2.64
     ShowDamageInUI                    = True
     RadiusSplashSuppressDamagesGRU    = 105
     SuppressDamages                   = 138.250846
