@@ -1,4 +1,4 @@
-VehicleStandardizedHealth is 6
+VehicleStandardizedHealth is 7
 
 export Descriptor_Unit_2K11_KRUG_DDR is TEntityDescriptor
 (
